@@ -1,0 +1,1088 @@
+known_buffers:
+  "uwTickPrio_t1":
+    address: 0x20000000
+    size: 4
+  "uwTickFreq_t1":
+    address: 0x20000004
+    size: 1
+  "TX_OVERFLOW_MSG_t1":
+    address: 0x20000008
+    size: 4
+  "txOutPtr_t1":
+    address: 0x2000000c
+    size: 4
+  "txInPtr_t1":
+    address: 0x20000010
+    size: 4
+  "rxPtr_t1":
+    address: 0x20000014
+    size: 4
+  "request_commands_arry_t1":
+    address: 0x20000018
+    size: 20
+  "request_params_arry_t1":
+    address: 0x2000002c
+    size: 40
+  "filteredItems_t1":
+    address: 0x20000054
+    size: 4
+  "SystemCoreClock_t1":
+    address: 0x20000058
+    size: 4
+  "_impure_ptr_t1":
+    address: 0x2000005c
+    size: 4
+  "impure_data_t1":
+    address: 0x20000060
+    size: 1
+  "PTR_DAT_20000068_t1":
+    address: 0x20000068
+    size: 4
+  "PTR_DAT_2000006c_t1":
+    address: 0x2000006c
+    size: 4
+  "__atexit_recursive_mutex_t1":
+    address: 0x20000488
+    size: 4
+  "__malloc_av__t1":
+    address: 0x2000048c
+    size: 1
+  "PTR_DAT_200004b8_t1":
+    address: 0x200004b8
+    size: 4
+  "PTR_DAT_200004bc_t1":
+    address: 0x200004bc
+    size: 4
+  "PTR_DAT_200004c0_t1":
+    address: 0x200004c0
+    size: 4
+  "PTR_PTR_DAT_200004c4_t1":
+    address: 0x200004c4
+    size: 4
+  "PTR_PTR_DAT_200004c8_t1":
+    address: 0x200004c8
+    size: 4
+  "PTR_DAT_200004e8_t1":
+    address: 0x200004e8
+    size: 4
+  "PTR_DAT_200004ec_t1":
+    address: 0x200004ec
+    size: 4
+  "PTR_DAT_200004f0_t1":
+    address: 0x200004f0
+    size: 4
+  "PTR_PTR_DAT_200004f4_t1":
+    address: 0x200004f4
+    size: 4
+  "PTR_PTR_DAT_200004f8_t1":
+    address: 0x200004f8
+    size: 4
+  "PTR_PTR_200004fc_t1":
+    address: 0x200004fc
+    size: 4
+  "PTR_PTR_20000500_t1":
+    address: 0x20000500
+    size: 4
+  "PTR_PTR_20000504_t1":
+    address: 0x20000504
+    size: 4
+  "PTR_PTR_20000508_t1":
+    address: 0x20000508
+    size: 4
+  "PTR_PTR_2000050c_t1":
+    address: 0x2000050c
+    size: 4
+  "PTR_PTR_20000510_t1":
+    address: 0x20000510
+    size: 4
+  "PTR_PTR_20000514_t1":
+    address: 0x20000514
+    size: 4
+  "PTR_PTR_20000518_t1":
+    address: 0x20000518
+    size: 4
+  "PTR_PTR_2000051c_t1":
+    address: 0x2000051c
+    size: 4
+  "PTR_PTR_20000520_t1":
+    address: 0x20000520
+    size: 4
+  "PTR_PTR_20000524_t1":
+    address: 0x20000524
+    size: 4
+  "PTR_PTR_20000528_t1":
+    address: 0x20000528
+    size: 4
+  "PTR_PTR_2000052c_t1":
+    address: 0x2000052c
+    size: 4
+  "PTR_PTR_20000530_t1":
+    address: 0x20000530
+    size: 4
+  "PTR_PTR_20000534_t1":
+    address: 0x20000534
+    size: 4
+  "PTR_PTR_20000538_t1":
+    address: 0x20000538
+    size: 4
+  "PTR_PTR_2000053c_t1":
+    address: 0x2000053c
+    size: 4
+  "PTR_PTR_20000540_t1":
+    address: 0x20000540
+    size: 4
+  "PTR_PTR_20000544_t1":
+    address: 0x20000544
+    size: 4
+  "PTR_PTR_20000548_t1":
+    address: 0x20000548
+    size: 4
+  "PTR_PTR_2000054c_t1":
+    address: 0x2000054c
+    size: 4
+  "PTR_PTR_20000550_t1":
+    address: 0x20000550
+    size: 4
+  "PTR_PTR_20000554_t1":
+    address: 0x20000554
+    size: 4
+  "PTR_PTR_20000558_t1":
+    address: 0x20000558
+    size: 4
+  "PTR_PTR_2000055c_t1":
+    address: 0x2000055c
+    size: 4
+  "PTR_PTR_20000560_t1":
+    address: 0x20000560
+    size: 4
+  "PTR_PTR_20000564_t1":
+    address: 0x20000564
+    size: 4
+  "PTR_PTR_20000568_t1":
+    address: 0x20000568
+    size: 4
+  "PTR_PTR_2000056c_t1":
+    address: 0x2000056c
+    size: 4
+  "PTR_PTR_20000570_t1":
+    address: 0x20000570
+    size: 4
+  "PTR_PTR_20000574_t1":
+    address: 0x20000574
+    size: 4
+  "PTR_PTR_20000578_t1":
+    address: 0x20000578
+    size: 4
+  "PTR_PTR_2000057c_t1":
+    address: 0x2000057c
+    size: 4
+  "PTR_PTR_20000580_t1":
+    address: 0x20000580
+    size: 4
+  "PTR_PTR_20000584_t1":
+    address: 0x20000584
+    size: 4
+  "PTR_PTR_20000588_t1":
+    address: 0x20000588
+    size: 4
+  "PTR_PTR_2000058c_t1":
+    address: 0x2000058c
+    size: 4
+  "PTR_PTR_20000590_t1":
+    address: 0x20000590
+    size: 4
+  "PTR_PTR_20000594_t1":
+    address: 0x20000594
+    size: 4
+  "PTR_PTR_20000598_t1":
+    address: 0x20000598
+    size: 4
+  "PTR_PTR_2000059c_t1":
+    address: 0x2000059c
+    size: 4
+  "PTR_PTR_200005a0_t1":
+    address: 0x200005a0
+    size: 4
+  "PTR_PTR_200005a4_t1":
+    address: 0x200005a4
+    size: 4
+  "PTR_PTR_200005a8_t1":
+    address: 0x200005a8
+    size: 4
+  "PTR_PTR_200005ac_t1":
+    address: 0x200005ac
+    size: 4
+  "PTR_PTR_200005b0_t1":
+    address: 0x200005b0
+    size: 4
+  "PTR_PTR_200005b4_t1":
+    address: 0x200005b4
+    size: 4
+  "PTR_PTR_200005b8_t1":
+    address: 0x200005b8
+    size: 4
+  "PTR_PTR_200005bc_t1":
+    address: 0x200005bc
+    size: 4
+  "PTR_PTR_200005c0_t1":
+    address: 0x200005c0
+    size: 4
+  "PTR_PTR_200005c4_t1":
+    address: 0x200005c4
+    size: 4
+  "PTR_PTR_200005c8_t1":
+    address: 0x200005c8
+    size: 4
+  "PTR_PTR_200005cc_t1":
+    address: 0x200005cc
+    size: 4
+  "PTR_PTR_200005d0_t1":
+    address: 0x200005d0
+    size: 4
+  "PTR_PTR_200005d4_t1":
+    address: 0x200005d4
+    size: 4
+  "PTR_PTR_200005d8_t1":
+    address: 0x200005d8
+    size: 4
+  "PTR_PTR_200005dc_t1":
+    address: 0x200005dc
+    size: 4
+  "PTR_PTR_200005e0_t1":
+    address: 0x200005e0
+    size: 4
+  "PTR_PTR_200005e4_t1":
+    address: 0x200005e4
+    size: 4
+  "PTR_PTR_200005e8_t1":
+    address: 0x200005e8
+    size: 4
+  "PTR_PTR_200005ec_t1":
+    address: 0x200005ec
+    size: 4
+  "PTR_PTR_200005f0_t1":
+    address: 0x200005f0
+    size: 4
+  "PTR_PTR_200005f4_t1":
+    address: 0x200005f4
+    size: 4
+  "PTR_PTR_200005f8_t1":
+    address: 0x200005f8
+    size: 4
+  "PTR_PTR_200005fc_t1":
+    address: 0x200005fc
+    size: 4
+  "PTR_PTR_20000600_t1":
+    address: 0x20000600
+    size: 4
+  "PTR_PTR_20000604_t1":
+    address: 0x20000604
+    size: 4
+  "PTR_PTR_20000608_t1":
+    address: 0x20000608
+    size: 4
+  "PTR_PTR_2000060c_t1":
+    address: 0x2000060c
+    size: 4
+  "PTR_PTR_20000610_t1":
+    address: 0x20000610
+    size: 4
+  "PTR_PTR_20000614_t1":
+    address: 0x20000614
+    size: 4
+  "PTR_PTR_20000618_t1":
+    address: 0x20000618
+    size: 4
+  "PTR_PTR_2000061c_t1":
+    address: 0x2000061c
+    size: 4
+  "PTR_PTR_20000620_t1":
+    address: 0x20000620
+    size: 4
+  "PTR_PTR_20000624_t1":
+    address: 0x20000624
+    size: 4
+  "PTR_PTR_20000628_t1":
+    address: 0x20000628
+    size: 4
+  "PTR_PTR_2000062c_t1":
+    address: 0x2000062c
+    size: 4
+  "PTR_PTR_20000630_t1":
+    address: 0x20000630
+    size: 4
+  "PTR_PTR_20000634_t1":
+    address: 0x20000634
+    size: 4
+  "PTR_PTR_20000638_t1":
+    address: 0x20000638
+    size: 4
+  "PTR_PTR_2000063c_t1":
+    address: 0x2000063c
+    size: 4
+  "PTR_PTR_20000640_t1":
+    address: 0x20000640
+    size: 4
+  "PTR_PTR_20000644_t1":
+    address: 0x20000644
+    size: 4
+  "PTR_PTR_20000648_t1":
+    address: 0x20000648
+    size: 4
+  "PTR_PTR_2000064c_t1":
+    address: 0x2000064c
+    size: 4
+  "PTR_PTR_20000650_t1":
+    address: 0x20000650
+    size: 4
+  "PTR_PTR_20000654_t1":
+    address: 0x20000654
+    size: 4
+  "PTR_PTR_20000658_t1":
+    address: 0x20000658
+    size: 4
+  "PTR_PTR_2000065c_t1":
+    address: 0x2000065c
+    size: 4
+  "PTR_PTR_20000660_t1":
+    address: 0x20000660
+    size: 4
+  "PTR_PTR_20000664_t1":
+    address: 0x20000664
+    size: 4
+  "PTR_PTR_20000668_t1":
+    address: 0x20000668
+    size: 4
+  "PTR_PTR_2000066c_t1":
+    address: 0x2000066c
+    size: 4
+  "PTR_PTR_20000670_t1":
+    address: 0x20000670
+    size: 4
+  "PTR_PTR_20000674_t1":
+    address: 0x20000674
+    size: 4
+  "PTR_PTR_20000678_t1":
+    address: 0x20000678
+    size: 4
+  "PTR_PTR_2000067c_t1":
+    address: 0x2000067c
+    size: 4
+  "PTR_PTR_20000680_t1":
+    address: 0x20000680
+    size: 4
+  "PTR_PTR_20000684_t1":
+    address: 0x20000684
+    size: 4
+  "PTR_PTR_20000688_t1":
+    address: 0x20000688
+    size: 4
+  "PTR_PTR_2000068c_t1":
+    address: 0x2000068c
+    size: 4
+  "PTR_PTR_20000690_t1":
+    address: 0x20000690
+    size: 4
+  "PTR_PTR_20000694_t1":
+    address: 0x20000694
+    size: 4
+  "PTR_PTR_20000698_t1":
+    address: 0x20000698
+    size: 4
+  "PTR_PTR_2000069c_t1":
+    address: 0x2000069c
+    size: 4
+  "PTR_PTR_200006a0_t1":
+    address: 0x200006a0
+    size: 4
+  "PTR_PTR_200006a4_t1":
+    address: 0x200006a4
+    size: 4
+  "PTR_PTR_200006a8_t1":
+    address: 0x200006a8
+    size: 4
+  "PTR_PTR_200006ac_t1":
+    address: 0x200006ac
+    size: 4
+  "PTR_PTR_200006b0_t1":
+    address: 0x200006b0
+    size: 4
+  "PTR_PTR_200006b4_t1":
+    address: 0x200006b4
+    size: 4
+  "PTR_PTR_200006b8_t1":
+    address: 0x200006b8
+    size: 4
+  "PTR_PTR_200006bc_t1":
+    address: 0x200006bc
+    size: 4
+  "PTR_PTR_200006c0_t1":
+    address: 0x200006c0
+    size: 4
+  "PTR_PTR_200006c4_t1":
+    address: 0x200006c4
+    size: 4
+  "PTR_PTR_200006c8_t1":
+    address: 0x200006c8
+    size: 4
+  "PTR_PTR_200006cc_t1":
+    address: 0x200006cc
+    size: 4
+  "PTR_PTR_200006d0_t1":
+    address: 0x200006d0
+    size: 4
+  "PTR_PTR_200006d4_t1":
+    address: 0x200006d4
+    size: 4
+  "PTR_PTR_200006d8_t1":
+    address: 0x200006d8
+    size: 4
+  "PTR_PTR_200006dc_t1":
+    address: 0x200006dc
+    size: 4
+  "PTR_PTR_200006e0_t1":
+    address: 0x200006e0
+    size: 4
+  "PTR_PTR_200006e4_t1":
+    address: 0x200006e4
+    size: 4
+  "PTR_PTR_200006e8_t1":
+    address: 0x200006e8
+    size: 4
+  "PTR_PTR_200006ec_t1":
+    address: 0x200006ec
+    size: 4
+  "PTR_PTR_200006f0_t1":
+    address: 0x200006f0
+    size: 4
+  "PTR_PTR_200006f4_t1":
+    address: 0x200006f4
+    size: 4
+  "PTR_PTR_200006f8_t1":
+    address: 0x200006f8
+    size: 4
+  "PTR_PTR_200006fc_t1":
+    address: 0x200006fc
+    size: 4
+  "PTR_PTR_20000700_t1":
+    address: 0x20000700
+    size: 4
+  "PTR_PTR_20000704_t1":
+    address: 0x20000704
+    size: 4
+  "PTR_PTR_20000708_t1":
+    address: 0x20000708
+    size: 4
+  "PTR_PTR_2000070c_t1":
+    address: 0x2000070c
+    size: 4
+  "PTR_PTR_20000710_t1":
+    address: 0x20000710
+    size: 4
+  "PTR_PTR_20000714_t1":
+    address: 0x20000714
+    size: 4
+  "PTR_PTR_20000718_t1":
+    address: 0x20000718
+    size: 4
+  "PTR_PTR_2000071c_t1":
+    address: 0x2000071c
+    size: 4
+  "PTR_PTR_20000720_t1":
+    address: 0x20000720
+    size: 4
+  "PTR_PTR_20000724_t1":
+    address: 0x20000724
+    size: 4
+  "PTR_PTR_20000728_t1":
+    address: 0x20000728
+    size: 4
+  "PTR_PTR_2000072c_t1":
+    address: 0x2000072c
+    size: 4
+  "PTR_PTR_20000730_t1":
+    address: 0x20000730
+    size: 4
+  "PTR_PTR_20000734_t1":
+    address: 0x20000734
+    size: 4
+  "PTR_PTR_20000738_t1":
+    address: 0x20000738
+    size: 4
+  "PTR_PTR_2000073c_t1":
+    address: 0x2000073c
+    size: 4
+  "PTR_PTR_20000740_t1":
+    address: 0x20000740
+    size: 4
+  "PTR_PTR_20000744_t1":
+    address: 0x20000744
+    size: 4
+  "PTR_PTR_20000748_t1":
+    address: 0x20000748
+    size: 4
+  "PTR_PTR_2000074c_t1":
+    address: 0x2000074c
+    size: 4
+  "PTR_PTR_20000750_t1":
+    address: 0x20000750
+    size: 4
+  "PTR_PTR_20000754_t1":
+    address: 0x20000754
+    size: 4
+  "PTR_PTR_20000758_t1":
+    address: 0x20000758
+    size: 4
+  "PTR_PTR_2000075c_t1":
+    address: 0x2000075c
+    size: 4
+  "PTR_PTR_20000760_t1":
+    address: 0x20000760
+    size: 4
+  "PTR_PTR_20000764_t1":
+    address: 0x20000764
+    size: 4
+  "PTR_PTR_20000768_t1":
+    address: 0x20000768
+    size: 4
+  "PTR_PTR_2000076c_t1":
+    address: 0x2000076c
+    size: 4
+  "PTR_PTR_20000770_t1":
+    address: 0x20000770
+    size: 4
+  "PTR_PTR_20000774_t1":
+    address: 0x20000774
+    size: 4
+  "PTR_PTR_20000778_t1":
+    address: 0x20000778
+    size: 4
+  "PTR_PTR_2000077c_t1":
+    address: 0x2000077c
+    size: 4
+  "PTR_PTR_20000780_t1":
+    address: 0x20000780
+    size: 4
+  "PTR_PTR_20000784_t1":
+    address: 0x20000784
+    size: 4
+  "PTR_PTR_20000788_t1":
+    address: 0x20000788
+    size: 4
+  "PTR_PTR_2000078c_t1":
+    address: 0x2000078c
+    size: 4
+  "PTR_PTR_20000790_t1":
+    address: 0x20000790
+    size: 4
+  "PTR_PTR_20000794_t1":
+    address: 0x20000794
+    size: 4
+  "PTR_PTR_20000798_t1":
+    address: 0x20000798
+    size: 4
+  "PTR_PTR_2000079c_t1":
+    address: 0x2000079c
+    size: 4
+  "PTR_PTR_200007a0_t1":
+    address: 0x200007a0
+    size: 4
+  "PTR_PTR_200007a4_t1":
+    address: 0x200007a4
+    size: 4
+  "PTR_PTR_200007a8_t1":
+    address: 0x200007a8
+    size: 4
+  "PTR_PTR_200007ac_t1":
+    address: 0x200007ac
+    size: 4
+  "PTR_PTR_200007b0_t1":
+    address: 0x200007b0
+    size: 4
+  "PTR_PTR_200007b4_t1":
+    address: 0x200007b4
+    size: 4
+  "PTR_PTR_200007b8_t1":
+    address: 0x200007b8
+    size: 4
+  "PTR_PTR_200007bc_t1":
+    address: 0x200007bc
+    size: 4
+  "PTR_PTR_200007c0_t1":
+    address: 0x200007c0
+    size: 4
+  "PTR_PTR_200007c4_t1":
+    address: 0x200007c4
+    size: 4
+  "PTR_PTR_200007c8_t1":
+    address: 0x200007c8
+    size: 4
+  "PTR_PTR_200007cc_t1":
+    address: 0x200007cc
+    size: 4
+  "PTR_PTR_200007d0_t1":
+    address: 0x200007d0
+    size: 4
+  "PTR_PTR_200007d4_t1":
+    address: 0x200007d4
+    size: 4
+  "PTR_PTR_200007d8_t1":
+    address: 0x200007d8
+    size: 4
+  "PTR_PTR_200007dc_t1":
+    address: 0x200007dc
+    size: 4
+  "PTR_PTR_200007e0_t1":
+    address: 0x200007e0
+    size: 4
+  "PTR_PTR_200007e4_t1":
+    address: 0x200007e4
+    size: 4
+  "PTR_PTR_200007e8_t1":
+    address: 0x200007e8
+    size: 4
+  "PTR_PTR_200007ec_t1":
+    address: 0x200007ec
+    size: 4
+  "PTR_PTR_200007f0_t1":
+    address: 0x200007f0
+    size: 4
+  "PTR_PTR_200007f4_t1":
+    address: 0x200007f4
+    size: 4
+  "PTR_PTR_200007f8_t1":
+    address: 0x200007f8
+    size: 4
+  "PTR_PTR_200007fc_t1":
+    address: 0x200007fc
+    size: 4
+  "PTR_PTR_20000800_t1":
+    address: 0x20000800
+    size: 4
+  "PTR_PTR_20000804_t1":
+    address: 0x20000804
+    size: 4
+  "PTR_PTR_20000808_t1":
+    address: 0x20000808
+    size: 4
+  "PTR_PTR_2000080c_t1":
+    address: 0x2000080c
+    size: 4
+  "PTR_PTR_20000810_t1":
+    address: 0x20000810
+    size: 4
+  "PTR_PTR_20000814_t1":
+    address: 0x20000814
+    size: 4
+  "PTR_PTR_20000818_t1":
+    address: 0x20000818
+    size: 4
+  "PTR_PTR_2000081c_t1":
+    address: 0x2000081c
+    size: 4
+  "PTR_PTR_20000820_t1":
+    address: 0x20000820
+    size: 4
+  "PTR_PTR_20000824_t1":
+    address: 0x20000824
+    size: 4
+  "PTR_PTR_20000828_t1":
+    address: 0x20000828
+    size: 4
+  "PTR_PTR_2000082c_t1":
+    address: 0x2000082c
+    size: 4
+  "PTR_PTR_20000830_t1":
+    address: 0x20000830
+    size: 4
+  "PTR_PTR_20000834_t1":
+    address: 0x20000834
+    size: 4
+  "PTR_PTR_20000838_t1":
+    address: 0x20000838
+    size: 4
+  "PTR_PTR_2000083c_t1":
+    address: 0x2000083c
+    size: 4
+  "PTR_PTR_20000840_t1":
+    address: 0x20000840
+    size: 4
+  "PTR_PTR_20000844_t1":
+    address: 0x20000844
+    size: 4
+  "PTR_PTR_20000848_t1":
+    address: 0x20000848
+    size: 4
+  "PTR_PTR_2000084c_t1":
+    address: 0x2000084c
+    size: 4
+  "PTR_PTR_20000850_t1":
+    address: 0x20000850
+    size: 4
+  "PTR_PTR_20000854_t1":
+    address: 0x20000854
+    size: 4
+  "PTR_PTR_20000858_t1":
+    address: 0x20000858
+    size: 4
+  "PTR_PTR_2000085c_t1":
+    address: 0x2000085c
+    size: 4
+  "PTR_PTR_20000860_t1":
+    address: 0x20000860
+    size: 4
+  "PTR_PTR_20000864_t1":
+    address: 0x20000864
+    size: 4
+  "PTR_PTR_20000868_t1":
+    address: 0x20000868
+    size: 4
+  "PTR_PTR_2000086c_t1":
+    address: 0x2000086c
+    size: 4
+  "PTR_PTR_20000870_t1":
+    address: 0x20000870
+    size: 4
+  "PTR_PTR_20000874_t1":
+    address: 0x20000874
+    size: 4
+  "PTR_PTR_20000878_t1":
+    address: 0x20000878
+    size: 4
+  "PTR_PTR_2000087c_t1":
+    address: 0x2000087c
+    size: 4
+  "PTR_PTR_20000880_t1":
+    address: 0x20000880
+    size: 4
+  "PTR_PTR_20000888_t1":
+    address: 0x20000888
+    size: 4
+  "PTR_DAT_2000088c_t1":
+    address: 0x2000088c
+    size: 4
+  "PTR_DAT_20000890_t1":
+    address: 0x20000890
+    size: 4
+  "__malloc_sbrk_base_t1":
+    address: 0x20000894
+    size: 4
+  "__malloc_trim_threshold_t1":
+    address: 0x20000898
+    size: 4
+  "__global_locale_t1":
+    address: 0x2000089c
+    size: 1
+  "PTR___ascii_wctomb+1_2000097c_t1":
+    address: 0x2000097c
+    size: 4
+  "PTR___ascii_mbtowc+1_20000980_t1":
+    address: 0x20000980
+    size: 4
+  "PTR__ctype__20000988_t1":
+    address: 0x20000988
+    size: 4
+  "PTR_DAT_2000098c_t1":
+    address: 0x2000098c
+    size: 4
+  "PTR_s__20000990_t1":
+    address: 0x20000990
+    size: 4
+  "PTR_s__20000994_t1":
+    address: 0x20000994
+    size: 4
+  "PTR_s__20000998_t1":
+    address: 0x20000998
+    size: 4
+  "PTR_s__2000099c_t1":
+    address: 0x2000099c
+    size: 4
+  "PTR_s__200009a0_t1":
+    address: 0x200009a0
+    size: 4
+  "PTR_s__200009a4_t1":
+    address: 0x200009a4
+    size: 4
+  "PTR_s__200009a8_t1":
+    address: 0x200009a8
+    size: 4
+  "PTR_s__200009ac_t1":
+    address: 0x200009ac
+    size: 4
+  "PTR_s__200009b0_t1":
+    address: 0x200009b0
+    size: 4
+  "completed.8655_t1":
+    address: 0x20000a08
+    size: 4
+  "object.8660_t1":
+    address: 0x20000a0c
+    size: 1
+  "noHyperCall_t1":
+    address: 0x20000a24
+    size: 4
+  "txBuffer_t1":
+    address: 0x20000a28
+    size: 1024
+  "rxBuffer_t1":
+    address: 0x20000e28
+    size: 1024
+  "syncLock_t1":
+    address: 0x20001228
+    size: 4
+  "txInSnapshot_t1":
+    address: 0x2000122c
+    size: 4
+  "serialStatus_t1":
+    address: 0x20001230
+    size: 1
+  "currentReqField_t1":
+    address: 0x20001238
+    size: 1
+  "currentReqFieldIndex_t1":
+    address: 0x2000123c
+    size: 4
+  "req_t1":
+    address: 0x20001240
+    size: 24
+  "steppers[0]_t2":
+    address: 0x20001258
+    size: 60
+  "steppers[1]_t2":
+    address: 0x20001294
+    size: 60
+  "steppers[2]_t2":
+    address: 0x200012d0
+    size: 60
+  "steppers[3]_t2":
+    address: 0x2000130c
+    size: 60
+  "steppers[4]_t2":
+    address: 0x20001348
+    size: 60
+  "steppers[5]_t2":
+    address: 0x20001384
+    size: 60
+  "steppers[6]_t2":
+    address: 0x200013c0
+    size: 60
+  "steppers[7]_t2":
+    address: 0x200013fc
+    size: 60
+  "steppers[8]_t2":
+    address: 0x20001438
+    size: 60
+  "steppers[9]_t2":
+    address: 0x20001474
+    size: 60
+  "steppers_t1":
+    address: 0x20001258
+    size: 600
+    exact_address_only: true
+  "initializedSteppersCount_t1":
+    address: 0x200014b0
+    size: 4
+  "__env_t1":
+    address: 0x200014b4
+    size: 4
+#  "heap_end_t1":
+#    address: 0x200014b8
+#    size: 4
+  "__malloc_current_mallinfo_t1":
+    address: 0x200014bc
+    size: 4
+  "__malloc_max_sbrked_mem_t1":
+    address: 0x200014e4
+    size: 4
+  "__malloc_max_total_mem_t1":
+    address: 0x200014e8
+    size: 4
+  "__malloc_top_pad_t1":
+    address: 0x200014ec
+    size: 4
+  "uwTick_t1":
+    address: 0x200014f0
+    size: 4
+  "pFlash_t1":
+    address: 0x200014f4
+    size: 32
+  "hdma_usart2_rx.Init_t2":
+    address: 0x20001518
+    size: 48
+  "hdma_usart2_rx_t1":
+    address: 0x20001514
+    size: 96
+  "htim3.Init_t2":
+    address: 0x20001578
+    size: 24
+  "htim3.hdma_t2":
+    address: 0x20001594
+    size: 28
+  "htim3_t1":
+    address: 0x20001574
+    size: 64
+  "hdma_usart2_tx.Init_t2":
+    address: 0x200015b8
+    size: 48
+  "hdma_usart2_tx_t1":
+    address: 0x200015b4
+    size: 96
+  "STEP_CONTROLLER_PERIOD_US_t1":
+    address: 0x20001614
+    size: 4
+  "htim1.Init_t2":
+    address: 0x2000161c
+    size: 24
+  "htim1.hdma_t2":
+    address: 0x20001638
+    size: 28
+  "htim1_t1":
+    address: 0x20001618
+    size: 64
+  "STEP_TIMER_CLOCK_t1":
+    address: 0x20001658
+    size: 4
+  "htim2.Init_t2":
+    address: 0x20001660
+    size: 24
+  "htim2.hdma_t2":
+    address: 0x2000167c
+    size: 28
+  "htim2_t1":
+    address: 0x2000165c
+    size: 64
+  "huart2.Init_t2":
+    address: 0x200016a0
+    size: 28
+  "huart2_t1":
+    address: 0x2000169c
+    size: 64
+  "htim14.Init_t2":
+    address: 0x200016e0
+    size: 24
+  "htim14.hdma_t2":
+    address: 0x200016fc
+    size: 28
+  "htim14_t1":
+    address: 0x200016dc
+    size: 64
+  "__lock___atexit_recursive_mutex_t1":
+    address: 0x2000171c
+    size: 1
+  "__lock___arc4random_mutex_t1":
+    address: 0x20001720
+    size: 1
+  "__lock___env_recursive_mutex_t1":
+    address: 0x20001724
+    size: 1
+  "__lock___sinit_recursive_mutex_t1":
+    address: 0x20001728
+    size: 1
+  "__lock___malloc_recursive_mutex_t1":
+    address: 0x2000172c
+    size: 1
+  "__lock___at_quick_exit_mutex_t1":
+    address: 0x20001730
+    size: 1
+  "__lock___dd_hash_mutex_t1":
+    address: 0x20001734
+    size: 1
+  "__lock___tz_mutex_t1":
+    address: 0x20001738
+    size: 1
+  "__lock___sfp_recursive_mutex_t1":
+    address: 0x2000173c
+    size: 1
+  "errno_t1":
+    address: 0x20001740
+    size: 4
+  "REF_0x200003b4_t3":
+    address: 0x200003b4
+    size: 104
+  "REF_0x20000098_t3":
+    address: 0x20000098
+    size: 272
+  "REF_0x20000494_t3":
+    address: 0x20000494
+    size: 4
+  "REF_0x20000490_t3":
+    address: 0x20000490
+    size: 4
+  "REF_0x20000884_t3":
+    address: 0x20000884
+    size: 4
+  "REF_0x2000049c_t3":
+    address: 0x2000049c
+    size: 4
+  "REF_0x200004a0_t3":
+    address: 0x200004a0
+    size: 4
+  "REF_0x20000094_t3":
+    address: 0x20000094
+    size: 4
+  "REF_0x200004a8_t3":
+    address: 0x200004a8
+    size: 4
+  "REF_0x200004a4_t3":
+    address: 0x200004a4
+    size: 4
+  "REF_0x200004ac_t3":
+    address: 0x200004ac
+    size: 4
+  "REF_0x200004b0_t3":
+    address: 0x200004b0
+    size: 4
+  "REF_0x200004d4_t3":
+    address: 0x200004d4
+    size: 4
+  "REF_0x20000498_t3":
+    address: 0x20000498
+    size: 4
+  "REF_0x2000047c_t3":
+    address: 0x2000047c
+    size: 1
+  "REF_0x200004d8_t3":
+    address: 0x200004d8
+    size: 4
+  "REF_0x200004e0_t3":
+    address: 0x200004e0
+    size: 4
+  "REF_0x200004d0_t3":
+    address: 0x200004d0
+    size: 4
+  "REF_0x200004b4_t3":
+    address: 0x200004b4
+    size: 1
+  "REF_0x200004cc_t3":
+    address: 0x200004cc
+    size: 4
+  "REF_0x200004dc_t3":
+    address: 0x200004dc
+    size: 4
+  "REF_0x200004e4_t3":
+    address: 0x200004e4
+    size: 4
+  "REF_0x200004b5_t3":
+    address: 0x200004b5
+    size: 3
+  "REF_0x20000480_t3":
+    address: 0x20000480
+    size: 4
+  "REF_0x20000484_t3":
+    address: 0x20000484
+    size: 4
+  "REF_0x2000047d_t3":
+    address: 0x2000047d
+    size: 3
+  "REF_0x200001a8_t3":
+    address: 0x200001a8
+    size: 4
+  "REF_0x200001b0_t3":
+    address: 0x200001b0
+    size: 516
+  "REF_0x200001ac_t3":
+    address: 0x200001ac
+    size: 4
+  "REF_0x2000041c_t3":
+    address: 0x2000041c
+    size: 96

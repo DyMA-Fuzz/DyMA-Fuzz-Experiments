@@ -1,0 +1,49 @@
+known_buffers:
+  "SystemCoreClock_t1":
+    address: 0x20000000
+    size: 4
+  "aUSART1TxBuffer_t1":
+    address: 0x20000004
+    size: 78
+  "ubUSART1NbDataToTransmit_t1":
+    address: 0x20000052
+    size: 1
+  "ubUSART1NbDataToReceive_t1":
+    address: 0x20000053
+    size: 1
+  "aSPI1TxBuffer_t1":
+    address: 0x20000054
+    size: 78
+  "ubSPI1NbDataToTransmit_t1":
+    address: 0x200000a2
+    size: 1
+  "ubSPI1NbDataToReceive_t1":
+    address: 0x200000a3
+    size: 1
+  "completed.8655_t1":
+    address: 0x200000a4
+    size: 4
+  "object.8660_t1":
+    address: 0x200000a8
+    size: 1
+  "ubUSART1TransmissionComplete_t1":
+    address: 0x200000c0
+    size: 1
+  "ubSPI1TransmissionComplete_t1":
+    address: 0x200000c1
+    size: 1
+  "ubUSART1ReceptionComplete_t1":
+    address: 0x200000c2
+    size: 1
+  "ubSPI1ReceptionComplete_t1":
+    address: 0x200000c3
+    size: 1
+  "ubButtonPress_t1":
+    address: 0x200000c4
+    size: 1
+  "aUSART1RxBuffer_t1":
+    address: 0x200000c5
+    size: 78
+  "aSPI1RxBuffer_t1":
+    address: 0x20000113
+    size: 78

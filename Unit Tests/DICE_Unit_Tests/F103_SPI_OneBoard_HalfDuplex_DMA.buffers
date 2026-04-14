@@ -1,0 +1,31 @@
+known_buffers:
+  "SystemCoreClock_t1":
+    address: 0x20000000
+    size: 4
+  "aTxBuffer_t1":
+    address: 0x20000004
+    size: 146
+  "ubNbDataToTransmit_t1":
+    address: 0x20000096
+    size: 1
+  "ubNbDataToReceive_t1":
+    address: 0x20000097
+    size: 1
+  "completed.8655_t1":
+    address: 0x20000098
+    size: 4
+  "object.8660_t1":
+    address: 0x2000009c
+    size: 1
+  "ubTransmissionComplete_t1":
+    address: 0x200000b4
+    size: 1
+  "ubReceptionComplete_t1":
+    address: 0x200000b5
+    size: 1
+  "ubButtonPress_t1":
+    address: 0x200000b6
+    size: 1
+  "aRxBuffer_t1":
+    address: 0x200000b7
+    size: 146

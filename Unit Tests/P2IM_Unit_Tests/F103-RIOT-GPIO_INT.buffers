@@ -1,0 +1,130 @@
+known_buffers:
+  "heap_top_t1":
+    address: 0x20000200
+    size: 4
+  "idle_name_t1":
+    address: 0x20000204
+    size: 4
+  "main_name_t1":
+    address: 0x20000208
+    size: 4
+  "pm_blocker_t1":
+    address: 0x2000020c
+    size: 4
+  "_impure_ptr_t1":
+    address: 0x20000210
+    size: 4
+  "impure_data_t1":
+    address: 0x20000214
+    size: 1
+  "PTR___sf_fake_stdout_2000021c_t1":
+    address: 0x2000021c
+    size: 4
+  "PTR___sf_fake_stderr_20000220_t1":
+    address: 0x20000220
+    size: 4
+  "_tcb_name_offset_t1":
+    address: 0x20000274
+    size: 1
+  "max_threads_t1":
+    address: 0x20000275
+    size: 1
+  "runqueue_bitcache_t1":
+    address: 0x20000278
+    size: 4
+  "sched_active_pid_t1":
+    address: 0x2000027c
+    size: 2
+  "sched_active_thread_t1":
+    address: 0x20000280
+    size: 4
+  "sched_context_switch_request_t1":
+    address: 0x20000284
+    size: 4
+  "sched_num_threads_t1":
+    address: 0x20000288
+    size: 4
+  "sched_runqueues_t1":
+    address: 0x2000028c
+    size: 64
+  "sched_threads_t1":
+    address: 0x200002cc
+    size: 132
+  "isr_ctx[0]_t2":
+    address: 0x20000350
+    size: 12
+  "isr_ctx[1]_t2":
+    address: 0x2000035c
+    size: 12
+  "isr_ctx[2]_t2":
+    address: 0x20000368
+    size: 12
+  "isr_ctx_t1":
+    address: 0x20000350
+    size: 36
+  "crashed_t1":
+    address: 0x20000374
+    size: 4
+  "idle_stack_t1":
+    address: 0x20000378
+    size: 256
+  "main_stack_t1":
+    address: 0x20000478
+    size: 1536
+  "exti_ctx_t1":
+    address: 0x20000a78
+    size: 128
+  "callGPIO_t1":
+    address: 0x20000af8
+    size: 4
+  "locks_t1":
+    address: 0x20000afc
+    size: 8
+  "__malloc_free_list_t1":
+    address: 0x20000b04
+    size: 4
+  "__malloc_sbrk_start_t1":
+    address: 0x20000b08
+    size: 4
+  "__lock___atexit_recursive_mutex_t1":
+    address: 0x20000b0c
+    size: 1
+  "__lock___arc4random_mutex_t1":
+    address: 0x20000b0d
+    size: 1
+  "__lock___env_recursive_mutex_t1":
+    address: 0x20000b0e
+    size: 1
+  "__lock___sinit_recursive_mutex_t1":
+    address: 0x20000b0f
+    size: 1
+  "__lock___malloc_recursive_mutex_t1":
+    address: 0x20000b10
+    size: 1
+  "__lock___at_quick_exit_mutex_t1":
+    address: 0x20000b11
+    size: 1
+  "__lock___dd_hash_mutex_t1":
+    address: 0x20000b12
+    size: 1
+  "__lock___tz_mutex_t1":
+    address: 0x20000b13
+    size: 1
+  "__lock___sfp_recursive_mutex_t1":
+    address: 0x20000b14
+    size: 1
+  "REF_0x2000022c_t3":
+    address: 0x2000022c
+    size: 48
+  "REF_0x20000218_t3":
+    address: 0x20000218
+    size: 4
+  "REF_0x20000260_t3":
+    address: 0x20000260
+    size: 4
+  "REF_0x20000264_t3":
+    address: 0x20000264
+    size: 16
+  "REF_0x2000025c_t3":
+    address: 0x2000025c
+    size: 4

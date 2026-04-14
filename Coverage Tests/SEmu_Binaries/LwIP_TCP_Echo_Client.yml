@@ -1,0 +1,949 @@
+damper:
+  limit_lifecycle: true
+  registers:
+interrupt_triggers:
+  trigger:
+    every_nth_tick: 1000
+    fuzz_mode: fuzzed
+# Uncomment to work with DICE mode
+#mmio_models:
+#  passthrough:
+#    i2c1_cr1:
+#      addr: 0x40005400
+#      pc: 0xffffffff
+#    i2c1_cr2:
+#      addr: 0x40005404
+#      pc: 0xffffffff
+#    i2c1_oar1:
+#      addr: 0x40005408
+#      pc: 0xffffffff
+#    i2c1_oar2:
+#      addr: 0x4000540c
+#      pc: 0xffffffff
+#    i2c1_ccr:
+#      addr: 0x4000541c
+#      pc: 0xffffffff
+#    i2c1_trise:
+#      addr: 0x40005420
+#      pc: 0xffffffff
+#    gpioa_moder:
+#      addr: 0x40020000
+#      pc: 0xffffffff
+#    gpioa_otyper:
+#      addr: 0x40020004
+#      pc: 0xffffffff
+#    gpioa_ospeedr:
+#      addr: 0x40020008
+#      pc: 0xffffffff
+#    gpioa_pupdr:
+#      addr: 0x4002000c
+#      pc: 0xffffffff
+#    gpiob_moder:
+#      addr: 0x40020400
+#      pc: 0xffffffff
+#    gpiob_otyper:
+#      addr: 0x40020404
+#      pc: 0xffffffff
+#    gpiob_ospeedr:
+#      addr: 0x40020408
+#      pc: 0xffffffff
+#    gpiob_pupdr:
+#      addr: 0x4002040c
+#      pc: 0xffffffff
+#    gpiob_afrh:
+#      addr: 0x40020424
+#      pc: 0xffffffff
+#    gpioc_moder:
+#      addr: 0x40020800
+#      pc: 0xffffffff
+#    gpioc_otyper:
+#      addr: 0x40020804
+#      pc: 0xffffffff
+#    gpioc_ospeedr:
+#      addr: 0x40020808
+#      pc: 0xffffffff
+#    gpioc_pupdr:
+#      addr: 0x4002080c
+#      pc: 0xffffffff
+#    gpiod_moder:
+#      addr: 0x40020c00
+#      pc: 0xffffffff
+#    gpiod_otyper:
+#      addr: 0x40020c04
+#      pc: 0xffffffff
+#    gpiod_ospeedr:
+#      addr: 0x40020c08
+#      pc: 0xffffffff
+#    gpiod_pupdr:
+#      addr: 0x40020c0c
+#      pc: 0xffffffff
+#    gpiod_afrl:
+#      addr: 0x40020c20
+#      pc: 0xffffffff
+#    gpiod_afrh:
+#      addr: 0x40020c24
+#      pc: 0xffffffff
+#    gpioe_moder:
+#      addr: 0x40021000
+#      pc: 0xffffffff
+#    gpioe_otyper:
+#      addr: 0x40021004
+#      pc: 0xffffffff
+#    gpioe_ospeedr:
+#      addr: 0x40021008
+#      pc: 0xffffffff
+#    gpioe_pupdr:
+#      addr: 0x4002100c
+#      pc: 0xffffffff
+#    gpioe_afrh:
+#      addr: 0x40021024
+#      pc: 0xffffffff
+#    gpiof_moder:
+#      addr: 0x40021400
+#      pc: 0xffffffff
+#    gpiof_otyper:
+#      addr: 0x40021404
+#      pc: 0xffffffff
+#    gpiof_ospeedr:
+#      addr: 0x40021408
+#      pc: 0xffffffff
+#    gpiof_pupdr:
+#      addr: 0x4002140c
+#      pc: 0xffffffff
+#    gpiof_afrl:
+#      addr: 0x40021420
+#      pc: 0xffffffff
+#    gpiof_afrh:
+#      addr: 0x40021424
+#      pc: 0xffffffff
+#    gpiog_moder:
+#      addr: 0x40021800
+#      pc: 0xffffffff
+#    gpiog_otyper:
+#      addr: 0x40021804
+#      pc: 0xffffffff
+#    gpiog_ospeedr:
+#      addr: 0x40021808
+#      pc: 0xffffffff
+#    gpiog_pupdr:
+#      addr: 0x4002180c
+#      pc: 0xffffffff
+#    gpiog_afrl:
+#      addr: 0x40021820
+#      pc: 0xffffffff
+#    gpiog_afrh:
+#      addr: 0x40021824
+#      pc: 0xffffffff
+#    gpioh_moder:
+#      addr: 0x40021c00
+#      pc: 0xffffffff
+#    gpioh_otyper:
+#      addr: 0x40021c04
+#      pc: 0xffffffff
+#    gpioh_ospeedr:
+#      addr: 0x40021c08
+#      pc: 0xffffffff
+#    gpioh_pupdr:
+#      addr: 0x40021c0c
+#      pc: 0xffffffff
+#    gpioh_afrl:
+#      addr: 0x40021c20
+#      pc: 0xffffffff
+#    gpioh_afrh:
+#      addr: 0x40021c24
+#      pc: 0xffffffff
+#    gpioi_moder:
+#      addr: 0x40022000
+#      pc: 0xffffffff
+#    gpioi_otyper:
+#      addr: 0x40022004
+#      pc: 0xffffffff
+#    gpioi_ospeedr:
+#      addr: 0x40022008
+#      pc: 0xffffffff
+#    gpioi_pupdr:
+#      addr: 0x4002200c
+#      pc: 0xffffffff
+#    gpioi_afrl:
+#      addr: 0x40022020
+#      pc: 0xffffffff
+#    gpioi_afrh:
+#      addr: 0x40022024
+#      pc: 0xffffffff
+#    gpioj_moder:
+#      addr: 0x40022400
+#      pc: 0xffffffff
+#    gpioj_otyper:
+#      addr: 0x40022404
+#      pc: 0xffffffff
+#    gpioj_ospeedr:
+#      addr: 0x40022408
+#      pc: 0xffffffff
+#    gpioj_pupdr:
+#      addr: 0x4002240c
+#      pc: 0xffffffff
+#    gpiok_moder:
+#      addr: 0x40022800
+#      pc: 0xffffffff
+#    gpiok_otyper:
+#      addr: 0x40022804
+#      pc: 0xffffffff
+#    gpiok_ospeedr:
+#      addr: 0x40022808
+#      pc: 0xffffffff
+#    gpiok_pupdr:
+#      addr: 0x4002280c
+#      pc: 0xffffffff
+#    syscfg_memrmp:
+#      addr: 0x40013c00
+#      pc: 0xffffffff
+#    syscfg_pmc:
+#      addr: 0x40013c04
+#      pc: 0xffffffff
+#    syscfg_exticr1:
+#      addr: 0x40013c08
+#      pc: 0xffffffff
+#    syscfg_exticr2:
+#      addr: 0x40013c0c
+#      pc: 0xffffffff
+#    ltdc_sscr:
+#      addr: 0x40016808
+#      pc: 0xffffffff
+#    ltdc_bpcr:
+#      addr: 0x4001680c
+#      pc: 0xffffffff
+#    ltdc_awcr:
+#      addr: 0x40016810
+#      pc: 0xffffffff
+#    ltdc_twcr:
+#      addr: 0x40016814
+#      pc: 0xffffffff
+#    ltdc_gcr:
+#      addr: 0x40016818
+#      pc: 0xffffffff
+#    ltdc_l2cfblr:
+#      addr: 0x40016930
+#      pc: 0xffffffff
+#    dma2d_oor:
+#      addr: 0x4002b040
+#      pc: 0xffffffff
+#    dma2d_nlr:
+#      addr: 0x4002b044
+#      pc: 0xffffffff
+#    rcc_apb1enr:
+#      addr: 0x40023840
+#      pc: 0xffffffff
+#    rcc_apb2enr:
+#      addr: 0x40023844
+#      pc: 0xffffffff
+#    eth_dmatpdr:
+#      addr: 0x40029004
+#      pc: 0xffffffff
+#    eth_dmarpdr:
+#      addr: 0x40029008
+#      pc: 0xffffffff
+#  bitextract:
+#    eth_dmabmr:
+#      access_size: 4
+#      addr: 0x40029000
+#      left_shift: 0
+#      mask: 0xfffffff
+#      pc: 0xffffffff
+#      size: 4
+memory_map:
+  ram:
+    base_addr: 0x20000000
+    permissions: rw-
+    size: 0x100000
+  external_framebuffer:
+    base_addr: 0xc0000000
+    permissions: rw-
+    size: 0x4000000
+  mmio:
+    base_addr: 0x40000000
+    permissions: rw-
+    size: 0x20000000
+  nvic:
+    base_addr: 0xe0000000
+    permissions: rw-
+    size: 0x10000000
+  irq_ret:
+    base_addr: 0xfffff000
+    permissions: --x
+    size: 0x1000
+  isr_vector:
+    is_entry: true
+    base_addr: 0x08000000
+    permissions: r-x
+    size: 0x13fec
+    file: LwIP_TCP_Echo_Client.elf
+    file_offset: 0x10000
+    file_size: 0x13fec
+    ivt_offset: 0x0
+  data:
+    base_addr: 0x08013fec
+    permissions: r--
+    size: 0x138
+    file: LwIP_TCP_Echo_Client.elf
+    file_offset: 0x30000
+    file_size: 0x138
+  stm32_uid_regs:
+    base_addr: 0x1ffff000
+    permissions: rw-
+    size: 0x1000
+  crash_region:
+    base_addr: 0xa0000000
+    permissions: rw-
+    size: 0x1000
+symbols:
+  0x00000000: 
+  0x08000000: g_pfnVectors
+  0x080001b0: 
+  0x0800d618: memp_RX_POOL
+  0x08013fdc: __exidx_start
+  0x08013fe4: __exidx_end
+  0x08013fe8: __init_array_end
+  0x20000000: _sdata
+  0x10000000: _sccmram
+  0x20000138: _edata
+  0x2000b25c: __bss_end__
+  0x080005b4: LoopCopyDataInit
+  0x080005ac: CopyDataInit
+  0x080005c8: LoopFillZerobss
+  0x080005c2: FillZerobss
+  0x080005f4: Default_Handler
+  0x0800d600: __EH_FRAME_BEGIN__
+  0x080001b1: __do_global_dtors_aux
+  0x080001d5: frame_dummy
+  0x2000013c: object.0
+  0x20000154: heap_end.0
+  0x08000801: low_level_output
+  0x200003b0: memp_tab_RX_POOL
+  0x0800d624: CSWTCH.24
+  0x0800d62c: CSWTCH.25
+  0x2000024c: RxAllocStatus
+  0x08000da5: tcp_echoclient_send
+  0x08000ddf: tcp_echoclient_sent
+  0x08000df3: tcp_echoclient_connection_close
+  0x08000e25: tcp_echoclient_recv
+  0x08000ea5: tcp_echoclient_connected
+  0x08000f61: tcp_echoclient_poll
+  0x080018ed: I2Cx_Init
+  0x080019c1: I2Cx_Read
+  0x080019fd: I2Cx_Write
+  0x08001a31: I2Cx_ReadMultiple
+  0x20006a3c: heval_I2c
+  0x20006a90: I2C_IT_Enabled.0
+  0x08001ca5: LL_FillBuffer
+  0x20006a94: hdma2d_eval
+  0x20006b7c: ActiveLayer
+  0x20006b80: DrawProp
+  0x20006b98: periph_clk_init_struct.0
+  0x20006bc8: PCLK_profile
+  0x200000b8: sdramstatus.1
+  0x20006bcc: Command
+  0x20006bdc: sdramHandle
+  0x20006c10: dmaHandle.0
+  0x20006c70: Timing
+  0x080026d1: DMA_CalcBaseAndBitshift
+  0x0801134a: flagBitshiftOffset.0
+  0x08002851: DMA2D_SetConfig
+  0x08002aed: ETH_Prepare_Tx_Descriptors
+  0x08002c41: ETH_SetMACConfig
+  0x08002d49: ETH_SetDMAConfig
+  0x08002df5: ETH_FlushTransmitFIFO
+  0x08002e25: ETH_UpdateDescriptor
+  0x080037c1: I2C_IsAcknowledgeFailed
+  0x080037f5: I2C_WaitOnFlagUntilTimeout
+  0x08003859: I2C_WaitOnMasterAddressFlagUntilTimeout
+  0x080038cf: I2C_WaitOnRXNEFlagUntilTimeout
+  0x0800392d: I2C_WaitOnBTFFlagUntilTimeout
+  0x08003979: I2C_WaitOnTXEFlagUntilTimeout
+  0x080039c5: I2C_RequestMemoryWrite
+  0x08003a75: I2C_RequestMemoryRead
+  0x08004317: LTDC_SetConfig
+  0x08004f31: dhcp_set_state
+  0x08004f41: dhcp_option_short
+  0x08004f79: dhcp_option
+  0x08004fb5: dhcp_option_byte
+  0x08004fe5: dhcp_option_long
+  0x0800502d: dhcp_create_msg
+  0x08005155: dhcp_option_trailer
+  0x0800519d: dhcp_discover
+  0x08005289: dhcp_check
+  0x080052b5: dhcp_bind
+  0x080053c5: dhcp_inc_pcb_refcount
+  0x0800572d: dhcp_recv
+  0x08005431: dhcp_dec_pcb_refcount
+  0x08005469: dhcp_reboot.isra.0
+  0x0800556d: dhcp_handle_ack.isra.0
+  0x080055c9: dhcp_select.isra.0
+  0x08011352: dhcp_discover_request_options
+  0x20006c90: xid.0
+  0x20006c94: dhcp_pcb
+  0x20006c98: dhcp_pcb_refcount
+  0x080060c5: etharp_free_entry
+  0x080060ed: etharp_find_entry
+  0x0800620d: etharp_raw
+  0x080064f1: etharp_output_to_arp_index
+  0x20006cc4: arp_table
+  0x20006db4: etharp_cached_entry
+  0x08006809: icmp_send_response
+  0x080069e1: ip4_input_accept
+  0x20006db6: ip_id
+  0x20006db8: str.0
+  0x08006de5: ip_reass_dequeue_datagram
+  0x08006e29: ip_reass_free_complete_datagram
+  0x08006f11: ip_reass_remove_oldest_datagram
+  0x08006f89: ip_frag_free_pbuf_custom_ref
+  0x08006fb5: ipfrag_free_pbuf_custom
+  0x20006dc8: reassdatagrams
+  0x20006dcc: ip_reass_pbufcount
+  0x20006de8: ram
+  0x20006dec: ram_end
+  0x20006df0: lfree
+  0x08007a6d: do_memp_free_pool
+  0x08007a9d: do_memp_malloc_pool.isra.0
+  0x20009608: memp_tab_PBUF_POOL
+  0x2000a690: memp_tab_PBUF
+  0x2000a738: memp_tab_SYS_TIMEOUT
+  0x2000a7e0: memp_tab_FRAG_PBUF
+  0x2000a950: memp_tab_REASSDATA
+  0x2000a9f8: memp_tab_TCP_SEG
+  0x2000aa80: memp_tab_TCP_PCB_LISTEN
+  0x2000ab14: memp_tab_TCP_PCB
+  0x2000b10c: memp_tab_UDP_PCB
+  0x08007bcd: netif_null_output_ip4
+  0x08007bd5: netif_issue_reports
+  0x08007c19: netif_do_set_ipaddr.isra.0
+  0x2000b1d4: netif_num
+  0x08007f0d: pbuf_add_header_impl
+  0x08008611: tcp_new_port
+  0x08008665: tcp_close_shutdown_fin
+  0x08008dc9: tcp_close_shutdown
+  0x080091c5: tcp_netif_ip_addr_changed_pcblist
+  0x08009201: tcp_kill_state
+  0x08011400: tcp_persist_backoff
+  0x08011407: tcp_backoff
+  0x08011414: tcp_state_str
+  0x200000c8: tcp_port
+  0x200000cc: iss.0
+  0x2000b1f0: tcp_timer_ctr
+  0x2000b1f8: tcp_timer
+  0x08009531: tcp_get_next_optbyte
+  0x08009559: tcp_parseopt
+  0x080095ed: tcp_input_delayed_close
+  0x08009645: tcp_free_acked_segments.constprop.0
+  0x08009705: tcp_receive
+  0x2000b1fc: tcp_optidx
+  0x2000b200: tcphdr_opt2
+  0x2000b204: tcphdr_opt1len
+  0x2000b208: tcphdr
+  0x2000b20c: tcphdr_optlen
+  0x2000b20e: recv_flags
+  0x2000b210: recv_acked
+  0x2000b214: ackno
+  0x2000b218: flags
+  0x2000b21c: seqno
+  0x2000b220: tcplen
+  0x2000b224: inseg
+  0x2000b234: recv_data
+  0x0800a569: tcp_output_segment_busy
+  0x0800a595: tcp_pbuf_prealloc
+  0x0800a62d: tcp_create_segment
+  0x0800a711: tcp_output_alloc_header_common.constprop.0
+  0x0800a795: tcp_output_alloc_header.constprop.0
+  0x0800a7e1: tcp_output_fill_options.constprop.0
+  0x0800a801: tcp_output_control_segment
+  0x0800b809: sys_timeout_abs
+  0x0800b86d: lwip_cyclic_timer
+  0x0800b911: tcpip_tcp_timer
+  0x2000b23c: next_timeout
+  0x2000b240: current_timeout_due_time
+  0x2000b244: tcpip_tcp_timer_active
+  0x200000d0: udp_port
+  0x0800c625: std
+  0x0800c9ad: sbrk_aligned
+  0x0800cd8d: __sfputc_r
+  0x200000d8: impure_data
+  0x080005f5: DMA1_Stream3_IRQHandler
+  0x0800d5f1: _malloc_usable_size_r
+  0x08011342: APBPrescTable
+  0x20002ddc: LCD_CacheBuffer_yptr_bottom_bak
+  0x080006e9: DHCP_Process
+  0x0800821d: pbuf_realloc
+  0x0800d489: _isatty_r
+  0x0800c2d5: strcpy
+  0x08009361: tcp_next_iss
+  0x08000fe5: LCD_LOG_Init
+  0x080013e1: stmpe811_Reset
+  0x08000639: _getpid
+  0x0800c12d: _puts_r
+  0x080015cd: stmpe811_SetITPolarity
+  0x0800870d: tcp_update_rcv_ann_wnd
+  0x0800d4a9: _lseek_r
+  0x08000d8b: DebugMon_Handler
+  0x20002dda: LCD_CacheBuffer_yptr_top_bak
+  0x2000b1d8: netif_list
+  0x08003309: HAL_ETH_PMTCallback
+  0x080085d9: pbuf_clone
+  0x0800b241: tcp_rst
+  0x08001585: stmpe811_DisableITSource
+  0x080026fd: HAL_DMA_Init
+  0x080094f5: tcp_netif_ip_addr_changed
+  0x08001d39: BSP_LCD_LayerDefaultInit
+  0x08001c8d: IOE_ReadMultiple
+  0x08004def: FMC_SDRAM_Init
+  0x08006471: etharp_request
+  0x0800d5c9: _kill_r
+  0x08001621: stmpe811_TS_ITStatus
+  0x0800c0fd: iprintf
+  0x08005e25: dhcp_start
+  0x08007ac9: memp_init_pool
+  0x08004acd: HAL_RCC_GetPCLK1Freq
+  0x0801135c: ip_addr_any
+  0x08002629: HAL_NVIC_SetPriority
+  0x08005b49: dhcp_network_changed
+  0x08001569: stmpe811_TS_EnableIT
+  0x20002d9c: recev_buf
+  0x0800d3e3: __sseek
+  0x0800c6d5: __sinit
+  0x0800be85: udp_remove
+  0x0800c2e5: __swbuf_r
+  0x08000d83: HardFault_Handler
+  0x0800bc39: udp_sendto_if_src
+  0x0800c679: __sfmoreglue
+  0x08007b9d: memp_free
+  0x0800d4d9: __malloc_unlock
+  0x0800355d: HAL_ETH_SetMDIOClockRange
+  0x00000400: _Min_Stack_Size
+  0x0800805d: pbuf_free
+  0x08008829: tcp_recv
+  0x08001807: stmpe811_IO_EnablePinIT
+  0x08000d8d: SysTick_Handler
+  0x080113e4: memp_UDP_PCB
+  0x08008305: pbuf_cat
+  0x20002d98: echoclient_pcb
+  0x0800379d: HAL_GPIO_WritePin
+  0x0800c0b9: memmove
+  0x0800292f: HAL_DMA2D_Start
+  0x080062e9: etharp_cleanup_netif
+  0x0800d654: COM_TX_PIN
+  0x08013fec: _sidata
+  0x08004ac1: HAL_RCC_GetHCLKFreq
+  0x08000d81: NMI_Handler
+  0x0800268d: HAL_NVIC_EnableIRQ
+  0x20006dd0: ip_data
+  0x0800b6f1: tcp_keepalive
+  0x0800492d: HAL_RCC_GetSysClockFreq
+  0x0800649d: etharp_tmr
+  0x08009239: tcp_alloc
+  0x0800c029: __errno
+  0x08004dbf: HAL_SDRAM_ProgramRefreshRate
+  0x0800bd69: udp_sendto_if
+  0x080015b9: stmpe811_TS_DisableIT
+  0x08003b7d: HAL_I2C_Init
+  0x08003ccd: HAL_I2C_MspDeInit
+  0x08008821: tcp_arg
+  0x0800b949: sys_timeouts_init
+  0x2000b1f1: tcp_active_pcbs_changed
+  0x080037a9: HAL_GPIO_EXTI_IRQHandler
+  0x0800253d: HAL_MspInit
+  0x2000b1e8: tcp_active_pcbs
+  0x08002195: BSP_LCD_DisplayStringAt
+  0x08007ee1: netif_set_link_callback
+  0x0800d465: _fstat_r
+  0x2000b248: udp_pcbs
+  0x08004f1d: FMC_SDRAM_ProgramRefreshRate
+  0x2000b258: errno
+  0x20006ad4: hltdc_eval
+  0x0800bf19: ethernet_input
+  0x080017ab: stmpe811_IO_SetEdgeMode
+  0x08004425: HAL_LTDC_Init
+  0x080082dd: pbuf_ref
+  0x08001dd5: BSP_LCD_SetBackColor
+  0x08003089: HAL_ETH_Start
+  0x08008f61: tcp_recv_null
+  0x08006311: etharp_input
+  0x080028d7: HAL_DMA2D_Init
+  0x08003209: HAL_ETH_ReadData
+  0x08004559: HAL_PWREx_EnableOverDrive
+  0x0800af45: tcp_enqueue_flags
+  0x08008f25: tcp_close
+  0x08007f71: pbuf_alloc_reference
+  0x08008779: tcp_recved
+  0x080088cd: tcp_pcb_purge
+  0x080035d1: HAL_GPIO_Init
+  0x20000078: BUTTON_PORT
+  0x08000ff9: LCD_LOG_SetHeader
+  0x08001c85: IOE_Write
+  0x08011440: lwip_cyclic_timers
+  0x08004e65: FMC_SDRAM_Timing_Init
+  0x0800c09d: memcpy
+  0x08002eb5: HAL_ETH_Init
+  0x08007699: mem_free
+  0x2000b1ec: tcp_ticks
+  0x2000b1e4: tcp_listen_pcbs
+  0x08003543: HAL_ETH_SetMACConfig
+  0x0800b6bd: tcp_rexmit_rto
+  0x0800c66d: _cleanup_r
+  0x0800cb8d: _svfiprintf_r
+  0x080020ad: BSP_LCD_DrawPixel
+  0x08009359: tcp_new
+  0x080113c0: memp_TCP_SEG
+  0x08001b31: BSP_PB_Init
+  0x08008491: pbuf_copy_partial
+  0x080113d8: memp_TCP_PCB
+  0x2000a9fc: memp_memory_TCP_SEG_base
+  0x080002a1: __aeabi_uldivmod
+  0x0800b8a1: sys_timeout
+  0x0800c209: puts
+  0x0800e9a2: Font20_Table
+  0x08006d13: ip4_addr_isbroadcast_u32
+  0x080025dd: HAL_Delay
+  0x200000bc: SystemCoreClock
+  0x08001627: stmpe811_ClearGlobalIT
+  0x080028d5: HAL_DMA2D_MspInit
+  0x080075fd: inet_chksum_pbuf
+  0x0800851d: pbuf_take
+  0x08003305: HAL_ETH_RxCpltCallback
+  0x0800c905: malloc
+  0x200000c0: uwTickFreq
+  0x08000bed: HAL_ETH_RxLinkCallback
+  0x080016bf: stmpe811_IO_Start
+  0x08000885: ETH_PHY_IO_Init
+  0x0800d569: _raise_r
+  0x0800067b: _fstat
+  0x08006899: icmp_input
+  0x0800c465: __assert_func
+  0x08000d89: UsageFault_Handler
+  0x08007cc5: netif_add
+  0x0800133b: DP83848_GetLinkState
+  0x08002a65: HAL_DMA2D_ConfigLayer
+  0x08008811: tcp_segs_free
+  0x0800adad: tcp_split_unsent_seg
+  0x20006a38: stmpe811
+  0x0800d5ed: _getpid_r
+  0x20002cf8: gnetif
+  0x08001e55: BSP_LCD_FillRect
+  0x08009395: tcp_eff_send_mss_netif
+  0x0800d63a: GPIO_PIN
+  0x080113cc: memp_TCP_PCB_LISTEN
+  0x08001f11: BSP_LCD_InitEx
+  0x080002d1: __udivmoddi4
+  0x08002479: BSP_SDRAM_Init
+  0x0800d369: _sbrk_r
+  0x0800a871: tcp_write
+  0x0800d650: COM_TX_AF
+  0x0800b685: tcp_rexmit_rto_commit
+  0x0800d545: _read_r
+  0x20006c8c: uwTick
+  0x20002dd8: LCD_CacheBuffer_yptr_bottom
+  0x080069d9: icmp_time_exceeded
+  0x080091bd: tcp_abort
+  0x080026a9: HAL_SYSTICK_Config
+  0x080006c1: Ethernet_Link_Periodic_Handle
+  0x080014c5: stmpe811_Init
+  0x2000960c: memp_memory_PBUF_POOL_base
+  0x08000685: _isatty
+  0x2000b24e: __lock___sinit_recursive_mutex
+  0x08013e94: _global_impure_ptr
+  0x080044fd: HAL_LTDC_ConfigLayer
+  0x2000019c: EthHandle
+  0x080007fd: ETH_PHY_IO_DeInit
+  0x0800d4e5: _realloc_r
+  0x2000015c: EthernetLinkTimer
+  0x0800c035: __libc_init_array
+  0x0800d435: abort
+  0x0800bfb9: ethernet_output
+  0x080005f9: _sbrk
+  0x0800838d: pbuf_copy
+  0x0800b155: tcp_rexmit
+  0x20000040: stmpe811_ts_drv
+  0x08003ccf: HAL_I2C_DeInit
+  0x080007d1: DHCP_Periodic_Handle
+  0x20002dd4: LCD_CacheBuffer_xptr
+  0x08002259: BSP_SDRAM_Initialization_sequence
+  0x08000f91: tcp_echoclient_connect
+  0x0800d601: _init
+  0x2000a7e4: memp_memory_FRAG_PBUF_base
+  0x08007df1: netif_set_up
+  0x08001675: stmpe811_IO_InitPin
+  0x08001ca1: IOE_Delay
+  0x080113f0: tcp_pcb_lists
+  0x08001065: LCD_LOG_SetFooter
+  0x08001e05: BSP_LCD_GetFont
+  0x080113b4: memp_REASSDATA
+  0x200000a8: Font16
+  0x0801139c: memp_SYS_TIMEOUT
+  0x08001c89: IOE_Read
+  0x08007ee9: netif_get_by_index
+  0x08004101: HAL_I2C_Mem_Read
+  0x080005a5: Reset_Handler
+  0x08007ff5: pbuf_remove_header
+  0x080073c1: ip4_frag
+  0x08007661: mem_init
+  0x080027fd: HAL_DMA_DeInit
+  0x2000b24c: __lock___malloc_recursive_mutex
+  0x0800b06d: tcp_send_fin
+  0x0800b331: tcp_output
+  0x08000fbd: LCD_LOG_DeInit
+  0x0800d652: COM_RX_PIN
+  0x200000c4: uwTickPrio
+  0x08002585: HAL_Init
+  0x080077f9: mem_trim
+  0x200000a0: Font12
+  0x0800c7d1: fiprintf
+  0x2000b238: tcp_input_pcb
+  0x0800b2cd: tcp_send_empty_ack
+  0x080016e7: stmpe811_IO_EnableAF
+  0x0800b1d9: tcp_rexmit_fast
+  0x080008b1: ETH_PHY_IO_WriteReg
+  0x0800347f: HAL_ETH_GetMACConfig
+  0x08013f48: __sf_fake_stderr
+  0x08007de5: netif_set_default
+  0x0800be61: udp_recv
+  0x08000d75: HAL_GPIO_EXTI_Callback
+  0x2000b260: end
+  0x0800d642: BUTTON_PIN
+  0x08000911: HAL_ETH_MspInit
+  0x0800c837: __retarget_lock_release_recursive
+  0x20002dde: LCD_CacheBuffer_yptr_invert
+  0x08007e25: netif_set_down
+  0x08008125: pbuf_alloc
+  0x08007e5d: netif_set_link_up
+  0x0800cad5: __ssputs_r
+  0x0800330d: HAL_ETH_IRQHandler
+  0x08001451: stmpe811_TS_DetectTouch
+  0x080006a9: ethernet_link_status_updated
+  0x08011390: memp_PBUF
+  0x0800cdbb: __sfputs_r
+  0x20000090: Font24
+  0x0800c6a5: __sfp_lock_acquire
+  0x08000201: memchr
+  0x08011358: ip_addr_broadcast
+  0x08006fe9: ip_reass_tmr
+  0x0800c915: _free_r
+  0x20000068: GPIO_PORT
+  0x20000310: DMATxDscrTab
+  0x0800bde9: udp_connect
+  0x08001165: __io_putchar
+  0x20002de0: LCD_Lock
+  0x08004ed1: FMC_SDRAM_SendCommand
+  0x00000200: _Min_Heap_Size
+  0x08007c6d: netif_set_addr
+  0x08005ba1: dhcp_arp_reply
+  0x08011332: AHBPrescTable
+  0x08000ba5: HAL_ETH_RxAllocateCallback
+  0x0800c219: rand
+  0x08000689: _lseek
+  0x080086dd: tcp_free
+  0x08007b3d: memp_malloc
+  0x0800b741: tcp_zero_window_probe
+  0x08001d09: BSP_LCD_GetXSize
+  0x20006c99: dhcp_rx_options_given
+  0x08006045: dhcp_fine_tmr
+  0x08001611: stmpe811_ReadGITStatus
+  0x08000d91: EXTI15_10_IRQHandler
+  0x2000a694: memp_memory_PBUF_base
+  0x08007fed: pbuf_add_header
+  0x08001409: stmpe811_ReadID
+  0x08007599: lwip_htons
+  0x200003b4: memp_memory_RX_POOL_base
+  0x08004989: HAL_RCC_ClockConfig
+  0x08006cf1: ip4_output_if
+  0x08002605: HAL_NVIC_SetPriorityGrouping
+  0x2000b1e0: tcp_bound_pcbs
+  0x080087f5: tcp_seg_free
+  0x0800d94e: Font12_Table
+  0x080113a8: memp_FRAG_PBUF
+  0x200000b0: Font20
+  0x2000aa84: memp_memory_TCP_PCB_LISTEN_base
+  0x08001251: DP83848_RegisterBusIO
+  0x08001707: stmpe811_TS_Start
+  0x080086c5: tcp_init
+  0x080093d1: tcp_connect
+  0x0800d445: _close_r
+  0x08007935: mem_malloc
+  0x080022e9: BSP_SDRAM_MspInit
+  0x080014f5: stmpe811_EnableGlobalIT
+  0x20002de1: LCD_Scrolled
+  0x2000a954: memp_memory_REASSDATA_base
+  0x0800ddc2: Font16_Table
+  0x20000014: stmpe811_io_drv
+  0x08001db1: BSP_LCD_SelectLayer
+  0x0800c07d: memcmp
+  0x08003307: HAL_ETH_ErrorCallback
+  0x08007ead: netif_set_link_down
+  0x08005c65: dhcp_renew
+  0x0800c389: __swsetup_r
+  0x080005a1: __aeabi_idiv0
+  0x0800c745: __sfp
+  0x08003d01: HAL_I2C_Master_Receive
+  0x08002235: BSP_LCD_DisplayStringAtLine
+  0x0800c6c9: __sinit_lock_release
+  0x08006a15: ip4_route
+  0x0800166f: stmpe811_TS_ClearIT
+  0x0800d389: __sread
+  0x080025d1: HAL_GetTick
+  0x20000084: COM_TX_PORT
+  0x0800d4cd: __malloc_lock
+  0x0800c5ad: _fflush_r
+  0x08001631: stmpe811_IO_ClearIT
+  0x08013f68: __sf_fake_stdin
+  0x08001c09: IOE_Init
+  0x0800c835: __retarget_lock_acquire_recursive
+  0x0800f87a: Font24_Table
+  0x08001489: stmpe811_TS_GetXY
+  0x20002d34: data
+  0x0800c0ed: memset
+  0x080015a5: stmpe811_IO_DisableIT
+  0x08000d85: MemManage_Handler
+  0x20002dd6: LCD_CacheBuffer_yptr_top
+  0x08011384: memp_PBUF_POOL
+  0x08000c21: main
+  0x0800d656: Font8_Table
+  0x08004d41: HAL_SDRAM_MspInit
+  0x0800c833: __retarget_lock_init_recursive
+  0x0800143f: stmpe811_IO_ITStatus
+  0x08006bf9: ip4_output_if_src
+  0x0800804d: pbuf_header_force
+  0x08014124: _siccmram
+  0x080069d1: icmp_dest_unreach
+  0x0800330b: HAL_ETH_WakeUpCallback
+  0x08008859: tcp_sent
+  0x0800d407: __sclose
+  0x0800759f: lwip_htonl
+  0x08001513: stmpe811_DisableGlobalIT
+  0x080010e9: LCD_LOG_UpdateDisplay
+  0x0800c9ed: _malloc_r
+  0x080008cd: ethernetif_input
+  0x08007b0d: memp_malloc_pool
+  0x080075a3: lwip_standard_chksum
+  0x20002ddf: LCD_ScrollActive
+  0x08001dbd: BSP_LCD_SetTextColor
+  0x080013cf: stmpe811_IO_WritePin
+  0x08001ead: BSP_LCD_ClockConfig
+  0x2000b110: memp_memory_UDP_PCB_base
+  0x20000088: COM_RX_PORT
+  0x0800bb6d: udp_bind
+  0x0800909d: tcp_tmr
+  0x0800659d: etharp_query
+  0x20002de4: LCD_CacheBuffer
+  0x08007641: lwip_init
+  0x20000250: DP83848
+  0x080066c9: etharp_output
+  0x08004311: HAL_I2C_GetState
+  0x080024f1: SystemInit
+  0x20000270: DMARxDscrTab
+  0x080030f5: HAL_ETH_Stop
+  0x0800beed: udp_netif_ip_addr_changed
+  0x0800152f: stmpe811_EnableITSource
+  0x0800a559: tcp_trigger_input_pcb_close
+  0x0800d60d: _fini
+  0x08007fb9: pbuf_alloced_custom
+  0x0800c295: siprintf
+  0x080082cd: pbuf_clen
+  0x080033e5: HAL_ETH_ReadPHYRegister
+  0x080020d9: BSP_LCD_DisplayChar
+  0x08004423: HAL_LTDC_MspInit
+  0x0800d411: _write_r
+  0x08002541: HAL_InitTick
+  0x08000d99: ETH_IRQHandler
+  0x0800d041: _printf_common
+  0x200000d4: _impure_ptr
+  0x08008925: tcp_slowtmr
+  0x0800c4a1: __sflush_r
+  0x080025b9: HAL_IncTick
+  0x0800154d: stmpe811_IO_EnableIT
+  0x08000881: ETH_PHY_IO_GetTick
+  0x08001279: DP83848_Init
+  0x08000895: ETH_PHY_IO_ReadReg
+  0x08003b79: HAL_I2C_MspInit
+  0x08000ad5: ethernetif_init
+  0x20000158: DHCP_state
+  0x0800b0cd: tcp_rexmit_rto_prepare
+  0x0800c839: __swhatbuf_r
+  0x20030000: _estack
+  0x2000b1f4: tcp_tw_pcbs
+  0x0800090d: sys_now
+  0x0800b9bd: udp_input
+  0x20000160: DHCPfineTimer
+  0x08000659: _write
+  0x0800d64e: COM_RX_AF
+  0x08005d69: dhcp_release_and_stop
+  0x08001ded: BSP_LCD_SetFont
+  0x08006dd9: ip4addr_ntoa
+  0x08006d49: ip4addr_ntoa_r
+  0x08007c69: netif_init
+  0x08001d21: BSP_LCD_GetYSize
+  0x0800142d: stmpe811_IO_ReadPin
+  0x20002dd0: LCD_LineColor
+  0x2000b1dc: netif_default
+  0x08008d11: tcp_pcb_remove
+  0x0800d3ab: __swrite
+  0x080045cd: HAL_RCC_OscConfig
+  0x08008379: pbuf_chain
+  0x08000a4d: ethernet_link_check_state
+  0x080090c1: tcp_abandon
+  0x0800cde1: _vfprintf_r
+  0x0800b8dd: tcp_timer_needed
+  0x0800c7f5: _fwalk_reent
+  0x08007af1: memp_init
+  0x08009035: tcp_fasttmr
+  0x08004aed: HAL_RCCEx_PeriphCLKConfig
+  0x0800063d: _kill
+  0x08008fa9: tcp_process_refused_data
+  0x0800c6b1: __sfp_lock_release
+  0x08001a7d: BSP_LED_Init
+  0x20006ca4: dhcp_rx_options_val
+  0x08013f88: __sf_fake_stdout
+  0x08003303: HAL_ETH_TxCpltCallback
+  0x08001c0d: IOE_ITConfig
+  0x2000ab18: memp_memory_TCP_PCB_base
+  0x08001825: stmpe811_IO_Config
+  0x0800068d: _read
+  0x2000a73c: memp_memory_SYS_TIMEOUT_base
+  0x080020a5: BSP_LCD_Init
+  0x20002d30: message_count
+  0x080015ef: stmpe811_SetITType
+  0x0800064d: _exit
+  0x08005ecd: dhcp_coarse_tmr
+  0x2000008c: COM_USART
+  0x20000164: TxConfig
+  0x08000d87: BusFault_Handler
+  0x0800c885: __smakebuf_r
+  0x08008885: tcp_poll
+  0x080001f1: strlen
+  0x0800d11d: _printf_i
+  0x0800b9a5: udp_init
+  0x20006df4: ram_heap
+  0x0800bed1: udp_new
+  0x2000b254: __malloc_sbrk_start
+  0x08003fe1: HAL_I2C_Mem_Write
+  0x08002963: HAL_DMA2D_PollForTransfer
+  0x0801146c: ethbroadcast
+  0x0800085d: pbuf_free_custom
+  0x2000b250: __malloc_free_list
+  0x080016a1: stmpe811_IO_DisableAF
+  0x08001e1d: BSP_LCD_Clear
+  0x08003159: HAL_ETH_Transmit
+  0x08004d43: HAL_SDRAM_Init
+  0x0800d648: BUTTON_IRQn
+  0x08007b75: memp_free_pool
+  0x08007015: ip4_reass
+  0x08011468: lwip_num_cyclic_timers
+  0x08011360: memp_pools
+  0x08009b71: tcp_input
+  0x08006a71: ip4_input
+  0x08003435: HAL_ETH_WritePHYRegister
+  0x08005d49: dhcp_supplied_address
+  0x20002de2: LCD_ScrollBackStep
+  0x08011472: ethzero
+  0x0800b96d: sys_check_timeouts
+  0x2000b24d: __lock___sfp_recursive_mutex
+  0x0800d5b9: raise
+  0x08000675: _close
+  0x0800c6bd: __sinit_lock_acquire
+  0x08004d83: HAL_SDRAM_SendCommand
+  0x20000098: Font8

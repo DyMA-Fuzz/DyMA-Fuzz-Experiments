@@ -1,0 +1,52 @@
+known_buffers:
+  "GPDMA_LUTPerAddr_t1":
+    address: 0x10000000
+    size: 120
+  "source_t1":
+    address: 0x10000078
+    size: 16
+  "dest_t1":
+    address: 0x10000088
+    size: 16
+  "dmaXfers_t1":
+    address: 0x10000098
+    size: 4
+  "compPass_t1":
+    address: 0x1000009c
+    size: 4
+  "dmaCh_t1":
+    address: 0x100000a0
+    size: 1
+  "seed_t1":
+    address: 0x100000a4
+    size: 4
+  "On_t1":
+    address: 0x100000a8
+    size: 1
+  "audio_usb_pll_freq_t1":
+    address: 0x100000ac
+    size: 8
+  "ChannelHandlerArray_t1":
+    address: 0x100000b4
+    size: 8
+  "_extra_t1":
+    address: 0x100000bc
+    size: 4
+  "__Ciob_t1":
+    address: 0x100000c0
+    size: 320
+  "errno_t1":
+    address: 0x10000200
+    size: 4
+  "__heaps_t1":
+    address: 0x10000204
+    size: 4
+  "__end_of_heap_t1":
+    address: 0x10000208
+    size: 4
+  "isDmaTxfCompleted_t1":
+    address: 0x1000020c
+    size: 1
+  "SystemCoreClock_t1":
+    address: 0x10000210
+    size: 4

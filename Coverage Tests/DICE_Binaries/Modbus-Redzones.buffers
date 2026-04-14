@@ -1,0 +1,242 @@
+known_buffers:
+  "uwTickPrio_t1":
+    address: 0x20000000
+    size: 4
+  "uwTickFreq_t1":
+    address: 0x20000004
+    size: 1
+  "uxCriticalNesting_t1":
+    address: 0x20000008
+    size: 4
+  "SystemCoreClock_t1":
+    address: 0x2000000c
+    size: 4
+  "impure_data_t1":
+    address: 0x20000010
+    size: 1
+  "PTR_DAT_20000014_t1":
+    address: 0x20000014
+    size: 4
+  "PTR_DAT_20000018_t1":
+    address: 0x20000018
+    size: 4
+  "PTR_DAT_2000001c_t1":
+    address: 0x2000001c
+    size: 4
+  "__atexit_recursive_mutex_t1":
+    address: 0x20000438
+    size: 4
+  "completed.8655_t1":
+    address: 0x2000043c
+    size: 4
+  "object.8660_t1":
+    address: 0x20000440
+    size: 1
+  "pxCurrentTCB_t1":
+    address: 0x20000458
+    size: 4
+  "pxReadyTasksLists[0]_t2":
+    address: 0x2000045c
+    size: 20
+  "pxReadyTasksLists[1]_t2":
+    address: 0x20000470
+    size: 20
+  "pxReadyTasksLists[2]_t2":
+    address: 0x20000484
+    size: 20
+  "pxReadyTasksLists[3]_t2":
+    address: 0x20000498
+    size: 20
+  "pxReadyTasksLists[4]_t2":
+    address: 0x200004ac
+    size: 20
+  "pxReadyTasksLists[5]_t2":
+    address: 0x200004c0
+    size: 20
+  "pxReadyTasksLists[6]_t2":
+    address: 0x200004d4
+    size: 20
+  "pxReadyTasksLists_t1":
+    address: 0x2000045c
+    size: 140
+    exact_address_only: true
+  "xDelayedTaskList1.xListEnd_t2":
+    address: 0x200004f0
+    size: 12
+  "xDelayedTaskList1_t1":
+    address: 0x200004e8
+    size: 20
+  "xDelayedTaskList2.xListEnd_t2":
+    address: 0x20000504
+    size: 12
+  "xDelayedTaskList2_t1":
+    address: 0x200004fc
+    size: 20
+  "pxDelayedTaskList_t1":
+    address: 0x20000510
+    size: 4
+  "pxOverflowDelayedTaskList_t1":
+    address: 0x20000514
+    size: 4
+  "xPendingReadyList.xListEnd_t2":
+    address: 0x20000520
+    size: 12
+  "xPendingReadyList_t1":
+    address: 0x20000518
+    size: 20
+  "xTasksWaitingTermination.xListEnd_t2":
+    address: 0x20000534
+    size: 12
+  "xTasksWaitingTermination_t1":
+    address: 0x2000052c
+    size: 20
+  "uxDeletedTasksWaitingCleanUp_t1":
+    address: 0x20000540
+    size: 4
+  "xSuspendedTaskList.xListEnd_t2":
+    address: 0x2000054c
+    size: 12
+  "xSuspendedTaskList_t1":
+    address: 0x20000544
+    size: 20
+  "uxCurrentNumberOfTasks_t1":
+    address: 0x20000558
+    size: 4
+  "xTickCount_t1":
+    address: 0x2000055c
+    size: 4
+  "uxTopReadyPriority_t1":
+    address: 0x20000560
+    size: 4
+  "xSchedulerRunning_t1":
+    address: 0x20000564
+    size: 4
+  "uxPendedTicks_t1":
+    address: 0x20000568
+    size: 4
+  "xYieldPending_t1":
+    address: 0x2000056c
+    size: 4
+  "xNumOfOverflows_t1":
+    address: 0x20000570
+    size: 4
+  "uxTaskNumber_t1":
+    address: 0x20000574
+    size: 4
+  "xNextTaskUnblockTime_t1":
+    address: 0x20000578
+    size: 4
+  "xIdleTaskHandle_t1":
+    address: 0x2000057c
+    size: 4
+  "uxSchedulerSuspended_t1":
+    address: 0x20000580
+    size: 4
+  "ucMaxSysCallPriority_t1":
+    address: 0x20000584
+    size: 1
+  "ulMaxPRIGROUPValue_t1":
+    address: 0x20000588
+    size: 4
+#  "ucHeap_t1":
+#    address: 0x2000058c
+#    size: 15360
+  "xStart_t1":
+    address: 0x2000418c
+    size: 8
+  "pxEnd_t1":
+    address: 0x20004194
+    size: 4
+  "xFreeBytesRemaining_t1":
+    address: 0x20004198
+    size: 4
+  "xMinimumEverFreeBytesRemaining_t1":
+    address: 0x2000419c
+    size: 4
+  "xBlockAllocatedBit_t1":
+    address: 0x200041a0
+    size: 4
+  "noHyperCall_t1":
+    address: 0x200041a4
+    size: 4
+  "canary1_t1":
+    address: 0x200041a8
+    size: 128
+  "modbusMemory_t1":
+    address: 0x20004228
+    size: 512
+  "canary2_t1":
+    address: 0x20004428
+    size: 128
+  "canary3_t1":
+    address: 0x200044a8
+    size: 64
+  "modbusRxTxBuffer_t1":
+    address: 0x200044e8
+    size: 256
+  "canary4_t1":
+    address: 0x200045e8
+    size: 64
+  "modbusRxCount_t1":
+    address: 0x20004628
+    size: 2
+  "modbusSlaveFrameReadyFlag_t1":
+    address: 0x2000462a
+    size: 1
+  "xFrameReadySemaphore_t1":
+    address: 0x2000462c
+    size: 4
+  "xModbusSlaveTask_t1":
+    address: 0x20004630
+    size: 4
+  "aux_t1":
+    address: 0x20004634
+    size: 2
+  "uwTick_t1":
+    address: 0x20004638
+    size: 4
+  "__lock___atexit_recursive_mutex_t1":
+    address: 0x2000463c
+    size: 1
+  "__lock___arc4random_mutex_t1":
+    address: 0x20004640
+    size: 1
+  "__lock___env_recursive_mutex_t1":
+    address: 0x20004644
+    size: 1
+  "__lock___sinit_recursive_mutex_t1":
+    address: 0x20004648
+    size: 1
+  "__lock___malloc_recursive_mutex_t1":
+    address: 0x2000464c
+    size: 1
+  "__lock___at_quick_exit_mutex_t1":
+    address: 0x20004650
+    size: 1
+  "__lock___dd_hash_mutex_t1":
+    address: 0x20004654
+    size: 1
+  "__lock___tz_mutex_t1":
+    address: 0x20004658
+    size: 1
+  "__lock___sfp_recursive_mutex_t1":
+    address: 0x2000465c
+    size: 1
+  "REF_0x20000158_t3":
+    address: 0x20000158
+    size: 4
+  "REF_0x20000160_t3":
+    address: 0x20000160
+    size: 412
+  "REF_0x2000015c_t3":
+    address: 0x2000015c
+    size: 4
+  "REF_0x200002fc_t3":
+    address: 0x200002fc
+    size: 104
+  "REF_0x20000364_t3":
+    address: 0x20000364
+    size: 104
+  "REF_0x200003cc_t3":
+    address: 0x200003cc
+    size: 108

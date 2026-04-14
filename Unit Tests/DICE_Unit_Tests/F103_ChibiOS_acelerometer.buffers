@@ -1,0 +1,172 @@
+known_buffers:
+  "__fdlib_version_t1":
+    address: 0x20000800
+    size: 4
+  "_impure_ptr_t1":
+    address: 0x20000804
+    size: 4
+  "impure_data_t1":
+    address: 0x20000808
+    size: 1
+  "PTR_DAT_2000080c_t1":
+    address: 0x2000080c
+    size: 4
+  "PTR_DAT_20000810_t1":
+    address: 0x20000810
+    size: 4
+  "PTR_DAT_20000814_t1":
+    address: 0x20000814
+    size: 4
+  "I2CD1.mutex_t2":
+    address: 0x20000c3c
+    size: 16
+  "I2CD1_t1":
+    address: 0x20000c30
+    size: 56
+  "PollAccelThreadWA_t1":
+    address: 0x20000c68
+    size: 456
+  "PollFakeThreadWA_t1":
+    address: 0x20000e30
+    size: 456
+  "SD3.iqueue_t2":
+    address: 0x20001004
+    size: 36
+  "SD3.oqueue_t2":
+    address: 0x20001028
+    size: 36
+  "SD3.ib_t2":
+    address: 0x2000104c
+    size: 16
+  "SD3.ob_t2":
+    address: 0x2000105c
+    size: 16
+  "SD3_t1":
+    address: 0x20000ff8
+    size: 124
+  "_pal_events_t1":
+    address: 0x20001074
+    size: 128
+  "acc_t1":
+    address: 0x200010f4
+    size: 12
+  "accel_rx_data_t1":
+    address: 0x20001100
+    size: 8
+  "accel_tx_data_t1":
+    address: 0x20001108
+    size: 8
+  "ch.rlist_t2":
+    address: 0x20001110
+    size: 28
+  "ch.vtlist_t2":
+    address: 0x2000112c
+    size: 16
+  "ch.dbg_t2":
+    address: 0x2000113c
+    size: 2068
+  "ch.mainthread_t2":
+    address: 0x20001950
+    size: 68
+  "ch_t1":
+    address: 0x20001110
+    size: 2184
+  "ch_factory.mtx_t2":
+    address: 0x20001998
+    size: 16
+  "ch_factory.obj_pool_t2":
+    address: 0x200019ac
+    size: 16
+  "ch_factory.sem_pool_t2":
+    address: 0x200019c4
+    size: 16
+  "ch_factory_t1":
+    address: 0x20001998
+    size: 72
+  "ch_idle_thread_wa_t1":
+    address: 0x200019e0
+    size: 1
+  "ch_memcore_t1":
+    address: 0x20001ab8
+    size: 8
+  "default_heap.mtx_t2":
+    address: 0x20001acc
+    size: 16
+  "default_heap_t1":
+    address: 0x20001ac0
+    size: 28
+  "dma.streams_t2":
+    address: 0x20001ae4
+    size: 56
+  "dma_t1":
+    address: 0x20001adc
+    size: 64
+  "rx_data_t1":
+    address: 0x20001b1c
+    size: 2
+  "REF_0x200019e1_t3":
+    address: 0x200019e1
+    size: 107
+  "REF_0x20001a4c_t3":
+    address: 0x20001a4c
+    size: 4
+  "REF_0x20001a90_t3":
+    address: 0x20001a90
+    size: 2
+  "REF_0x20001a6c_t3":
+    address: 0x20001a6c
+    size: 4
+  "REF_0x20001a78_t3":
+    address: 0x20001a78
+    size: 4
+  "REF_0x20001a7c_t3":
+    address: 0x20001a7c
+    size: 4
+  "REF_0x20001a88_t3":
+    address: 0x20001a88
+    size: 4
+  "REF_0x20001aac_t3":
+    address: 0x20001aac
+    size: 12
+  "REF_0x20001a70_t3":
+    address: 0x20001a70
+    size: 8
+  "REF_0x20001a92_t3":
+    address: 0x20001a92
+    size: 6
+  "REF_0x20001a84_t3":
+    address: 0x20001a84
+    size: 4
+  "REF_0x20001aa4_t3":
+    address: 0x20001aa4
+    size: 4
+  "REF_0x20001aa8_t3":
+    address: 0x20001aa8
+    size: 4
+  "REF_0x20001a8c_t3":
+    address: 0x20001a8c
+    size: 4
+  "REF_0x20001a50_t3":
+    address: 0x20001a50
+    size: 28
+  "REF_0x20001a80_t3":
+    address: 0x20001a80
+    size: 4
+  "REF_0x20001a98_t3":
+    address: 0x20001a98
+    size: 4
+  "REF_0x20001a9c_t3":
+    address: 0x20001a9c
+    size: 4
+  "REF_0x20001aa0_t3":
+    address: 0x20001aa0
+    size: 4
+  "REF_0x20000af4_t3":
+    address: 0x20000af4
+    size: 104
+  "REF_0x20000b5c_t3":
+    address: 0x20000b5c
+    size: 104
+  "REF_0x20000bc4_t3":
+    address: 0x20000bc4
+    size: 108

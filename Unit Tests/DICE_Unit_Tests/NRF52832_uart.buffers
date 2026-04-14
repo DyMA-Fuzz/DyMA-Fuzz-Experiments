@@ -1,0 +1,118 @@
+known_buffers:
+  "_impure_ptr_t1":
+    address: 0x20000000
+    size: 4
+  "impure_data_t1":
+    address: 0x20000004
+    size: 1
+  "PTR___sf_fake_stdout_2000000c_t1":
+    address: 0x2000000c
+    size: 4
+  "PTR___sf_fake_stderr_20000010_t1":
+    address: 0x20000010
+    size: 4
+  "app_uart_inst_t1":
+    address: 0x20000064
+    size: 8
+  "SystemCoreClock_t1":
+    address: 0x2000006c
+    size: 4
+  "__frame_dummy_init_array_entry_t1":
+    address: 0x20000070
+    size: 4
+  "__do_global_dtors_aux_fini_array_entry_t1":
+    address: 0x20000074
+    size: 4
+  "completed.8911_t1":
+    address: 0x20000078
+    size: 1
+  "object.8916_t1":
+    address: 0x2000007c
+    size: 1
+  "m_event_handler_t1":
+    address: 0x20000094
+    size: 4
+  "m_rx_fifo_t1":
+    address: 0x20000098
+    size: 16
+  "m_rx_ovf_t1":
+    address: 0x200000a8
+    size: 1
+  "m_tx_fifo_t1":
+    address: 0x200000ac
+    size: 16
+  "rx_buffer_t1":
+    address: 0x200000bc
+    size: 1
+  "tx_buffer_t1":
+    address: 0x200000c0
+    size: 1
+  "m_cb[0]_t2":
+    address: 0x200000c4
+    size: 32
+  "m_cb_t1":
+    address: 0x200000c4
+    size: 32
+  "rx_buf_t1":
+    address: 0x200000e4
+    size: 256
+  "tx_buf_t1":
+    address: 0x200001e4
+    size: 256
+  "__malloc_free_list_t1":
+    address: 0x200002e4
+    size: 4
+  "__malloc_sbrk_start_t1":
+    address: 0x200002e8
+    size: 4
+  "heap_end.4144_t1":
+    address: 0x200002ec
+    size: 4
+  "__lock___atexit_recursive_mutex_t1":
+    address: 0x200002f0
+    size: 1
+  "__lock___arc4random_mutex_t1":
+    address: 0x200002f1
+    size: 1
+  "__lock___env_recursive_mutex_t1":
+    address: 0x200002f2
+    size: 1
+  "__lock___sinit_recursive_mutex_t1":
+    address: 0x200002f3
+    size: 1
+  "__lock___malloc_recursive_mutex_t1":
+    address: 0x200002f4
+    size: 1
+  "__lock___at_quick_exit_mutex_t1":
+    address: 0x200002f5
+    size: 1
+  "__lock___dd_hash_mutex_t1":
+    address: 0x200002f6
+    size: 1
+  "__lock___tz_mutex_t1":
+    address: 0x200002f7
+    size: 1
+  "__lock___sfp_recursive_mutex_t1":
+    address: 0x200002f8
+    size: 1
+  "errno_t1":
+    address: 0x200002fc
+    size: 4
+  "REF_0x2000002c_t3":
+    address: 0x2000002c
+    size: 32
+  "REF_0x2000001c_t3":
+    address: 0x2000001c
+    size: 16
+  "REF_0x20000050_t3":
+    address: 0x20000050
+    size: 4
+  "REF_0x20000054_t3":
+    address: 0x20000054
+    size: 16
+  "REF_0x2000004c_t3":
+    address: 0x2000004c
+    size: 4
+  "REF_0x20000008_t3":
+    address: 0x20000008
+    size: 4

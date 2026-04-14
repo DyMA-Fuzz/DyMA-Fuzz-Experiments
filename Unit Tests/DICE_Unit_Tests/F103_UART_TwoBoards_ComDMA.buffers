@@ -1,0 +1,55 @@
+known_buffers:
+  "LED_PORT_t1":
+    address: 0x20000000
+    size: 4
+  "BUTTON_PORT_t1":
+    address: 0x20000004
+    size: 4
+  "SystemCoreClock_t1":
+    address: 0x20000008
+    size: 4
+  "uwTickFreq_t1":
+    address: 0x2000000c
+    size: 1
+  "uwTickPrio_t1":
+    address: 0x20000010
+    size: 4
+  "aTxBuffer_t1":
+    address: 0x20000014
+    size: 154
+  "completed.8655_t1":
+    address: 0x200000b0
+    size: 4
+  "object.8660_t1":
+    address: 0x200000b4
+    size: 1
+  "UserButtonStatus_t1":
+    address: 0x200000cc
+    size: 4
+  "UartReady_t1":
+    address: 0x200000d0
+    size: 1
+  "hdma_tx.Init_t2":
+    address: 0x200000d8
+    size: 28
+  "hdma_tx_t1":
+    address: 0x200000d4
+    size: 68
+  "hdma_rx.Init_t2":
+    address: 0x2000011c
+    size: 28
+  "hdma_rx_t1":
+    address: 0x20000118
+    size: 68
+  "uwTick_t1":
+    address: 0x2000015c
+    size: 4
+  "UartHandle.Init_t2":
+    address: 0x20000164
+    size: 28
+  "UartHandle_t1":
+    address: 0x20000160
+    size: 64
+  "aRxBuffer_t1":
+    address: 0x200001a0
+    size: 153

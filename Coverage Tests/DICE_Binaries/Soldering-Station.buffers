@@ -1,0 +1,421 @@
+known_buffers:
+  "buzzer_state_t1":
+    address: 0x20000000
+    size: 1
+  "hasIron_t1":
+    address: 0x20000004
+    size: 1
+  "modestr_t1":
+    address: 0x20000008
+    size: 16
+  "str_t1":
+    address: 0x20000018
+    size: 20
+  "MAX_POWER_t1":
+    address: 0x2000002c
+    size: 2
+  "logo_t1":
+    address: 0x20000030
+    size: 510
+  "m_contrast_t1":
+    address: 0x2000022e
+    size: 1
+  "currentSetTemperature_t1":
+    address: 0x20000230
+    size: 2
+  "user_currentSetTemperature_t1":
+    address: 0x20000232
+    size: 2
+  "activity_t1":
+    address: 0x20000234
+    size: 1
+  "SystemCoreClock_t1":
+    address: 0x20000238
+    size: 4
+  "__fdlib_version_t1":
+    address: 0x2000023c
+    size: 1
+  "_impure_ptr_t1":
+    address: 0x20000240
+    size: 4
+  "impure_data_t1":
+    address: 0x20000244
+    size: 1
+  "completed.8655_t1":
+    address: 0x200002a8
+    size: 4
+  "object.8660_t1":
+    address: 0x200002ac
+    size: 1
+  "uwTick_t1":
+    address: 0x200002c4
+    size: 4
+  "uCRCErrorWorkaroundCheck_t1":
+    address: 0x200002c8
+    size: 1
+  "iron_temp_adc_avg_t1":
+    address: 0x200002ca
+    size: 2
+  "iron_temp_measure_state_t1":
+    address: 0x200002cc
+    size: 1
+  "last_time_t1":
+    address: 0x200002d0
+    size: 4
+  "long_press_time_t1":
+    address: 0x200002d4
+    size: 4
+  "rIndex_t1":
+    address: 0x200002d8
+    size: 1
+  "rollingAverage_t1":
+    address: 0x200002dc
+    size: 16
+  "currentTipData_t1":
+    address: 0x200002ec
+    size: 4
+  "last_value_t1":
+    address: 0x200002f0
+    size: 2
+  "current_state_t1":
+    address: 0x200002f8
+    size: 1
+  "tempReady_t1":
+    address: 0x200002f9
+    size: 1
+  "measuredTemp_t1":
+    address: 0x200002fa
+    size: 2
+  "measured_temps_t1":
+    address: 0x200002fc
+    size: 6
+  "adcAtTemp_t1":
+    address: 0x20000304
+    size: 6
+  "adcCal_t1":
+    address: 0x2000030c
+    size: 6
+  "waitStr_t1":
+    address: 0x20000314
+    size: 4
+  "waitTemp_t1":
+    address: 0x20000318
+    size: 4
+  "cancelButton_t1":
+    address: 0x2000031c
+    size: 4
+  "waitWidget_t1":
+    address: 0x20000320
+    size: 4
+  "calWaitScreen_t1":
+    address: 0x20000324
+    size: 4
+  "calInputScreen_t1":
+    address: 0x20000328
+    size: 4
+  "tempSetBackup_t1":
+    address: 0x2000032c
+    size: 2
+  "ironModeBackup_t1":
+    address: 0x2000032e
+    size: 1
+  "cal_pid_t1":
+    address: 0x20000330
+    size: 48
+  "debugSetPoint_t1":
+    address: 0x20000360
+    size: 2
+  "cal_pid_t1":
+    address: 0x20000368
+    size: 48
+  "m_tip_t1":
+    address: 0x20000398
+    size: 2
+  "m_mode_t1":
+    address: 0x2000039a
+    size: 2
+  "m_temp_t1":
+    address: 0x2000039c
+    size: 2
+  "ironTempLabelWidget_t1":
+    address: 0x200003a0
+    size: 4
+  "ironTempWidget_t1":
+    address: 0x200003a4
+    size: 4
+  "noIronWidget_t1":
+    address: 0x200003a8
+    size: 4
+  "temp_t1":
+    address: 0x200003ac
+    size: 2
+  "tipsWidget_t1":
+    address: 0x200003b0
+    size: 4
+  "tipstr_t1":
+    address: 0x200003b4
+    size: 40
+  "screens_t1":
+    address: 0x200003dc
+    size: 4
+  "current_screen_t1":
+    address: 0x200003e0
+    size: 4
+  "BTIME_t1":
+    address: 0x200003e4
+    size: 2
+  "BTEMP_t1":
+    address: 0x200003e6
+    size: 2
+  "SLEEPTIME_t1":
+    address: 0x200003e8
+    size: 2
+  "STANDBYTIME_t1":
+    address: 0x200003ea
+    size: 2
+  "SLEEPTEMP_t1":
+    address: 0x200003ec
+    size: 2
+  "KP_t1":
+    address: 0x200003ee
+    size: 2
+  "KI_t1":
+    address: 0x200003f0
+    size: 2
+  "KD_t1":
+    address: 0x200003f2
+    size: 2
+  "tipCombo_t1":
+    address: 0x200003f4
+    size: 4
+  "addNewTipComboItem_t1":
+    address: 0x200003f8
+    size: 4
+  "CONTRAST_t1":
+    address: 0x200003fc
+    size: 2
+  "delTipButton_t1":
+    address: 0x20000400
+    size: 4
+  "combo_t1":
+    address: 0x20000404
+    size: 4
+  "bmp_t1":
+    address: 0x20000408
+    size: 12
+  "splash_time_t1":
+    address: 0x20000414
+    size: 4
+  "m_hspi_t1":
+    address: 0x20000418
+    size: 4
+  "buffer_t1":
+    address: 0x2000041c
+    size: 1024
+  "gui_t1":
+    address: 0x2000081c
+    size: 4
+  "msg_t1":
+    address: 0x20000820
+    size: 8
+  "noHyperCall_t1":
+    address: 0x20000828
+    size: 4
+  "temperatureReachedCallbacks_t1":
+    address: 0x2000082c
+    size: 4
+  "debugSetPoint_t1":
+    address: 0x20000830
+    size: 2
+  "debugMode_t1":
+    address: 0x20000832
+    size: 1
+  "ironPWMTimer_t1":
+    address: 0x20000834
+    size: 4
+  "isIronOn_t1":
+    address: 0x20000838
+    size: 1
+  "tempSetPoint_t1":
+    address: 0x2000083a
+    size: 2
+  "temperatureReachedFlag_t1":
+    address: 0x2000083c
+    size: 1
+  "lastSetTemperatureTime_t1":
+    address: 0x20000840
+    size: 4
+  "setTemperatureChanged_t1":
+    address: 0x20000844
+    size: 1
+  "currentModeTimer_t1":
+    address: 0x20000848
+    size: 4
+  "currentMode_t1":
+    address: 0x2000084c
+    size: 1
+  "currentIronPower_t1":
+    address: 0x2000084d
+    size: 1
+  "pwmStoppedSince_t1":
+    address: 0x20000850
+    size: 4
+  "rindex_t1":
+    address: 0x20000854
+    size: 1
+  "ironTempADCRollingAverage_t1":
+    address: 0x20000858
+    size: 20
+  "doOnce_t1":
+    address: 0x2000086c
+    size: 1
+  "startOfNoActivity_t1":
+    address: 0x2000086d
+    size: 1
+  "startOfNoActivityTime_t1":
+    address: 0x20000870
+    size: 4
+  "dma_t1":
+    address: 0x20000874
+    size: 4
+  "adc_t1":
+    address: 0x20000878
+    size: 4
+  "pre_error_t1":
+    address: 0x20000880
+    size: 8
+  "integral_t1":
+    address: 0x20000888
+    size: 8
+  "max_t1":
+    address: 0x20000890
+    size: 8
+  "min_t1":
+    address: 0x20000898
+    size: 8
+  "Kp_t1":
+    address: 0x200008a0
+    size: 8
+  "Kd_t1":
+    address: 0x200008a8
+    size: 8
+  "Ki_t1":
+    address: 0x200008b0
+    size: 8
+  "minI_t1":
+    address: 0x200008b8
+    size: 8
+  "maxI_t1":
+    address: 0x200008c0
+    size: 8
+  "mset_t1":
+    address: 0x200008c8
+    size: 8
+  "mpv_t1":
+    address: 0x200008d0
+    size: 8
+  "p_t1":
+    address: 0x200008d8
+    size: 8
+  "i_t1":
+    address: 0x200008e0
+    size: 8
+  "d_t1":
+    address: 0x200008e8
+    size: 8
+  "currentOutput_t1":
+    address: 0x200008f0
+    size: 8
+  "__malloc_free_list_t1":
+    address: 0x200008f8
+    size: 4
+  "__malloc_sbrk_start_t1":
+    address: 0x200008fc
+    size: 4
+#  "heap_end.4102_t1":
+#    address: 0x20000900
+#    size: 4
+  "adc_measures_t1":
+    address: 0x20000904
+    size: 80
+  "currentPID_t1":
+    address: 0x20000958
+    size: 48
+  "currentSleepSettings_t1":
+    address: 0x20000988
+    size: 6
+  "currentBoostSettings_t1":
+    address: 0x20000990
+    size: 4
+  "systemSettings.ironTips_t2":
+    address: 0x200009a8
+    size: 640
+  "systemSettings_t1":
+    address: 0x20000998
+    size: 664
+  "temp_t1":
+    address: 0x20000c30
+    size: 2
+  "huart3.Init_t2":
+    address: 0x20000c38
+    size: 28
+  "huart3_t1":
+    address: 0x20000c34
+    size: 64
+  "hadc2.Init_t2":
+    address: 0x20000c78
+    size: 28
+  "hadc2_t1":
+    address: 0x20000c74
+    size: 48
+  "hiwdg_t1":
+    address: 0x20000ca4
+    size: 16
+  "RE1_Data_t1":
+    address: 0x20000cb4
+    size: 40
+  "hadc1.Init_t2":
+    address: 0x20000ce0
+    size: 28
+  "hadc1_t1":
+    address: 0x20000cdc
+    size: 48
+  "sConfigOC_t1":
+    address: 0x20000d0c
+    size: 28
+  "hdma_adc1.Init_t2":
+    address: 0x20000d2c
+    size: 28
+  "hdma_adc1_t1":
+    address: 0x20000d28
+    size: 56
+  "temp_measure_tim3.Init_t2":
+    address: 0x20000d64
+    size: 20
+  "temp_measure_tim3.hdma_t2":
+    address: 0x20000d7c
+    size: 28
+  "temp_measure_tim3_t1":
+    address: 0x20000d60
+    size: 60
+  "hspi1.Init_t2":
+    address: 0x20000da0
+    size: 44
+  "hspi1_t1":
+    address: 0x20000d9c
+    size: 88
+  "pwm_tim4.Init_t2":
+    address: 0x20000df8
+    size: 20
+  "pwm_tim4.hdma_t2":
+    address: 0x20000e10
+    size: 28
+  "pwm_tim4_t1":
+    address: 0x20000df4
+    size: 60
+  "lastTime_t1":
+    address: 0x20000e30
+    size: 4
+  "errno_t1":
+    address: 0x20000e34
+    size: 4

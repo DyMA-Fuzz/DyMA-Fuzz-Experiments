@@ -1,0 +1,1234 @@
+known_buffers:
+  "channel_config[0]_t2":
+    address: 0x20000000
+    size: 16
+  "channel_config[1]_t2":
+    address: 0x20000010
+    size: 16
+  "channel_config[2]_t2":
+    address: 0x20000020
+    size: 16
+  "channel_config[3]_t2":
+    address: 0x20000030
+    size: 16
+  "channel_config_t1":
+    address: 0x20000000
+    size: 64
+    exact_address_only: true
+  "button_hal_buttons_t1":
+    address: 0x20000040
+    size: 24
+  "key_down.debounce_ctimer_t2":
+    address: 0x20000058
+    size: 32
+  "key_down.duration_ctimer_t2":
+    address: 0x20000078
+    size: 32
+  "key_down_t1":
+    address: 0x20000058
+    size: 76
+  "key_left.debounce_ctimer_t2":
+    address: 0x200000a4
+    size: 32
+  "key_left.duration_ctimer_t2":
+    address: 0x200000c4
+    size: 32
+  "key_left_t1":
+    address: 0x200000a4
+    size: 76
+  "key_right.debounce_ctimer_t2":
+    address: 0x200000f0
+    size: 32
+  "key_right.duration_ctimer_t2":
+    address: 0x20000110
+    size: 32
+  "key_right_t1":
+    address: 0x200000f0
+    size: 76
+  "key_select.debounce_ctimer_t2":
+    address: 0x2000013c
+    size: 32
+  "key_select.duration_ctimer_t2":
+    address: 0x2000015c
+    size: 32
+  "key_select_t1":
+    address: 0x2000013c
+    size: 76
+  "key_up.debounce_ctimer_t2":
+    address: 0x20000188
+    size: 32
+  "key_up.duration_ctimer_t2":
+    address: 0x200001a8
+    size: 32
+  "key_up_t1":
+    address: 0x20000188
+    size: 76
+  "button_hal_process_t1":
+    address: 0x200001d4
+    size: 16
+  "cc2538_rf_process_t1":
+    address: 0x200001e4
+    size: 16
+  "metadata_memb_t1":
+    address: 0x200001f4
+    size: 12
+  "neighbor_memb_t1":
+    address: 0x20000200
+    size: 12
+  "packet_memb_t1":
+    address: 0x2000020c
+    size: 12
+  "ctimer_process_t1":
+    address: 0x20000218
+    size: 16
+  "etimer_process_t1":
+    address: 0x20000228
+    size: 16
+  "link_stats_struct_t1":
+    address: 0x20000238
+    size: 16
+  "curr_log_level_main_t1":
+    address: 0x20000248
+    size: 4
+  "neighbor_addr_mem_t1":
+    address: 0x2000024c
+    size: 12
+  "ctxt_t1":
+    address: 0x20000258
+    size: 8
+  "bufmem_t1":
+    address: 0x20000260
+    size: 12
+  "buframmem_t1":
+    address: 0x2000026c
+    size: 12
+  "dao_ack_handler_t1":
+    address: 0x20000278
+    size: 12
+  "dao_handler_t1":
+    address: 0x20000284
+    size: 12
+  "dio_handler_t1":
+    address: 0x20000290
+    size: 12
+  "dis_handler_t1":
+    address: 0x2000029c
+    size: 12
+  "rpl_mrhof_t1":
+    address: 0x200002a8
+    size: 36
+  "rpl_neighbors_t1":
+    address: 0x200002cc
+    size: 4
+  "rpl_neighbors_struct_t1":
+    address: 0x200002d0
+    size: 16
+  "sensors_process_t1":
+    address: 0x200002e0
+    size: 16
+  "serial_line_process_t1":
+    address: 0x200002f0
+    size: 16
+  "sensors_t1":
+    address: 0x20000300
+    size: 16
+  "sysContact.oid_t2":
+    address: 0x20000314
+    size: 68
+  "sysContact_t1":
+    address: 0x20000310
+    size: 76
+  "sysDescr.oid_t2":
+    address: 0x20000360
+    size: 68
+  "sysDescr_t1":
+    address: 0x2000035c
+    size: 76
+  "sysLocation.oid_t2":
+    address: 0x200003ac
+    size: 68
+  "sysLocation_t1":
+    address: 0x200003a8
+    size: 76
+  "sysName.oid_t2":
+    address: 0x200003f8
+    size: 68
+  "sysName_t1":
+    address: 0x200003f4
+    size: 76
+  "sysObjectID.oid_t2":
+    address: 0x20000444
+    size: 68
+  "sysObjectID_t1":
+    address: 0x20000440
+    size: 76
+  "sysObjectID_oid.data_t2":
+    address: 0x2000048c
+    size: 64
+  "sysObjectID_oid_t1":
+    address: 0x2000048c
+    size: 68
+  "sysServices.oid_t2":
+    address: 0x200004d4
+    size: 68
+  "sysServices_t1":
+    address: 0x200004d0
+    size: 76
+  "sysUpTime.oid_t2":
+    address: 0x20000520
+    size: 68
+  "sysUpTime_t1":
+    address: 0x2000051c
+    size: 76
+  "snmp_server_process_t1":
+    address: 0x20000568
+    size: 16
+  "snmp_process_t1":
+    address: 0x20000578
+    size: 16
+#  "stack_check_process_t1":
+#    address: 0x20000588
+#    size: 16
+  "tcpip_process_t1":
+    address: 0x20000598
+    size: 16
+  "ds6_neighbors_struct_t1":
+    address: 0x200005a8
+    size: 16
+  "defaultroutermemb_t1":
+    address: 0x200005b8
+    size: 12
+  "echo_reply_handler_t1":
+    address: 0x200005c4
+    size: 12
+  "echo_request_handler_t1":
+    address: 0x200005d0
+    size: 12
+  "ns_input_handler_t1":
+    address: 0x200005dc
+    size: 12
+  "nodememb_t1":
+    address: 0x200005e8
+    size: 12
+  "mac_pan_id_t1":
+    address: 0x200005f4
+    size: 2
+  "rf_channel_t1":
+    address: 0x200005f6
+    size: 1
+  "send_on_cca_t1":
+    address: 0x200005f7
+    size: 1
+  "rt_ticks_epoch_t1":
+    address: 0x200005f8
+    size: 8
+  "rt_ticks_startup_t1":
+    address: 0x20000600
+    size: 8
+  "button_event_handlers[0]_t2":
+    address: 0x20000608
+    size: 12
+  "button_event_handlers_t1":
+    address: 0x20000608
+    size: 12
+  "pmask_t1":
+    address: 0x20000614
+    size: 4
+  "prev_FRMCTRL0_t1":
+    address: 0x20000618
+    size: 4
+  "prev_MDMTEST1_t1":
+    address: 0x2000061c
+    size: 4
+  "notification_process_t1":
+    address: 0x20000620
+    size: 4
+  "metadata_memb_memb_mem[0]_t2":
+    address: 0x20000624
+    size: 12
+  "metadata_memb_memb_mem[1]_t2":
+    address: 0x20000630
+    size: 12
+  "metadata_memb_memb_mem[2]_t2":
+    address: 0x2000063c
+    size: 12
+  "metadata_memb_memb_mem[3]_t2":
+    address: 0x20000648
+    size: 12
+  "metadata_memb_memb_mem[4]_t2":
+    address: 0x20000654
+    size: 12
+  "metadata_memb_memb_mem[5]_t2":
+    address: 0x20000660
+    size: 12
+  "metadata_memb_memb_mem[6]_t2":
+    address: 0x2000066c
+    size: 12
+  "metadata_memb_memb_mem[7]_t2":
+    address: 0x20000678
+    size: 12
+  "metadata_memb_memb_mem_t1":
+    address: 0x20000624
+    size: 96
+    exact_address_only: true
+  "neighbor_list_list_t1":
+    address: 0x20000684
+    size: 4
+  "neighbor_memb_memb_mem[0]_t2":
+    address: 0x20000688
+    size: 56
+  "neighbor_memb_memb_mem[1]_t2":
+    address: 0x200006c0
+    size: 56
+  "neighbor_memb_memb_mem_t1":
+    address: 0x20000688
+    size: 112
+    exact_address_only: true
+  "packet_memb_memb_mem[0]_t2":
+    address: 0x200006f8
+    size: 12
+  "packet_memb_memb_mem[1]_t2":
+    address: 0x20000704
+    size: 12
+  "packet_memb_memb_mem[2]_t2":
+    address: 0x20000710
+    size: 12
+  "packet_memb_memb_mem[3]_t2":
+    address: 0x2000071c
+    size: 12
+  "packet_memb_memb_mem[4]_t2":
+    address: 0x20000728
+    size: 12
+  "packet_memb_memb_mem[5]_t2":
+    address: 0x20000734
+    size: 12
+  "packet_memb_memb_mem[6]_t2":
+    address: 0x20000740
+    size: 12
+  "packet_memb_memb_mem[7]_t2":
+    address: 0x2000074c
+    size: 12
+  "packet_memb_memb_mem_t1":
+    address: 0x200006f8
+    size: 96
+    exact_address_only: true
+  "ctimer_list_list_t1":
+    address: 0x20000758
+    size: 4
+  "next_expiration_t1":
+    address: 0x2000075c
+    size: 4
+  "timerlist_t1":
+    address: 0x20000760
+    size: 4
+  "handlers_list_t1":
+    address: 0x20000764
+    size: 4
+  "ioc_over_t1":
+    address: 0x20000768
+    size: 4
+  "ioc_sel_t1":
+    address: 0x2000076c
+    size: 4
+  "_link_stats_mem[0]_t2":
+    address: 0x20000770
+    size: 12
+  "_link_stats_mem[1]_t2":
+    address: 0x2000077c
+    size: 12
+  "_link_stats_mem[2]_t2":
+    address: 0x20000788
+    size: 12
+  "_link_stats_mem[3]_t2":
+    address: 0x20000794
+    size: 12
+  "_link_stats_mem[4]_t2":
+    address: 0x200007a0
+    size: 12
+  "_link_stats_mem[5]_t2":
+    address: 0x200007ac
+    size: 12
+  "_link_stats_mem[6]_t2":
+    address: 0x200007b8
+    size: 12
+  "_link_stats_mem[7]_t2":
+    address: 0x200007c4
+    size: 12
+  "_link_stats_mem[8]_t2":
+    address: 0x200007d0
+    size: 12
+  "_link_stats_mem[9]_t2":
+    address: 0x200007dc
+    size: 12
+  "_link_stats_mem[10]_t2":
+    address: 0x200007e8
+    size: 12
+  "_link_stats_mem[11]_t2":
+    address: 0x200007f4
+    size: 12
+  "_link_stats_mem[12]_t2":
+    address: 0x20000800
+    size: 12
+  "_link_stats_mem[13]_t2":
+    address: 0x2000080c
+    size: 12
+  "_link_stats_mem[14]_t2":
+    address: 0x20000818
+    size: 12
+  "_link_stats_mem[15]_t2":
+    address: 0x20000824
+    size: 12
+  "_link_stats_mem_t1":
+    address: 0x20000770
+    size: 192
+    exact_address_only: true
+  "periodic_timer.etimer_t2":
+    address: 0x20000834
+    size: 16
+  "periodic_timer_t1":
+    address: 0x20000830
+    size: 32
+  "periph_permit_pm1_funcs_t1":
+    address: 0x20000850
+    size: 20
+  "received_seqnos[0]_t2":
+    address: 0x20000864
+    size: 16
+  "received_seqnos[1]_t2":
+    address: 0x20000874
+    size: 16
+  "received_seqnos[2]_t2":
+    address: 0x20000884
+    size: 16
+  "received_seqnos[3]_t2":
+    address: 0x20000894
+    size: 16
+  "received_seqnos[4]_t2":
+    address: 0x200008a4
+    size: 16
+  "received_seqnos[5]_t2":
+    address: 0x200008b4
+    size: 16
+  "received_seqnos[6]_t2":
+    address: 0x200008c4
+    size: 16
+  "received_seqnos[7]_t2":
+    address: 0x200008d4
+    size: 16
+  "received_seqnos[8]_t2":
+    address: 0x200008e4
+    size: 16
+  "received_seqnos[9]_t2":
+    address: 0x200008f4
+    size: 16
+  "received_seqnos[10]_t2":
+    address: 0x20000904
+    size: 16
+  "received_seqnos[11]_t2":
+    address: 0x20000914
+    size: 16
+  "received_seqnos[12]_t2":
+    address: 0x20000924
+    size: 16
+  "received_seqnos[13]_t2":
+    address: 0x20000934
+    size: 16
+  "received_seqnos[14]_t2":
+    address: 0x20000944
+    size: 16
+  "received_seqnos[15]_t2":
+    address: 0x20000954
+    size: 16
+  "received_seqnos_t1":
+    address: 0x20000864
+    size: 256
+    exact_address_only: true
+  "all_tables_t1":
+    address: 0x20000964
+    size: 32
+  "nbr_table_keys_list_t1":
+    address: 0x20000984
+    size: 4
+  "neighbor_addr_mem_memb_mem[0]_t2":
+    address: 0x20000988
+    size: 12
+  "neighbor_addr_mem_memb_mem[1]_t2":
+    address: 0x20000994
+    size: 12
+  "neighbor_addr_mem_memb_mem[2]_t2":
+    address: 0x200009a0
+    size: 12
+  "neighbor_addr_mem_memb_mem[3]_t2":
+    address: 0x200009ac
+    size: 12
+  "neighbor_addr_mem_memb_mem[4]_t2":
+    address: 0x200009b8
+    size: 12
+  "neighbor_addr_mem_memb_mem[5]_t2":
+    address: 0x200009c4
+    size: 12
+  "neighbor_addr_mem_memb_mem[6]_t2":
+    address: 0x200009d0
+    size: 12
+  "neighbor_addr_mem_memb_mem[7]_t2":
+    address: 0x200009dc
+    size: 12
+  "neighbor_addr_mem_memb_mem[8]_t2":
+    address: 0x200009e8
+    size: 12
+  "neighbor_addr_mem_memb_mem[9]_t2":
+    address: 0x200009f4
+    size: 12
+  "neighbor_addr_mem_memb_mem[10]_t2":
+    address: 0x20000a00
+    size: 12
+  "neighbor_addr_mem_memb_mem[11]_t2":
+    address: 0x20000a0c
+    size: 12
+  "neighbor_addr_mem_memb_mem[12]_t2":
+    address: 0x20000a18
+    size: 12
+  "neighbor_addr_mem_memb_mem[13]_t2":
+    address: 0x20000a24
+    size: 12
+  "neighbor_addr_mem_memb_mem[14]_t2":
+    address: 0x20000a30
+    size: 12
+  "neighbor_addr_mem_memb_mem[15]_t2":
+    address: 0x20000a3c
+    size: 12
+  "neighbor_addr_mem_memb_mem_t1":
+    address: 0x20000988
+    size: 192
+    exact_address_only: true
+  "num_tables_t1":
+    address: 0x20000a48
+    size: 4
+  "ip_processor_list_list_t1":
+    address: 0x20000a4c
+    size: 4
+  "packetbuf_aligned_t1":
+    address: 0x20000a50
+    size: 128
+  "notification_process_t1":
+    address: 0x20000ad0
+    size: 4
+  "events[0]_t2":
+    address: 0x20000ad4
+    size: 12
+  "events[1]_t2":
+    address: 0x20000ae0
+    size: 12
+  "events[2]_t2":
+    address: 0x20000aec
+    size: 12
+  "events[3]_t2":
+    address: 0x20000af8
+    size: 12
+  "events[4]_t2":
+    address: 0x20000b04
+    size: 12
+  "events[5]_t2":
+    address: 0x20000b10
+    size: 12
+  "events[6]_t2":
+    address: 0x20000b1c
+    size: 12
+  "events[7]_t2":
+    address: 0x20000b28
+    size: 12
+  "events[8]_t2":
+    address: 0x20000b34
+    size: 12
+  "events[9]_t2":
+    address: 0x20000b40
+    size: 12
+  "events[10]_t2":
+    address: 0x20000b4c
+    size: 12
+  "events[11]_t2":
+    address: 0x20000b58
+    size: 12
+  "events[12]_t2":
+    address: 0x20000b64
+    size: 12
+  "events[13]_t2":
+    address: 0x20000b70
+    size: 12
+  "events[14]_t2":
+    address: 0x20000b7c
+    size: 12
+  "events[15]_t2":
+    address: 0x20000b88
+    size: 12
+  "events[16]_t2":
+    address: 0x20000b94
+    size: 12
+  "events[17]_t2":
+    address: 0x20000ba0
+    size: 12
+  "events[18]_t2":
+    address: 0x20000bac
+    size: 12
+  "events[19]_t2":
+    address: 0x20000bb8
+    size: 12
+  "events[20]_t2":
+    address: 0x20000bc4
+    size: 12
+  "events[21]_t2":
+    address: 0x20000bd0
+    size: 12
+  "events[22]_t2":
+    address: 0x20000bdc
+    size: 12
+  "events[23]_t2":
+    address: 0x20000be8
+    size: 12
+  "events[24]_t2":
+    address: 0x20000bf4
+    size: 12
+  "events[25]_t2":
+    address: 0x20000c00
+    size: 12
+  "events[26]_t2":
+    address: 0x20000c0c
+    size: 12
+  "events[27]_t2":
+    address: 0x20000c18
+    size: 12
+  "events[28]_t2":
+    address: 0x20000c24
+    size: 12
+  "events[29]_t2":
+    address: 0x20000c30
+    size: 12
+  "events[30]_t2":
+    address: 0x20000c3c
+    size: 12
+  "events[31]_t2":
+    address: 0x20000c48
+    size: 12
+  "events_t1":
+    address: 0x20000ad4
+    size: 384
+    exact_address_only: true
+  "process_current_t1":
+    address: 0x20000c54
+    size: 4
+  "process_list_t1":
+    address: 0x20000c58
+    size: 4
+  "bufmem_memb_mem_t1":
+    address: 0x20000c5c
+    size: 32
+  "curr_instance.dag_t2":
+    address: 0x20000c98
+    size: 324
+  "curr_instance_t1":
+    address: 0x20000c7c
+    size: 352
+  "_rpl_neighbors_mem_t1":
+    address: 0x20000ddc
+    size: 128
+  "dis_timer.etimer_t2":
+    address: 0x20000e60
+    size: 16
+  "dis_timer_t1":
+    address: 0x20000e5c
+    size: 32
+  "periodic_timer.etimer_t2":
+    address: 0x20000e80
+    size: 16
+  "periodic_timer_t1":
+    address: 0x20000e7c
+    size: 32
+  "next_trigger_t1":
+    address: 0x20000e9c
+    size: 4
+  "next_rtimer_t1":
+    address: 0x20000ea0
+    size: 4
+  "events_t1":
+    address: 0x20000ea4
+    size: 4
+  "i_t1":
+    address: 0x20000ea8
+    size: 4
+  "ptr_t1":
+    address: 0x20000eac
+    size: 4
+  "rxbuf_t1":
+    address: 0x20000eb0
+    size: 8
+  "callback_t1":
+    address: 0x20000eb8
+    size: 4
+  "frag_info[0]_t2":
+    address: 0x20000ebc
+    size: 176
+  "frag_info[1]_t2":
+    address: 0x20000f6c
+    size: 176
+  "frag_info_t1":
+    address: 0x20000ebc
+    size: 352
+    exact_address_only: true
+  "iphc_ptr_t1":
+    address: 0x2000101c
+    size: 4
+  "last_tx_status_t1":
+    address: 0x20001020
+    size: 4
+  "mac_max_payload_t1":
+    address: 0x20001024
+    size: 4
+  "packetbuf_payload_len_t1":
+    address: 0x20001028
+    size: 4
+  "packetbuf_ptr_t1":
+    address: 0x2000102c
+    size: 4
+  "snmp_mib_list_t1":
+    address: 0x20001030
+    size: 4
+  "snmp_udp_conn_t1":
+    address: 0x20001034
+    size: 4
+  "et_t1":
+    address: 0x20001038
+    size: 16
+  "periodic_t1":
+    address: 0x20001048
+    size: 16
+  "input_handler_t1":
+    address: 0x20001058
+    size: 8
+  "defaultrouterlist_list_t1":
+    address: 0x20001060
+    size: 4
+  "defaultroutermemb_memb_mem[0]_t2":
+    address: 0x20001064
+    size: 32
+  "defaultroutermemb_memb_mem[1]_t2":
+    address: 0x20001084
+    size: 32
+  "defaultroutermemb_memb_mem_t1":
+    address: 0x20001064
+    size: 64
+    exact_address_only: true
+  "locaddr_t1":
+    address: 0x200010a4
+    size: 4
+  "locmaddr_t1":
+    address: 0x200010a8
+    size: 4
+  "locprefix_t1":
+    address: 0x200010ac
+    size: 4
+  "uip_ds6_if.addr_list_t2":
+    address: 0x200010c0
+    size: 84
+  "uip_ds6_if.aaddr_list_t2":
+    address: 0x20001114
+    size: 36
+  "uip_ds6_if.maddr_list_t2":
+    address: 0x20001138
+    size: 126
+  "uip_ds6_if_t1":
+    address: 0x200010b0
+    size: 264
+  "uip_ds6_prefix_list[0]_t2":
+    address: 0x200011b8
+    size: 28
+  "uip_ds6_prefix_list[1]_t2":
+    address: 0x200011d4
+    size: 28
+  "uip_ds6_prefix_list[2]_t2":
+    address: 0x200011f0
+    size: 28
+  "uip_ds6_prefix_list_t1":
+    address: 0x200011b8
+    size: 84
+    exact_address_only: true
+  "uip_ds6_timer_periodic_t1":
+    address: 0x2000120c
+    size: 16
+  "echo_reply_callback_list_list_t1":
+    address: 0x2000121c
+    size: 4
+  "input_handler_list_list_t1":
+    address: 0x20001220
+    size: 4
+  "addr_t1":
+    address: 0x20001224
+    size: 4
+  "nbr_t1":
+    address: 0x20001228
+    size: 4
+  "nd6_opt_llao_t1":
+    address: 0x2000122c
+    size: 4
+  "nodelist_list_t1":
+    address: 0x20001230
+    size: 4
+  "nodememb_memb_mem[0]_t2":
+    address: 0x20001234
+    size: 24
+  "nodememb_memb_mem[1]_t2":
+    address: 0x2000124c
+    size: 24
+  "nodememb_memb_mem[2]_t2":
+    address: 0x20001264
+    size: 24
+  "nodememb_memb_mem[3]_t2":
+    address: 0x2000127c
+    size: 24
+  "nodememb_memb_mem[4]_t2":
+    address: 0x20001294
+    size: 24
+  "nodememb_memb_mem[5]_t2":
+    address: 0x200012ac
+    size: 24
+  "nodememb_memb_mem[6]_t2":
+    address: 0x200012c4
+    size: 24
+  "nodememb_memb_mem[7]_t2":
+    address: 0x200012dc
+    size: 24
+  "nodememb_memb_mem[8]_t2":
+    address: 0x200012f4
+    size: 24
+  "nodememb_memb_mem[9]_t2":
+    address: 0x2000130c
+    size: 24
+  "nodememb_memb_mem[10]_t2":
+    address: 0x20001324
+    size: 24
+  "nodememb_memb_mem[11]_t2":
+    address: 0x2000133c
+    size: 24
+  "nodememb_memb_mem[12]_t2":
+    address: 0x20001354
+    size: 24
+  "nodememb_memb_mem[13]_t2":
+    address: 0x2000136c
+    size: 24
+  "nodememb_memb_mem[14]_t2":
+    address: 0x20001384
+    size: 24
+  "nodememb_memb_mem[15]_t2":
+    address: 0x2000139c
+    size: 24
+  "nodememb_memb_mem_t1":
+    address: 0x20001234
+    size: 384
+    exact_address_only: true
+  "num_nodes_t1":
+    address: 0x200013b4
+    size: 4
+  "uip_aligned_buf.u32_t2":
+    address: 0x200013b8
+    size: 1280
+  "uip_aligned_buf.u8_t2":
+    address: 0x200013b8
+    size: 1280
+  "uip_aligned_buf_t1":
+    address: 0x200013b8
+    size: 1280
+    exact_address_only: true
+  "uip_appdata_t1":
+    address: 0x200018b8
+    size: 4
+  "uip_conn_t1":
+    address: 0x200018bc
+    size: 4
+  "uip_sappdata_t1":
+    address: 0x200018c0
+    size: 4
+  "uip_udp_conn_t1":
+    address: 0x200018c4
+    size: 4
+  "uip_udp_conns[0]_t2":
+    address: 0x200018c8
+    size: 32
+  "uip_udp_conns[1]_t2":
+    address: 0x200018e8
+    size: 32
+  "uip_udp_conns[2]_t2":
+    address: 0x20001908
+    size: 32
+  "uip_udp_conns[3]_t2":
+    address: 0x20001928
+    size: 32
+  "uip_udp_conns[4]_t2":
+    address: 0x20001948
+    size: 32
+  "uip_udp_conns[5]_t2":
+    address: 0x20001968
+    size: 32
+  "uip_udp_conns[6]_t2":
+    address: 0x20001988
+    size: 32
+  "uip_udp_conns[7]_t2":
+    address: 0x200019a8
+    size: 32
+  "uip_udp_conns_t1":
+    address: 0x200018c8
+    size: 256
+    exact_address_only: true
+  "linkaddr_node_addr_t1":
+    address: 0x200019c8
+    size: 8
+  "node_id_t1":
+    address: 0x200019d0
+    size: 2
+  "buflen_t1":
+    address: 0x200019d2
+    size: 2
+  "bufptr_t1":
+    address: 0x200019d4
+    size: 2
+  "packetbuf_addrs_t1":
+    address: 0x200019d6
+    size: 16
+  "packetbuf_attrs_t1":
+    address: 0x200019e6
+    size: 24
+  "buframmem_memb_mem[0]_t2":
+    address: 0x200019fe
+    size: 170
+  "buframmem_memb_mem[1]_t2":
+    address: 0x20001aa8
+    size: 170
+  "buframmem_memb_mem[2]_t2":
+    address: 0x20001b52
+    size: 170
+  "buframmem_memb_mem[3]_t2":
+    address: 0x20001bfc
+    size: 170
+  "buframmem_memb_mem[4]_t2":
+    address: 0x20001ca6
+    size: 170
+  "buframmem_memb_mem[5]_t2":
+    address: 0x20001d50
+    size: 170
+  "buframmem_memb_mem[6]_t2":
+    address: 0x20001dfa
+    size: 170
+  "buframmem_memb_mem[7]_t2":
+    address: 0x20001ea4
+    size: 170
+  "buframmem_memb_mem_t1":
+    address: 0x200019fe
+    size: 1360
+    exact_address_only: true
+  "root_ipaddr.0_t1":
+    address: 0x20001f4e
+    size: 4
+  "rpl_multicast_addr.u8_t2":
+    address: 0x20001f5e
+    size: 16
+  "rpl_multicast_addr.u16_t2":
+    address: 0x20001f5e
+    size: 16
+  "rpl_multicast_addr_t1":
+    address: 0x20001f5e
+    size: 16
+    exact_address_only: true
+  "my_tag_t1":
+    address: 0x20001f6e
+    size: 2
+  "_ds6_neighbors_mem[0]_t2":
+    address: 0x20001f70
+    size: 18
+  "_ds6_neighbors_mem[1]_t2":
+    address: 0x20001f82
+    size: 18
+  "_ds6_neighbors_mem[2]_t2":
+    address: 0x20001f94
+    size: 18
+  "_ds6_neighbors_mem[3]_t2":
+    address: 0x20001fa6
+    size: 18
+  "_ds6_neighbors_mem[4]_t2":
+    address: 0x20001fb8
+    size: 18
+  "_ds6_neighbors_mem[5]_t2":
+    address: 0x20001fca
+    size: 18
+  "_ds6_neighbors_mem[6]_t2":
+    address: 0x20001fdc
+    size: 18
+  "_ds6_neighbors_mem[7]_t2":
+    address: 0x20001fee
+    size: 18
+  "_ds6_neighbors_mem[8]_t2":
+    address: 0x20002000
+    size: 18
+  "_ds6_neighbors_mem[9]_t2":
+    address: 0x20002012
+    size: 18
+  "_ds6_neighbors_mem[10]_t2":
+    address: 0x20002024
+    size: 18
+  "_ds6_neighbors_mem[11]_t2":
+    address: 0x20002036
+    size: 18
+  "_ds6_neighbors_mem[12]_t2":
+    address: 0x20002048
+    size: 18
+  "_ds6_neighbors_mem[13]_t2":
+    address: 0x2000205a
+    size: 18
+  "_ds6_neighbors_mem[14]_t2":
+    address: 0x2000206c
+    size: 18
+  "_ds6_neighbors_mem[15]_t2":
+    address: 0x2000207e
+    size: 18
+  "_ds6_neighbors_mem_t1":
+    address: 0x20001f70
+    size: 288
+    exact_address_only: true
+  "default_prefix.u8_t2":
+    address: 0x20002090
+    size: 16
+  "default_prefix.u16_t2":
+    address: 0x20002090
+    size: 16
+  "default_prefix_t1":
+    address: 0x20002090
+    size: 16
+    exact_address_only: true
+  "loc_fipaddr.u8_t2":
+    address: 0x200020a0
+    size: 16
+  "loc_fipaddr.u16_t2":
+    address: 0x200020a0
+    size: 16
+  "loc_fipaddr_t1":
+    address: 0x200020a0
+    size: 16
+    exact_address_only: true
+  "tmp_ipaddr.u8_t2":
+    address: 0x200020b0
+    size: 16
+  "tmp_ipaddr.u16_t2":
+    address: 0x200020b0
+    size: 16
+  "tmp_ipaddr_t1":
+    address: 0x200020b0
+    size: 16
+    exact_address_only: true
+  "nd6_opt_offset_t1":
+    address: 0x200020c0
+    size: 2
+  "lastport_t1":
+    address: 0x200020c2
+    size: 2
+  "uip_ext_len_t1":
+    address: 0x200020c4
+    size: 2
+  "uip_len_t1":
+    address: 0x200020c6
+    size: 2
+  "uip_slen_t1":
+    address: 0x200020c8
+    size: 2
+  "uipbuf_attrs_t1":
+    address: 0x200020ca
+    size: 16
+  "uipbuf_default_attrs_t1":
+    address: 0x200020da
+    size: 16
+  "button_hal_periodic_event_t1":
+    address: 0x200020ea
+    size: 1
+  "button_hal_press_event_t1":
+    address: 0x200020eb
+    size: 1
+  "button_hal_release_event_t1":
+    address: 0x200020ec
+    size: 1
+  "crc_corr_t1":
+    address: 0x200020ed
+    size: 1
+  "poll_mode_t1":
+    address: 0x200020ee
+    size: 1
+  "rf_flags_t1":
+    address: 0x200020ef
+    size: 1
+  "rssi_t1":
+    address: 0x200020f0
+    size: 1
+  "was_on_t1":
+    address: 0x200020f1
+    size: 1
+  "metadata_memb_memb_used_t1":
+    address: 0x200020f2
+    size: 8
+  "neighbor_memb_memb_used_t1":
+    address: 0x200020fa
+    size: 2
+  "packet_memb_memb_used_t1":
+    address: 0x200020fc
+    size: 8
+  "initialized_t1":
+    address: 0x20002104
+    size: 1
+  "max_pm_t1":
+    address: 0x20002105
+    size: 1
+  "mac_dsn_t1":
+    address: 0x20002106
+    size: 1
+  "locked_map_t1":
+    address: 0x20002107
+    size: 16
+  "neighbor_addr_mem_memb_used_t1":
+    address: 0x20002117
+    size: 16
+  "used_map_t1":
+    address: 0x20002127
+    size: 16
+  "hdrlen_t1":
+    address: 0x20002137
+    size: 1
+  "fevent_t1":
+    address: 0x20002138
+    size: 1
+  "lastevent_t1":
+    address: 0x20002139
+    size: 1
+  "nevents_t1":
+    address: 0x2000213a
+    size: 1
+  "poll_requested_t1":
+    address: 0x2000213b
+    size: 1
+  "bufmem_memb_used_t1":
+    address: 0x2000213c
+    size: 8
+  "buframmem_memb_used_t1":
+    address: 0x20002144
+    size: 8
+  "initialized_t1":
+    address: 0x2000214c
+    size: 1
+  "rpl_leaf_only_t1":
+    address: 0x2000214d
+    size: 1
+  "num_sensors_t1":
+    address: 0x2000214e
+    size: 1
+  "sensors_event_t1":
+    address: 0x2000214f
+    size: 1
+  "buf_t1":
+    address: 0x20002150
+    size: 128
+  "overflow_t1":
+    address: 0x200021d0
+    size: 1
+  "rxbuf_data_t1":
+    address: 0x200021d1
+    size: 128
+  "serial_line_event_message_t1":
+    address: 0x20002251
+    size: 1
+  "addr_contexts[0]_t2":
+    address: 0x20002252
+    size: 10
+  "addr_contexts_t1":
+    address: 0x20002252
+    size: 10
+  "curr_page_t1":
+    address: 0x2000225c
+    size: 1
+  "frag_buf[0]_t2":
+    address: 0x2000225d
+    size: 113
+  "frag_buf[1]_t2":
+    address: 0x200022ce
+    size: 113
+  "frag_buf[2]_t2":
+    address: 0x2000233f
+    size: 113
+  "frag_buf[3]_t2":
+    address: 0x200023b0
+    size: 113
+  "frag_buf[4]_t2":
+    address: 0x20002421
+    size: 113
+  "frag_buf[5]_t2":
+    address: 0x20002492
+    size: 113
+  "frag_buf[6]_t2":
+    address: 0x20002503
+    size: 113
+  "frag_buf[7]_t2":
+    address: 0x20002574
+    size: 113
+  "frag_buf[8]_t2":
+    address: 0x200025e5
+    size: 113
+  "frag_buf[9]_t2":
+    address: 0x20002656
+    size: 113
+  "frag_buf[10]_t2":
+    address: 0x200026c7
+    size: 113
+  "frag_buf[11]_t2":
+    address: 0x20002738
+    size: 113
+  "frag_buf_t1":
+    address: 0x2000225d
+    size: 1356
+    exact_address_only: true
+  "packetbuf_hdr_len_t1":
+    address: 0x200027a9
+    size: 1
+  "uncomp_hdr_len_t1":
+    address: 0x200027aa
+    size: 1
+  "sensors_flags_t1":
+    address: 0x200027ab
+    size: 4
+  "tcpip_event_t1":
+    address: 0x200027af
+    size: 1
+  "defaultroutermemb_memb_used_t1":
+    address: 0x200027b0
+    size: 2
+  "uip_ds6_addr_size_t1":
+    address: 0x200027b2
+    size: 1
+  "uip_ds6_netif_addr_list_offset_t1":
+    address: 0x200027b3
+    size: 1
+  "nodememb_memb_used_t1":
+    address: 0x200027b4
+    size: 16
+  "uip_ext_bitmap_t1":
+    address: 0x200027c4
+    size: 1
+  "uip_flags_t1":
+    address: 0x200027c5
+    size: 1
+  "uip_last_proto_t1":
+    address: 0x200027c6
+    size: 1
+  "uip_lladdr_t1":
+    address: 0x200027c7
+    size: 8
+  "REF_0x20001f52_t3":
+    address: 0x20001f52
+    size: 4
+  "REF_0x20001f56_t3":
+    address: 0x20001f56
+    size: 4
+  "REF_0x20001f5a_t3":
+    address: 0x20001f5a
+    size: 4

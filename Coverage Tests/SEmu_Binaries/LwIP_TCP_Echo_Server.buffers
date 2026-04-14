@@ -1,0 +1,895 @@
+known_buffers:
+  "DP83848_IOCtx_t1":
+    address: 0x20000000
+    size: 20
+  "stmpe811_io_drv_t1":
+    address: 0x20000014
+    size: 44
+  "stmpe811_ts_drv_t1":
+    address: 0x20000040
+    size: 40
+  "GPIO_PORT_t1":
+    address: 0x20000068
+    size: 16
+  "BUTTON_PORT_t1":
+    address: 0x20000078
+    size: 12
+  "COM_TX_PORT_t1":
+    address: 0x20000084
+    size: 4
+  "COM_RX_PORT_t1":
+    address: 0x20000088
+    size: 4
+  "COM_USART_t1":
+    address: 0x2000008c
+    size: 4
+  "Font24_t1":
+    address: 0x20000090
+    size: 8
+  "Font8_t1":
+    address: 0x20000098
+    size: 8
+  "Font12_t1":
+    address: 0x200000a0
+    size: 8
+  "Font16_t1":
+    address: 0x200000a8
+    size: 8
+  "Font20_t1":
+    address: 0x200000b0
+    size: 8
+  "sdramstatus_t1":
+    address: 0x200000b8
+    size: 1
+  "SystemCoreClock_t1":
+    address: 0x200000bc
+    size: 4
+  "uwTickFreq_t1":
+    address: 0x200000c0
+    size: 1
+  "uwTickPrio_t1":
+    address: 0x200000c4
+    size: 4
+  "tcp_port_t1":
+    address: 0x200000c8
+    size: 2
+  "iss_t1":
+    address: 0x200000cc
+    size: 4
+  "udp_port_t1":
+    address: 0x200000d0
+    size: 2
+  "_impure_ptr_t1":
+    address: 0x200000d4
+    size: 4
+  "impure_data_t1":
+    address: 0x200000d8
+    size: 1
+  "completed.1_t1":
+    address: 0x20000138
+    size: 4
+  "object.0_t1":
+    address: 0x2000013c
+    size: 1
+#  "heap_end_t1":
+#    address: 0x20000154
+#    size: 4
+  "DHCP_state_t1":
+    address: 0x20000158
+    size: 1
+  "EthernetLinkTimer_t1":
+    address: 0x2000015c
+    size: 4
+  "DHCPfineTimer_t1":
+    address: 0x20000160
+    size: 4
+  "TxConfig_t1":
+    address: 0x20000164
+    size: 56
+  "EthHandle.Init_t2":
+    address: 0x200001a0
+    size: 20
+  "EthHandle.TxDescList_t2":
+    address: 0x200001b4
+    size: 48
+  "EthHandle.RxDescList_t2":
+    address: 0x200001e4
+    size: 60
+  "EthHandle_t1":
+    address: 0x2000019c
+    size: 176
+  "RxAllocStatus_t1":
+    address: 0x2000024c
+    size: 1
+  "DP83848.IO_t2":
+    address: 0x20000258
+    size: 20
+  "DP83848_t1":
+    address: 0x20000250
+    size: 32
+  "DMARxDscrTab[0]_t2":
+    address: 0x20000270
+    size: 40
+  "DMARxDscrTab[1]_t2":
+    address: 0x20000298
+    size: 40
+  "DMARxDscrTab[2]_t2":
+    address: 0x200002c0
+    size: 40
+  "DMARxDscrTab[3]_t2":
+    address: 0x200002e8
+    size: 40
+  "DMARxDscrTab_t1":
+    address: 0x20000270
+    size: 160
+  "DMATxDscrTab[0]_t2":
+    address: 0x20000310
+    size: 40
+  "DMATxDscrTab[1]_t2":
+    address: 0x20000338
+    size: 40
+  "DMATxDscrTab[2]_t2":
+    address: 0x20000360
+    size: 40
+  "DMATxDscrTab[3]_t2":
+    address: 0x20000388
+    size: 40
+  "DMATxDscrTab_t1":
+    address: 0x20000310
+    size: 160
+  "memp_tab_RX_POOL_t1":
+    address: 0x200003b0
+    size: 4
+  "memp_memory_RX_POOL_1_manual":
+    address: 0x200003b4
+    size: 1056
+  "memp_memory_RX_POOL_2_manual":
+    address: 0x200007d4
+    size: 1056
+  "memp_memory_RX_POOL_3_manual":
+    address: 0x20000bf4
+    size: 1056
+  "memp_memory_RX_POOL_4_manual":
+    address: 0x20001014
+    size: 1056
+  "memp_memory_RX_POOL_5_manual":
+    address: 0x20001434
+    size: 1056
+  "memp_memory_RX_POOL_6_manual":
+    address: 0x20001854
+    size: 1056
+  "memp_memory_RX_POOL_7_manual":
+    address: 0x20001c74
+    size: 1056
+  "memp_memory_RX_POOL_8_manual":
+    address: 0x20002094
+    size: 1056
+  "memp_memory_RX_POOL_9_manual":
+    address: 0x200024b4
+    size: 1056
+  "memp_memory_RX_POOL_10_manual":
+    address: 0x200028d4
+    size: 1056
+  "gnetif_t1":
+    address: 0x20002cf8
+    size: 56
+  "tcp_echoserver_pcb_t1":
+    address: 0x20002d30
+    size: 4
+  "LCD_LineColor_t1":
+    address: 0x20002d34
+    size: 4
+  "LCD_CacheBuffer_xptr_t1":
+    address: 0x20002d38
+    size: 2
+  "LCD_CacheBuffer_yptr_top_t1":
+    address: 0x20002d3a
+    size: 2
+  "LCD_CacheBuffer_yptr_bottom_t1":
+    address: 0x20002d3c
+    size: 2
+  "LCD_CacheBuffer_yptr_top_bak_t1":
+    address: 0x20002d3e
+    size: 2
+  "LCD_CacheBuffer_yptr_bottom_bak_t1":
+    address: 0x20002d40
+    size: 2
+  "LCD_CacheBuffer_yptr_invert_t1":
+    address: 0x20002d42
+    size: 1
+  "LCD_ScrollActive_t1":
+    address: 0x20002d43
+    size: 1
+  "LCD_Lock_t1":
+    address: 0x20002d44
+    size: 1
+  "LCD_Scrolled_t1":
+    address: 0x20002d45
+    size: 1
+  "LCD_ScrollBackStep_t1":
+    address: 0x20002d46
+    size: 2
+  "LCD_CacheBuffer[0]_t2":
+    address: 0x20002d48
+    size: 132
+  "LCD_CacheBuffer[1]_t2":
+    address: 0x20002dcc
+    size: 132
+  "LCD_CacheBuffer[2]_t2":
+    address: 0x20002e50
+    size: 132
+  "LCD_CacheBuffer[3]_t2":
+    address: 0x20002ed4
+    size: 132
+  "LCD_CacheBuffer[4]_t2":
+    address: 0x20002f58
+    size: 132
+  "LCD_CacheBuffer[5]_t2":
+    address: 0x20002fdc
+    size: 132
+  "LCD_CacheBuffer[6]_t2":
+    address: 0x20003060
+    size: 132
+  "LCD_CacheBuffer[7]_t2":
+    address: 0x200030e4
+    size: 132
+  "LCD_CacheBuffer[8]_t2":
+    address: 0x20003168
+    size: 132
+  "LCD_CacheBuffer[9]_t2":
+    address: 0x200031ec
+    size: 132
+  "LCD_CacheBuffer[10]_t2":
+    address: 0x20003270
+    size: 132
+  "LCD_CacheBuffer[11]_t2":
+    address: 0x200032f4
+    size: 132
+  "LCD_CacheBuffer[12]_t2":
+    address: 0x20003378
+    size: 132
+  "LCD_CacheBuffer[13]_t2":
+    address: 0x200033fc
+    size: 132
+  "LCD_CacheBuffer[14]_t2":
+    address: 0x20003480
+    size: 132
+  "LCD_CacheBuffer[15]_t2":
+    address: 0x20003504
+    size: 132
+  "LCD_CacheBuffer[16]_t2":
+    address: 0x20003588
+    size: 132
+  "LCD_CacheBuffer[17]_t2":
+    address: 0x2000360c
+    size: 132
+  "LCD_CacheBuffer[18]_t2":
+    address: 0x20003690
+    size: 132
+  "LCD_CacheBuffer[19]_t2":
+    address: 0x20003714
+    size: 132
+  "LCD_CacheBuffer[20]_t2":
+    address: 0x20003798
+    size: 132
+  "LCD_CacheBuffer[21]_t2":
+    address: 0x2000381c
+    size: 132
+  "LCD_CacheBuffer[22]_t2":
+    address: 0x200038a0
+    size: 132
+  "LCD_CacheBuffer[23]_t2":
+    address: 0x20003924
+    size: 132
+  "LCD_CacheBuffer[24]_t2":
+    address: 0x200039a8
+    size: 132
+  "LCD_CacheBuffer[25]_t2":
+    address: 0x20003a2c
+    size: 132
+  "LCD_CacheBuffer[26]_t2":
+    address: 0x20003ab0
+    size: 132
+  "LCD_CacheBuffer[27]_t2":
+    address: 0x20003b34
+    size: 132
+  "LCD_CacheBuffer[28]_t2":
+    address: 0x20003bb8
+    size: 132
+  "LCD_CacheBuffer[29]_t2":
+    address: 0x20003c3c
+    size: 132
+  "LCD_CacheBuffer[30]_t2":
+    address: 0x20003cc0
+    size: 132
+  "LCD_CacheBuffer[31]_t2":
+    address: 0x20003d44
+    size: 132
+  "LCD_CacheBuffer[32]_t2":
+    address: 0x20003dc8
+    size: 132
+  "LCD_CacheBuffer[33]_t2":
+    address: 0x20003e4c
+    size: 132
+  "LCD_CacheBuffer[34]_t2":
+    address: 0x20003ed0
+    size: 132
+  "LCD_CacheBuffer[35]_t2":
+    address: 0x20003f54
+    size: 132
+  "LCD_CacheBuffer[36]_t2":
+    address: 0x20003fd8
+    size: 132
+  "LCD_CacheBuffer[37]_t2":
+    address: 0x2000405c
+    size: 132
+  "LCD_CacheBuffer[38]_t2":
+    address: 0x200040e0
+    size: 132
+  "LCD_CacheBuffer[39]_t2":
+    address: 0x20004164
+    size: 132
+  "LCD_CacheBuffer[40]_t2":
+    address: 0x200041e8
+    size: 132
+  "LCD_CacheBuffer[41]_t2":
+    address: 0x2000426c
+    size: 132
+  "LCD_CacheBuffer[42]_t2":
+    address: 0x200042f0
+    size: 132
+  "LCD_CacheBuffer[43]_t2":
+    address: 0x20004374
+    size: 132
+  "LCD_CacheBuffer[44]_t2":
+    address: 0x200043f8
+    size: 132
+  "LCD_CacheBuffer[45]_t2":
+    address: 0x2000447c
+    size: 132
+  "LCD_CacheBuffer[46]_t2":
+    address: 0x20004500
+    size: 132
+  "LCD_CacheBuffer[47]_t2":
+    address: 0x20004584
+    size: 132
+  "LCD_CacheBuffer[48]_t2":
+    address: 0x20004608
+    size: 132
+  "LCD_CacheBuffer[49]_t2":
+    address: 0x2000468c
+    size: 132
+  "LCD_CacheBuffer[50]_t2":
+    address: 0x20004710
+    size: 132
+  "LCD_CacheBuffer[51]_t2":
+    address: 0x20004794
+    size: 132
+  "LCD_CacheBuffer[52]_t2":
+    address: 0x20004818
+    size: 132
+  "LCD_CacheBuffer[53]_t2":
+    address: 0x2000489c
+    size: 132
+  "LCD_CacheBuffer[54]_t2":
+    address: 0x20004920
+    size: 132
+  "LCD_CacheBuffer[55]_t2":
+    address: 0x200049a4
+    size: 132
+  "LCD_CacheBuffer[56]_t2":
+    address: 0x20004a28
+    size: 132
+  "LCD_CacheBuffer[57]_t2":
+    address: 0x20004aac
+    size: 132
+  "LCD_CacheBuffer[58]_t2":
+    address: 0x20004b30
+    size: 132
+  "LCD_CacheBuffer[59]_t2":
+    address: 0x20004bb4
+    size: 132
+  "LCD_CacheBuffer[60]_t2":
+    address: 0x20004c38
+    size: 132
+  "LCD_CacheBuffer[61]_t2":
+    address: 0x20004cbc
+    size: 132
+  "LCD_CacheBuffer[62]_t2":
+    address: 0x20004d40
+    size: 132
+  "LCD_CacheBuffer[63]_t2":
+    address: 0x20004dc4
+    size: 132
+  "LCD_CacheBuffer[64]_t2":
+    address: 0x20004e48
+    size: 132
+  "LCD_CacheBuffer[65]_t2":
+    address: 0x20004ecc
+    size: 132
+  "LCD_CacheBuffer[66]_t2":
+    address: 0x20004f50
+    size: 132
+  "LCD_CacheBuffer[67]_t2":
+    address: 0x20004fd4
+    size: 132
+  "LCD_CacheBuffer[68]_t2":
+    address: 0x20005058
+    size: 132
+  "LCD_CacheBuffer[69]_t2":
+    address: 0x200050dc
+    size: 132
+  "LCD_CacheBuffer[70]_t2":
+    address: 0x20005160
+    size: 132
+  "LCD_CacheBuffer[71]_t2":
+    address: 0x200051e4
+    size: 132
+  "LCD_CacheBuffer[72]_t2":
+    address: 0x20005268
+    size: 132
+  "LCD_CacheBuffer[73]_t2":
+    address: 0x200052ec
+    size: 132
+  "LCD_CacheBuffer[74]_t2":
+    address: 0x20005370
+    size: 132
+  "LCD_CacheBuffer[75]_t2":
+    address: 0x200053f4
+    size: 132
+  "LCD_CacheBuffer[76]_t2":
+    address: 0x20005478
+    size: 132
+  "LCD_CacheBuffer[77]_t2":
+    address: 0x200054fc
+    size: 132
+  "LCD_CacheBuffer[78]_t2":
+    address: 0x20005580
+    size: 132
+  "LCD_CacheBuffer[79]_t2":
+    address: 0x20005604
+    size: 132
+  "LCD_CacheBuffer[80]_t2":
+    address: 0x20005688
+    size: 132
+  "LCD_CacheBuffer[81]_t2":
+    address: 0x2000570c
+    size: 132
+  "LCD_CacheBuffer[82]_t2":
+    address: 0x20005790
+    size: 132
+  "LCD_CacheBuffer[83]_t2":
+    address: 0x20005814
+    size: 132
+  "LCD_CacheBuffer[84]_t2":
+    address: 0x20005898
+    size: 132
+  "LCD_CacheBuffer[85]_t2":
+    address: 0x2000591c
+    size: 132
+  "LCD_CacheBuffer[86]_t2":
+    address: 0x200059a0
+    size: 132
+  "LCD_CacheBuffer[87]_t2":
+    address: 0x20005a24
+    size: 132
+  "LCD_CacheBuffer[88]_t2":
+    address: 0x20005aa8
+    size: 132
+  "LCD_CacheBuffer[89]_t2":
+    address: 0x20005b2c
+    size: 132
+  "LCD_CacheBuffer[90]_t2":
+    address: 0x20005bb0
+    size: 132
+  "LCD_CacheBuffer[91]_t2":
+    address: 0x20005c34
+    size: 132
+  "LCD_CacheBuffer[92]_t2":
+    address: 0x20005cb8
+    size: 132
+  "LCD_CacheBuffer[93]_t2":
+    address: 0x20005d3c
+    size: 132
+  "LCD_CacheBuffer[94]_t2":
+    address: 0x20005dc0
+    size: 132
+  "LCD_CacheBuffer[95]_t2":
+    address: 0x20005e44
+    size: 132
+  "LCD_CacheBuffer[96]_t2":
+    address: 0x20005ec8
+    size: 132
+  "LCD_CacheBuffer[97]_t2":
+    address: 0x20005f4c
+    size: 132
+  "LCD_CacheBuffer[98]_t2":
+    address: 0x20005fd0
+    size: 132
+  "LCD_CacheBuffer[99]_t2":
+    address: 0x20006054
+    size: 132
+  "LCD_CacheBuffer[100]_t2":
+    address: 0x200060d8
+    size: 132
+  "LCD_CacheBuffer[101]_t2":
+    address: 0x2000615c
+    size: 132
+  "LCD_CacheBuffer[102]_t2":
+    address: 0x200061e0
+    size: 132
+  "LCD_CacheBuffer[103]_t2":
+    address: 0x20006264
+    size: 132
+  "LCD_CacheBuffer[104]_t2":
+    address: 0x200062e8
+    size: 132
+  "LCD_CacheBuffer[105]_t2":
+    address: 0x2000636c
+    size: 132
+  "LCD_CacheBuffer[106]_t2":
+    address: 0x200063f0
+    size: 132
+  "LCD_CacheBuffer[107]_t2":
+    address: 0x20006474
+    size: 132
+  "LCD_CacheBuffer[108]_t2":
+    address: 0x200064f8
+    size: 132
+  "LCD_CacheBuffer[109]_t2":
+    address: 0x2000657c
+    size: 132
+  "LCD_CacheBuffer[110]_t2":
+    address: 0x20006600
+    size: 132
+  "LCD_CacheBuffer[111]_t2":
+    address: 0x20006684
+    size: 132
+  "LCD_CacheBuffer[112]_t2":
+    address: 0x20006708
+    size: 132
+  "LCD_CacheBuffer[113]_t2":
+    address: 0x2000678c
+    size: 132
+  "LCD_CacheBuffer[114]_t2":
+    address: 0x20006810
+    size: 132
+  "LCD_CacheBuffer[115]_t2":
+    address: 0x20006894
+    size: 132
+  "LCD_CacheBuffer[116]_t2":
+    address: 0x20006918
+    size: 132
+  "LCD_CacheBuffer_t1":
+    address: 0x20002d48
+    size: 15444
+  "stmpe811_t1":
+    address: 0x2000699c
+    size: 2
+  "heval_I2c.Init_t2":
+    address: 0x200069a4
+    size: 32
+  "heval_I2c_t1":
+    address: 0x200069a0
+    size: 84
+  "I2C_IT_Enabled.0_t1":
+    address: 0x200069f4
+    size: 1
+  "hdma2d_eval.Init_t2":
+    address: 0x200069fc
+    size: 12
+  "hdma2d_eval.LayerCfg_t2":
+    address: 0x20006a10
+    size: 32
+  "hdma2d_eval_t1":
+    address: 0x200069f8
+    size: 64
+  "hltdc_eval.Init_t2":
+    address: 0x20006a3c
+    size: 52
+  "hltdc_eval.LayerCfg_t2":
+    address: 0x20006a70
+    size: 104
+  "hltdc_eval_t1":
+    address: 0x20006a38
+    size: 168
+  "ActiveLayer_t1":
+    address: 0x20006ae0
+    size: 4
+  "DrawProp[0]_t2":
+    address: 0x20006ae4
+    size: 12
+  "DrawProp[1]_t2":
+    address: 0x20006af0
+    size: 12
+  "DrawProp_t1":
+    address: 0x20006ae4
+    size: 24
+  "periph_clk_init_struct.0_t1":
+    address: 0x20006afc
+    size: 48
+  "PCLK_profile_t1":
+    address: 0x20006b2c
+    size: 4
+  "Command_t1":
+    address: 0x20006b30
+    size: 16
+  "sdramHandle.Init_t2":
+    address: 0x20006b44
+    size: 40
+  "sdramHandle_t1":
+    address: 0x20006b40
+    size: 52
+  "dmaHandle.Init_t2":
+    address: 0x20006b78
+    size: 48
+  "dmaHandle_t1":
+    address: 0x20006b74
+    size: 96
+  "Timing_t1":
+    address: 0x20006bd4
+    size: 28
+  "uwTick_t1":
+    address: 0x20006bf0
+    size: 4
+  "xid_t1":
+    address: 0x20006bf4
+    size: 4
+  "dhcp_pcb_t1":
+    address: 0x20006bf8
+    size: 4
+  "dhcp_pcb_refcount_t1":
+    address: 0x20006bfc
+    size: 1
+  "dhcp_rx_options_given_t1":
+    address: 0x20006bfd
+    size: 8
+  "dhcp_rx_options_val_t1":
+    address: 0x20006c08
+    size: 32
+  "arp_table[0]_t2":
+    address: 0x20006c28
+    size: 24
+  "arp_table[1]_t2":
+    address: 0x20006c40
+    size: 24
+  "arp_table[2]_t2":
+    address: 0x20006c58
+    size: 24
+  "arp_table[3]_t2":
+    address: 0x20006c70
+    size: 24
+  "arp_table[4]_t2":
+    address: 0x20006c88
+    size: 24
+  "arp_table[5]_t2":
+    address: 0x20006ca0
+    size: 24
+  "arp_table[6]_t2":
+    address: 0x20006cb8
+    size: 24
+  "arp_table[7]_t2":
+    address: 0x20006cd0
+    size: 24
+  "arp_table[8]_t2":
+    address: 0x20006ce8
+    size: 24
+  "arp_table[9]_t2":
+    address: 0x20006d00
+    size: 24
+  "arp_table_t1":
+    address: 0x20006c28
+    size: 240
+  "etharp_cached_entry_t1":
+    address: 0x20006d18
+    size: 1
+  "ip_id_t1":
+    address: 0x20006d1a
+    size: 2
+  "str_t1":
+    address: 0x20006d1c
+    size: 16
+  "reassdatagrams_t1":
+    address: 0x20006d2c
+    size: 4
+  "ip_reass_pbufcount_t1":
+    address: 0x20006d30
+    size: 2
+  "ip_data_t1":
+    address: 0x20006d34
+    size: 24
+  "ram_t1":
+    address: 0x20006d4c
+    size: 4
+  "ram_end_t1":
+    address: 0x20006d50
+    size: 4
+  "lfree_t1":
+    address: 0x20006d54
+    size: 4
+#  "ram_heap_t1":
+#    address: 0x20006d58
+#    size: 10259
+  "memp_tab_PBUF_POOL_t1":
+    address: 0x2000956c
+    size: 4
+  "memp_memory_PBUF_POOL_base_t1":
+    address: 0x20009570
+    size: 4227
+  "memp_tab_PBUF_t1":
+    address: 0x2000a5f4
+    size: 4
+  "memp_memory_PBUF_base_t1":
+    address: 0x2000a5f8
+    size: 163
+  "memp_tab_SYS_TIMEOUT_t1":
+    address: 0x2000a69c
+    size: 4
+  "memp_memory_SYS_TIMEOUT_base_t1":
+    address: 0x2000a6a0
+    size: 163
+  "memp_tab_FRAG_PBUF_t1":
+    address: 0x2000a744
+    size: 4
+  "memp_memory_FRAG_PBUF_base_t1":
+    address: 0x2000a748
+    size: 363
+  "memp_tab_REASSDATA_t1":
+    address: 0x2000a8b4
+    size: 4
+  "memp_memory_REASSDATA_base_t1":
+    address: 0x2000a8b8
+    size: 163
+  "memp_tab_TCP_SEG_t1":
+    address: 0x2000a95c
+    size: 4
+  "memp_memory_TCP_SEG_base_t1":
+    address: 0x2000a960
+    size: 131
+  "memp_tab_TCP_PCB_LISTEN_t1":
+    address: 0x2000a9e4
+    size: 4
+  "memp_memory_TCP_PCB_LISTEN_base_t1":
+    address: 0x2000a9e8
+    size: 143
+  "memp_tab_TCP_PCB_t1":
+    address: 0x2000aa78
+    size: 4
+  "memp_memory_TCP_PCB_base_t1":
+    address: 0x2000aa7c
+    size: 1523
+  "memp_tab_UDP_PCB_t1":
+    address: 0x2000b070
+    size: 4
+  "memp_memory_UDP_PCB_base_t1":
+    address: 0x2000b074
+    size: 195
+  "netif_num_t1":
+    address: 0x2000b138
+    size: 1
+  "netif_list_t1":
+    address: 0x2000b13c
+    size: 4
+  "netif_default_t1":
+    address: 0x2000b140
+    size: 4
+  "tcp_bound_pcbs_t1":
+    address: 0x2000b144
+    size: 4
+  "tcp_listen_pcbs_t1":
+    address: 0x2000b148
+    size: 4
+  "tcp_active_pcbs_t1":
+    address: 0x2000b14c
+    size: 4
+  "tcp_ticks_t1":
+    address: 0x2000b150
+    size: 4
+  "tcp_timer_ctr_t1":
+    address: 0x2000b154
+    size: 1
+  "tcp_active_pcbs_changed_t1":
+    address: 0x2000b155
+    size: 1
+  "tcp_tw_pcbs_t1":
+    address: 0x2000b158
+    size: 4
+  "tcp_timer_t1":
+    address: 0x2000b15c
+    size: 1
+  "tcp_optidx_t1":
+    address: 0x2000b160
+    size: 2
+  "tcphdr_opt2_t1":
+    address: 0x2000b164
+    size: 4
+  "tcphdr_opt1len_t1":
+    address: 0x2000b168
+    size: 2
+  "tcphdr_t1":
+    address: 0x2000b16c
+    size: 4
+  "tcphdr_optlen_t1":
+    address: 0x2000b170
+    size: 2
+  "recv_flags_t1":
+    address: 0x2000b172
+    size: 1
+  "recv_acked_t1":
+    address: 0x2000b174
+    size: 2
+  "ackno_t1":
+    address: 0x2000b178
+    size: 4
+  "flags_t1":
+    address: 0x2000b17c
+    size: 1
+  "seqno_t1":
+    address: 0x2000b180
+    size: 4
+  "tcplen_t1":
+    address: 0x2000b184
+    size: 2
+  "inseg_t1":
+    address: 0x2000b188
+    size: 16
+  "recv_data_t1":
+    address: 0x2000b198
+    size: 4
+  "tcp_input_pcb_t1":
+    address: 0x2000b19c
+    size: 4
+  "next_timeout_t1":
+    address: 0x2000b1a0
+    size: 4
+  "current_timeout_due_time_t1":
+    address: 0x2000b1a4
+    size: 4
+  "tcpip_tcp_timer_active_t1":
+    address: 0x2000b1a8
+    size: 4
+  "udp_pcbs_t1":
+    address: 0x2000b1ac
+    size: 4
+  "__lock___malloc_recursive_mutex_t1":
+    address: 0x2000b1b0
+    size: 1
+  "__lock___sfp_recursive_mutex_t1":
+    address: 0x2000b1b1
+    size: 1
+  "__lock___sinit_recursive_mutex_t1":
+    address: 0x2000b1b2
+    size: 1
+  "__malloc_free_list_t1":
+    address: 0x2000b1b4
+    size: 4
+  "__malloc_sbrk_start_t1":
+    address: 0x2000b1b8
+    size: 4
+  "errno_t1":
+    address: 0x2000b1bc
+    size: 4
+  "REF_0x200000f0_t3":
+    address: 0x200000f0
+    size: 32
+  "REF_0x200000e0_t3":
+    address: 0x200000e0
+    size: 4
+  "REF_0x20000110_t3":
+    address: 0x20000110
+    size: 16
+  "REF_0x200000dc_t3":
+    address: 0x200000dc
+    size: 4
+  "REF_0x200000e4_t3":
+    address: 0x200000e4
+    size: 12
+  "REF_0x20000124_t3":
+    address: 0x20000124
+    size: 4
+  "REF_0x20000128_t3":
+    address: 0x20000128
+    size: 16
+  "REF_0x20000120_t3":
+    address: 0x20000120
+    size: 4

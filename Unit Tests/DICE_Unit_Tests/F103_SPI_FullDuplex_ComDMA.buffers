@@ -1,0 +1,58 @@
+known_buffers:
+  "SpixTimeout_t1":
+    address: 0x20000000
+    size: 4
+  "LED_PORT_t1":
+    address: 0x20000004
+    size: 4
+  "BUTTON_PORT_t1":
+    address: 0x20000008
+    size: 4
+  "SystemCoreClock_t1":
+    address: 0x2000000c
+    size: 4
+  "uwTickFreq_t1":
+    address: 0x20000010
+    size: 1
+  "uwTickPrio_t1":
+    address: 0x20000014
+    size: 4
+  "aTxBuffer_t1":
+    address: 0x20000018
+    size: 112
+  "completed.8655_t1":
+    address: 0x20000088
+    size: 4
+  "object.8660_t1":
+    address: 0x2000008c
+    size: 1
+  "uCRCErrorWorkaroundCheck_t1":
+    address: 0x200000a4
+    size: 1
+  "wTransferState_t1":
+    address: 0x200000a8
+    size: 4
+  "hdma_tx.Init_t2":
+    address: 0x200000b0
+    size: 28
+  "hdma_tx_t1":
+    address: 0x200000ac
+    size: 68
+  "hdma_rx.Init_t2":
+    address: 0x200000f4
+    size: 28
+  "hdma_rx_t1":
+    address: 0x200000f0
+    size: 68
+  "uwTick_t1":
+    address: 0x20000134
+    size: 4
+  "SpiHandle.Init_t2":
+    address: 0x2000013c
+    size: 44
+  "SpiHandle_t1":
+    address: 0x20000138
+    size: 88
+  "aRxBuffer_t1":
+    address: 0x20000190
+    size: 111

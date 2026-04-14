@@ -1,0 +1,145 @@
+known_buffers:
+  "ADCD1.mutex_t2":
+    address: 0x20000818
+    size: 16
+  "ADCD1_t1":
+    address: 0x20000800
+    size: 52
+  "SD3.iqueue_t2":
+    address: 0x20000840
+    size: 36
+  "SD3.oqueue_t2":
+    address: 0x20000864
+    size: 36
+  "SD3.ib_t2":
+    address: 0x20000888
+    size: 16
+  "SD3.ob_t2":
+    address: 0x20000898
+    size: 16
+  "SD3_t1":
+    address: 0x20000834
+    size: 124
+  "_pal_events_t1":
+    address: 0x200008b0
+    size: 128
+  "ch.rlist_t2":
+    address: 0x20000930
+    size: 28
+  "ch.vtlist_t2":
+    address: 0x2000094c
+    size: 16
+  "ch.dbg_t2":
+    address: 0x2000095c
+    size: 2068
+  "ch.mainthread_t2":
+    address: 0x20001170
+    size: 68
+  "ch_t1":
+    address: 0x20000930
+    size: 2184
+  "ch_factory.mtx_t2":
+    address: 0x200011b8
+    size: 16
+  "ch_factory.obj_pool_t2":
+    address: 0x200011cc
+    size: 16
+  "ch_factory.sem_pool_t2":
+    address: 0x200011e4
+    size: 16
+  "ch_factory_t1":
+    address: 0x200011b8
+    size: 72
+  "ch_idle_thread_wa_t1":
+    address: 0x20001200
+    size: 1
+  "ch_memcore_t1":
+    address: 0x200012d8
+    size: 8
+  "default_heap.mtx_t2":
+    address: 0x200012ec
+    size: 16
+  "default_heap_t1":
+    address: 0x200012e0
+    size: 28
+  "dma.streams_t2":
+    address: 0x20001304
+    size: 56
+  "dma_t1":
+    address: 0x200012fc
+    size: 64
+  "flag_t1":
+    address: 0x2000133c
+    size: 1
+  "lastvalue_t1":
+    address: 0x20001340
+    size: 4
+  "mean_t1":
+    address: 0x20001344
+    size: 4
+  "sample_buff_t1":
+    address: 0x20001348
+    size: 40
+  "waThd1_t1":
+    address: 0x20001370
+    size: 456
+  "waThd2_t1":
+    address: 0x20001538
+    size: 712
+  "REF_0x20001201_t3":
+    address: 0x20001201
+    size: 107
+  "REF_0x2000126c_t3":
+    address: 0x2000126c
+    size: 4
+  "REF_0x2000128c_t3":
+    address: 0x2000128c
+    size: 4
+  "REF_0x200012b0_t3":
+    address: 0x200012b0
+    size: 2
+  "REF_0x20001290_t3":
+    address: 0x20001290
+    size: 8
+  "REF_0x200012a4_t3":
+    address: 0x200012a4
+    size: 4
+  "REF_0x200012a8_t3":
+    address: 0x200012a8
+    size: 4
+  "REF_0x20001298_t3":
+    address: 0x20001298
+    size: 4
+  "REF_0x2000129c_t3":
+    address: 0x2000129c
+    size: 4
+  "REF_0x200012c4_t3":
+    address: 0x200012c4
+    size: 4
+  "REF_0x200012c8_t3":
+    address: 0x200012c8
+    size: 4
+  "REF_0x200012ac_t3":
+    address: 0x200012ac
+    size: 4
+  "REF_0x20001270_t3":
+    address: 0x20001270
+    size: 28
+  "REF_0x200012a0_t3":
+    address: 0x200012a0
+    size: 4
+  "REF_0x200012cc_t3":
+    address: 0x200012cc
+    size: 12
+  "REF_0x200012b2_t3":
+    address: 0x200012b2
+    size: 6
+  "REF_0x200012b8_t3":
+    address: 0x200012b8
+    size: 4
+  "REF_0x200012bc_t3":
+    address: 0x200012bc
+    size: 4
+  "REF_0x200012c0_t3":
+    address: 0x200012c0
+    size: 4

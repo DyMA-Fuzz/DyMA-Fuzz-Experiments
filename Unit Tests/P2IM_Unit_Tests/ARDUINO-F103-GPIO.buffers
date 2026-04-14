@@ -1,0 +1,268 @@
+known_buffers:
+  "__dso_handle_t1":
+    address: 0x20000000
+    size: 4
+  "uwTickFreq_t1":
+    address: 0x20000004
+    size: 1
+  "uwTickPrio_t1":
+    address: 0x20000008
+    size: 4
+  "SystemCoreClock_t1":
+    address: 0x2000000c
+    size: 4
+  "_impure_ptr_t1":
+    address: 0x20000010
+    size: 4
+  "impure_data_t1":
+    address: 0x20000014
+    size: 1
+  "PTR___sf_fake_stdin_20000018_t1":
+    address: 0x20000018
+    size: 4
+  "PTR___sf_fake_stdout_2000001c_t1":
+    address: 0x2000001c
+    size: 4
+  "PTR___sf_fake_stderr_20000020_t1":
+    address: 0x20000020
+    size: 4
+  "completed.8667_t1":
+    address: 0x20000074
+    size: 4
+  "object.8672_t1":
+    address: 0x20000078
+    size: 1
+  "buttonState_t1":
+    address: 0x20000090
+    size: 4
+  "RTCUserCallback_t1":
+    address: 0x20000094
+    size: 4
+  "RtcHandle_t1":
+    address: 0x20000098
+    size: 20
+  "callbackUserData_t1":
+    address: 0x200000ac
+    size: 4
+  "timer_handles_t1":
+    address: 0x200000b0
+    size: 88
+  "i2c_handles_t1":
+    address: 0x20000108
+    size: 8
+  "rx_callback_t1":
+    address: 0x20000110
+    size: 20
+  "rx_callback_obj_t1":
+    address: 0x20000124
+    size: 20
+  "tx_callback_t1":
+    address: 0x20000138
+    size: 20
+  "tx_callback_obj_t1":
+    address: 0x2000014c
+    size: 20
+  "uart_handlers_t1":
+    address: 0x20000160
+    size: 20
+  "g_anOutputPinConfigured_t1":
+    address: 0x20000174
+    size: 20
+  "g_digPinConfigured_t1":
+    address: 0x20000188
+    size: 20
+  "Serial2.super_Stream_t2":
+    address: 0x2000019c
+    size: 16
+  "Serial2._rx_buffer_t2":
+    address: 0x200001ad
+    size: 64
+  "Serial2._tx_buffer_t2":
+    address: 0x200001ed
+    size: 128
+  "Serial2._serial_t2":
+    address: 0x20000270
+    size: 108
+  "Serial2_t1":
+    address: 0x2000019c
+    size: 324
+  "INADDR_NONE_t1":
+    address: 0x200002e0
+    size: 8
+  "gpio_irq_conf[0]_t2":
+    address: 0x200002e8
+    size: 20
+  "gpio_irq_conf[1]_t2":
+    address: 0x200002fc
+    size: 20
+  "gpio_irq_conf[2]_t2":
+    address: 0x20000310
+    size: 20
+  "gpio_irq_conf[3]_t2":
+    address: 0x20000324
+    size: 20
+  "gpio_irq_conf[4]_t2":
+    address: 0x20000338
+    size: 20
+  "gpio_irq_conf[5]_t2":
+    address: 0x2000034c
+    size: 20
+  "gpio_irq_conf[6]_t2":
+    address: 0x20000360
+    size: 20
+  "gpio_irq_conf[7]_t2":
+    address: 0x20000374
+    size: 20
+  "gpio_irq_conf[8]_t2":
+    address: 0x20000388
+    size: 20
+  "gpio_irq_conf[9]_t2":
+    address: 0x2000039c
+    size: 20
+  "gpio_irq_conf[10]_t2":
+    address: 0x200003b0
+    size: 20
+  "gpio_irq_conf[11]_t2":
+    address: 0x200003c4
+    size: 20
+  "gpio_irq_conf[12]_t2":
+    address: 0x200003d8
+    size: 20
+  "gpio_irq_conf[13]_t2":
+    address: 0x200003ec
+    size: 20
+  "gpio_irq_conf[14]_t2":
+    address: 0x20000400
+    size: 20
+  "gpio_irq_conf[15]_t2":
+    address: 0x20000414
+    size: 20
+  "gpio_irq_conf_t1":
+    address: 0x200002e8
+    size: 320
+  "id_t1":
+    address: 0x20000428
+    size: 4
+  "id_t1":
+    address: 0x2000042c
+    size: 4
+  "id_t1":
+    address: 0x20000430
+    size: 4
+  "id_t1":
+    address: 0x20000434
+    size: 4
+  "id_t1":
+    address: 0x20000438
+    size: 4
+  "id_t1":
+    address: 0x2000043c
+    size: 4
+  "id_t1":
+    address: 0x20000440
+    size: 4
+  "id_t1":
+    address: 0x20000444
+    size: 4
+  "id_t1":
+    address: 0x20000448
+    size: 4
+  "id_t1":
+    address: 0x2000044c
+    size: 4
+  "id_t1":
+    address: 0x20000450
+    size: 4
+  "id_t1":
+    address: 0x20000454
+    size: 4
+  "id_t1":
+    address: 0x20000458
+    size: 4
+  "id_t1":
+    address: 0x2000045c
+    size: 4
+  "id_t1":
+    address: 0x20000460
+    size: 4
+  "id_t1":
+    address: 0x20000464
+    size: 4
+  "id_t1":
+    address: 0x20000468
+    size: 4
+  "id_t1":
+    address: 0x2000046c
+    size: 4
+  "id_t1":
+    address: 0x20000470
+    size: 4
+  "id_t1":
+    address: 0x20000474
+    size: 4
+  "id_t1":
+    address: 0x20000478
+    size: 4
+  "id_t1":
+    address: 0x2000047c
+    size: 4
+  "id_t1":
+    address: 0x20000480
+    size: 4
+  "id_t1":
+    address: 0x20000484
+    size: 4
+  "id_t1":
+    address: 0x20000488
+    size: 4
+  "id_t1":
+    address: 0x2000048c
+    size: 4
+  "id_t1":
+    address: 0x20000490
+    size: 4
+  "id_t1":
+    address: 0x20000494
+    size: 4
+  "id_t1":
+    address: 0x20000498
+    size: 4
+  "id_t1":
+    address: 0x2000049c
+    size: 4
+  "id_t1":
+    address: 0x200004a0
+    size: 4
+  "id_t1":
+    address: 0x200004a4
+    size: 4
+  "id_t1":
+    address: 0x200004a8
+    size: 4
+  "id_t1":
+    address: 0x200004ac
+    size: 4
+  "id_t1":
+    address: 0x200004b0
+    size: 4
+  "id_t1":
+    address: 0x200004b4
+    size: 4
+  "id_t1":
+    address: 0x200004b8
+    size: 4
+  "id_t1":
+    address: 0x200004bc
+    size: 4
+  "id_t1":
+    address: 0x200004c0
+    size: 4
+  "id_t1":
+    address: 0x200004c4
+    size: 4
+  "uwTick_t1":
+    address: 0x200004c8
+    size: 4
+  "errno_t1":
+    address: 0x200004cc
+    size: 4

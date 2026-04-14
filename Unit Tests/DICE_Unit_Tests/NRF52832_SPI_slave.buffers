@@ -1,0 +1,82 @@
+known_buffers:
+  "impure_data_t1":
+    address: 0x20000000
+    size: 1
+  "m_tx_buf_t1":
+    address: 0x20000060
+    size: 7
+  "SystemCoreClock_t1":
+    address: 0x20000068
+    size: 4
+  "__frame_dummy_init_array_entry_t1":
+    address: 0x2000006c
+    size: 4
+  "__do_global_dtors_aux_fini_array_entry_t1":
+    address: 0x20000070
+    size: 4
+  "completed.8911_t1":
+    address: 0x20000078
+    size: 1
+  "object.8916_t1":
+    address: 0x2000007c
+    size: 1
+  "m_evt_schedule_func_t1":
+    address: 0x20000094
+    size: 4
+  "m_op_queue_t1":
+    address: 0x20000098
+    size: 8
+  "m_rtc1_reset_t1":
+    address: 0x200000a0
+    size: 1
+  "m_rtc1_running_t1":
+    address: 0x200000a1
+    size: 1
+  "m_ticks_elapsed_t1":
+    address: 0x200000a4
+    size: 8
+  "m_ticks_elapsed_q_read_ind_t1":
+    address: 0x200000ac
+    size: 1
+  "m_ticks_elapsed_q_write_ind_t1":
+    address: 0x200000ad
+    size: 1
+  "m_ticks_latest_t1":
+    address: 0x200000b0
+    size: 4
+  "mp_timer_id_head_t1":
+    address: 0x200000b4
+    size: 4
+  "m_cb.handlers_t2":
+    address: 0x200000b8
+    size: 48
+  "m_cb.pin_assignments_t2":
+    address: 0x200000e8
+    size: 32
+  "m_cb_t1":
+    address: 0x200000b8
+    size: 88
+  "m_cb[0]_t2":
+    address: 0x20000110
+    size: 24
+  "m_cb_t1":
+    address: 0x20000110
+    size: 24
+  "m_cb[0]_t2":
+    address: 0x20000128
+    size: 32
+  "m_cb_t1":
+    address: 0x20000128
+    size: 32
+  "m_rx_buf_t1":
+    address: 0x20000148
+    size: 8
+  "spis_xfer_done_t1":
+    address: 0x20000150
+    size: 1
+  "REF_0x20000028_t3":
+    address: 0x20000028
+    size: 56
+  "REF_0x20000074_t3":
+    address: 0x20000074
+    size: 4

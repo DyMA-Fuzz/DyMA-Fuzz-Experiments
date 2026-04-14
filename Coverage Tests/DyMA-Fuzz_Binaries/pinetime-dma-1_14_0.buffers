@@ -1,0 +1,1519 @@
+known_buffers:
+  "__dso_handle_t1":
+    address: 0x20000000
+    size: 1
+  "versionString_t1":
+    address: 0x20000004
+    size: 12
+  "brightnessController_t1":
+    address: 0x20000010
+    size: 8
+  "uuid_pri_t1":
+    address: 0x20000018
+    size: 4
+  "uuid_sec_t1":
+    address: 0x2000001c
+    size: 4
+  "__compound_literal.2_t1":
+    address: 0x20000020
+    size: 1
+  "__compound_literal.3_t1":
+    address: 0x20000024
+    size: 1
+  "__compound_literal.4_t1":
+    address: 0x20000028
+    size: 1
+  "ble_hs_cfg_t1":
+    address: 0x2000002c
+    size: 40
+  "ble_uuid_base_t1":
+    address: 0x20000054
+    size: 16
+  "init_t1":
+    address: 0x20000064
+    size: 1
+  "g_msys_pool_list_t1":
+    address: 0x20000068
+    size: 8
+  "g_os_mempool_list_t1":
+    address: 0x20000070
+    size: 8
+  "__compound_literal.0_t1":
+    address: 0x20000078
+    size: 1
+  "__compound_literal.1_t1":
+    address: 0x2000007c
+    size: 1
+  "__compound_literal.2_t1":
+    address: 0x20000080
+    size: 1
+  "__compound_literal.3_t1":
+    address: 0x20000084
+    size: 1
+  "ble_svc_gap_name_t1":
+    address: 0x200000cc
+    size: 32
+  "__compound_literal.0_t1":
+    address: 0x200000ec
+    size: 1
+  "__compound_literal.1_t1":
+    address: 0x200000f0
+    size: 1
+  "__compound_literal.2_t1":
+    address: 0x200000f4
+    size: 1
+  "SystemCoreClock_t1":
+    address: 0x20000124
+    size: 4
+  "mem_buf_small_t1":
+    address: 0x20000128
+    size: 16
+  "_lv_txt_encoded_get_byte_id_t1":
+    address: 0x20000138
+    size: 4
+  "_lv_txt_encoded_get_char_id_t1":
+    address: 0x2000013c
+    size: 4
+  "_lv_txt_encoded_next_t1":
+    address: 0x20000140
+    size: 4
+  "_lv_txt_encoded_prev_t1":
+    address: 0x20000144
+    size: 4
+  "_lv_txt_encoded_size_t1":
+    address: 0x20000148
+    size: 4
+  "_lv_txt_get_encoded_length_t1":
+    address: 0x2000014c
+    size: 4
+  "lv_btnmatrix_def_map_t1":
+    address: 0x20000150
+    size: 28
+  "font_dsc_t1":
+    address: 0x2000016c
+    size: 28
+  "jetbrains_mono_42_t1":
+    address: 0x20000188
+    size: 24
+  "font_dsc_t1":
+    address: 0x200001a0
+    size: 28
+  "jetbrains_mono_76_t1":
+    address: 0x200001bc
+    size: 24
+  "font_dsc_t1":
+    address: 0x200001d4
+    size: 28
+  "jetbrains_mono_bold_20_t1":
+    address: 0x200001f0
+    size: 24
+  "font_dsc_t1":
+    address: 0x20000208
+    size: 28
+  "jetbrains_mono_extrabold_compressed_t1":
+    address: 0x20000224
+    size: 24
+  "font_dsc_t1":
+    address: 0x2000023c
+    size: 28
+  "lv_font_sys_48_t1":
+    address: 0x20000258
+    size: 24
+  "font_dsc_t1":
+    address: 0x20000270
+    size: 28
+  "open_sans_light_t1":
+    address: 0x2000028c
+    size: 24
+  "font_dsc_t1":
+    address: 0x200002a4
+    size: 28
+  "fontawesome_weathericons_t1":
+    address: 0x200002c0
+    size: 24
+  "_impure_ptr_t1":
+    address: 0x200002d8
+    size: 4
+  "impure_data_t1":
+    address: 0x200002dc
+    size: 4
+  "_tzname_t1":
+    address: 0x2000033c
+    size: 4
+  "tzinfo_t1":
+    address: 0x20000348
+    size: 1
+  "environ_t1":
+    address: 0x200003a0
+    size: 4
+  "__frame_dummy_init_array_entry_t1":
+    address: 0x200003a4
+    size: 4
+  "__do_global_dtors_aux_fini_array_entry_t1":
+    address: 0x200003b0
+    size: 4
+  "completed.1_t1":
+    address: 0x200003b8
+    size: 1
+  "object.0_t1":
+    address: 0x200003bc
+    size: 1
+  "pxEnd_t1":
+    address: 0x200003d4
+    size: 4
+#  "ucHeap_t1":
+#    address: 0x200003d8
+#    size: 40960
+  "xBlockAllocatedBit_t1":
+    address: 0x2000a3d8
+    size: 4
+  "xFreeBytesRemaining_t1":
+    address: 0x2000a3dc
+    size: 4
+  "xMinimumEverFreeBytesRemaining_t1":
+    address: 0x2000a3e0
+    size: 4
+  "xStart_t1":
+    address: 0x2000a3e4
+    size: 8
+  "version_t1":
+    address: 0x2000a3ec
+    size: 4
+  "LV_TRIG_SCALE_t1":
+    address: 0x2000a3f0
+    size: 2
+  "rng_isr_addr_t1":
+    address: 0x2000a3f4
+    size: 4
+  "g_eventq_dflt_t1":
+    address: 0x2000a3f8
+    size: 4
+  "rtc0_isr_addr_t1":
+    address: 0x2000a3fc
+    size: 4
+  "radio_isr_addr_t1":
+    address: 0x2000a400
+    size: 4
+  "alarmController.alarm_t2":
+    address: 0x2000a41c
+    size: 12
+  "alarmController_t1":
+    address: 0x2000a408
+    size: 40
+  "batteryController_t1":
+    address: 0x2000a430
+    size: 16
+  "bleController_t1":
+    address: 0x2000a440
+    size: 32
+  "buttonHandler_t1":
+    address: 0x2000a460
+    size: 12
+  "dateTimeController.localTime_t2":
+    address: 0x2000a470
+    size: 36
+  "dateTimeController_t1":
+    address: 0x2000a470
+    size: 80
+  "debounceChargeTimer_t1":
+    address: 0x2000a4c0
+    size: 4
+  "debounceTimer_t1":
+    address: 0x2000a4c4
+    size: 4
+  "displayApp.lvgl_t2":
+    address: 0x2000a510
+    size: 3952
+  "displayApp.controllers_t2":
+    address: 0x2000b484
+    size: 72
+#  "displayApp.returnAppStack_t2":
+#    address: 0x2000b4f4
+#    size: 16
+#  "displayApp.appStackDirections_t2":
+#    address: 0x2000b504
+#    size: 44
+  "displayApp_t1":
+    address: 0x2000a4c8
+    size: 4212
+  "flashSpi_t1":
+    address: 0x2000b53c
+    size: 8
+  "fs.lfsConfig_t2":
+    address: 0x2000b54c
+    size: 76
+  "fs.lfs_t2":
+    address: 0x2000b598
+    size: 120
+  "fs_t1":
+    address: 0x2000b544
+    size: 204
+  "heartRateApp.ppg_t2":
+    address: 0x2000b624
+    size: 872
+  "heartRateApp_t1":
+    address: 0x2000b610
+    size: 896
+  "heartRateController_t1":
+    address: 0x2000b990
+    size: 16
+  "heartRateSensor_t1":
+    address: 0x2000b9a0
+    size: 8
+  "lcd_t1":
+    address: 0x2000b9a8
+    size: 20
+  "lcdSpi_t1":
+    address: 0x2000b9bc
+    size: 8
+  "mallocFailedCount_t1":
+    address: 0x2000b9c4
+    size: 4
+  "motionController.stats_t2":
+    address: 0x2000b9d8
+    size: 24
+  "motionController.xHistory_t2":
+    address: 0x2000b9f0
+    size: 20
+  "motionController.yHistory_t2":
+    address: 0x2000ba04
+    size: 20
+  "motionController.zHistory_t2":
+    address: 0x2000ba18
+    size: 20
+  "motionController_t1":
+    address: 0x2000b9c8
+    size: 112
+  "motionSensor.bma_t2":
+    address: 0x2000ba40
+    size: 48
+  "motionSensor_t1":
+    address: 0x2000ba38
+    size: 64
+  "motorController_t1":
+    address: 0x2000ba78
+    size: 8
+  "notificationManager.notifications_t2":
+    address: 0x2000ba84
+    size: 560
+  "notificationManager_t1":
+    address: 0x2000ba80
+    size: 576
+  "settingsController.settings_t2":
+    address: 0x2000bcc4
+    size: 44
+  "settingsController_t1":
+    address: 0x2000bcc0
+    size: 56
+  "spi_t1":
+    address: 0x2000bcf8
+    size: 28
+  "spiNorFlash_t1":
+    address: 0x2000bd14
+    size: 8
+#  "stackOverflowCount_t1":
+#    address: 0x2000bd1c
+#    size: 4
+  "systemTask.nimbleController_t2":
+    address: 0x2000bd78
+    size: 2784
+  "systemTask_t1":
+    address: 0x2000bd20
+    size: 2896
+  "touchHandler.currentTouchPoint_t2":
+    address: 0x2000c874
+    size: 12
+  "touchHandler_t1":
+    address: 0x2000c870
+    size: 20
+  "touchPanel_t1":
+    address: 0x2000c884
+    size: 8
+  "twiMaster.internalBuffer_t2":
+    address: 0x2000c89e
+    size: 17
+  "twiMaster_t1":
+    address: 0x2000c88c
+    size: 40
+  "watchdog_t1":
+    address: 0x2000c8b4
+    size: 4
+  "approx_t1":
+    address: 0x2000c8b8
+    size: 1
+  "instance_t1":
+    address: 0x2000c8bc
+    size: 4
+  "approx.points_t2":
+    address: 0x2000c8c0
+    size: 24
+  "approx_t1":
+    address: 0x2000c8c0
+    size: 24
+  "nptr_t1":
+    address: 0x2000c8d8
+    size: 4
+  "uxCriticalNesting_t1":
+    address: 0x2000c8dc
+    size: 4
+  "style_icon_t1":
+    address: 0x2000c8e0
+    size: 4
+  "style_cb_bg_t1":
+    address: 0x2000c8e4
+    size: 4
+  "style_sw_bg_t1":
+    address: 0x2000c8e8
+    size: 4
+  "style_arc_bg_t1":
+    address: 0x2000c8ec
+    size: 4
+  "style_lmeter_t1":
+    address: 0x2000c8f0
+    size: 4
+  "style_sw_knob_t1":
+    address: 0x2000c8f4
+    size: 4
+  "style_arc_knob_t1":
+    address: 0x2000c8f8
+    size: 4
+  "style_list_btn_t1":
+    address: 0x2000c8fc
+    size: 4
+  "style_sw_indic_t1":
+    address: 0x2000c900
+    size: 4
+  "style_arc_indic_t1":
+    address: 0x2000c904
+    size: 4
+  "style_bar_indic_t1":
+    address: 0x2000c908
+    size: 4
+  "style_cb_bullet_t1":
+    address: 0x2000c90c
+    size: 4
+  "style_pad_small_t1":
+    address: 0x2000c910
+    size: 4
+  "style_scrollbar_t1":
+    address: 0x2000c914
+    size: 4
+  "style_table_cell_t1":
+    address: 0x2000c918
+    size: 4
+  "style_chart_serie_t1":
+    address: 0x2000c91c
+    size: 4
+  "style_ddlist_list_t1":
+    address: 0x2000c920
+    size: 4
+  "style_label_white_t1":
+    address: 0x2000c924
+    size: 4
+  "style_slider_knob_t1":
+    address: 0x2000c928
+    size: 4
+  "style_ddlist_selected_t1":
+    address: 0x2000c92c
+    size: 4
+  "theme_t1":
+    address: 0x2000c930
+    size: 40
+  "inited_t1":
+    address: 0x2000c958
+    size: 1
+  "style_bg_t1":
+    address: 0x2000c95c
+    size: 4
+  "style_box_t1":
+    address: 0x2000c960
+    size: 4
+  "style_btn_t1":
+    address: 0x2000c964
+    size: 4
+  "host_task_h_t1":
+    address: 0x2000c968
+    size: 4
+  "ll_task_h_t1":
+    address: 0x2000c96c
+    size: 4
+  "ble_npl_in_critical_t1":
+    address: 0x2000c970
+    size: 4
+  "ble_hs_enabled_state_t1":
+    address: 0x2000c974
+    size: 1
+  "ble_hs_ev_reset_t1":
+    address: 0x2000c978
+    size: 12
+  "ble_hs_ev_start_stage1_t1":
+    address: 0x2000c984
+    size: 12
+  "ble_hs_ev_start_stage2_t1":
+    address: 0x2000c990
+    size: 12
+  "ble_hs_ev_tx_notifications_t1":
+    address: 0x2000c99c
+    size: 12
+  "ble_hs_evq_t1":
+    address: 0x2000c9a8
+    size: 4
+  "ble_hs_hci_ev_pool_t1":
+    address: 0x2000c9ac
+    size: 28
+  "ble_hs_hci_os_event_buf_t1":
+    address: 0x2000c9c8
+    size: 192
+  "ble_hs_max_attrs_t1":
+    address: 0x2000ca88
+    size: 2
+  "ble_hs_max_client_configs_t1":
+    address: 0x2000ca8a
+    size: 2
+  "ble_hs_max_services_t1":
+    address: 0x2000ca8c
+    size: 2
+  "ble_hs_mutex_t1":
+    address: 0x2000ca90
+    size: 4
+  "ble_hs_parent_task_t1":
+    address: 0x2000ca94
+    size: 4
+  "ble_hs_reset_reason_t1":
+    address: 0x2000ca98
+    size: 4
+  "ble_hs_rx_q.ev_t2":
+    address: 0x2000caa4
+    size: 12
+  "ble_hs_rx_q_t1":
+    address: 0x2000ca9c
+    size: 20
+  "ble_hs_sync_state_t1":
+    address: 0x2000cab0
+    size: 1
+  "ble_hs_timer.ev_t2":
+    address: 0x2000cabc
+    size: 12
+  "ble_hs_timer_t1":
+    address: 0x2000cab4
+    size: 20
+  "ble_l2cap_sig_cur_id_t1":
+    address: 0x2000cac8
+    size: 1
+  "ble_l2cap_sig_proc_mem_t1":
+    address: 0x2000cacc
+    size: 20
+  "ble_l2cap_sig_proc_pool_t1":
+    address: 0x2000cae0
+    size: 28
+  "ble_l2cap_sig_procs_t1":
+    address: 0x2000cafc
+    size: 8
+  "ble_l2cap_chan_mem_t1":
+    address: 0x2000cb04
+    size: 84
+  "ble_l2cap_chan_pool_t1":
+    address: 0x2000cb58
+    size: 28
+  "ble_sm_proc_mem_t1":
+    address: 0x2000cb74
+    size: 384
+  "ble_sm_proc_pool_t1":
+    address: 0x2000ccf4
+    size: 28
+  "ble_sm_procs_t1":
+    address: 0x2000cd10
+    size: 8
+  "ble_sm_sc_keys_generated_t1":
+    address: 0x2000cd18
+    size: 1
+  "ble_sm_sc_priv_key_t1":
+    address: 0x2000cd19
+    size: 32
+  "ble_sm_sc_pub_key_t1":
+    address: 0x2000cd39
+    size: 64
+  "ble_gap_event_listener_list_t1":
+    address: 0x2000cd7c
+    size: 4
+  "ble_gap_master_t1":
+    address: 0x2000cd80
+    size: 20
+  "ble_gap_slave[0]_t2":
+    address: 0x2000cd94
+    size: 16
+  "ble_gap_slave_t1":
+    address: 0x2000cd94
+    size: 16
+  "ble_gap_update_entries_t1":
+    address: 0x2000cda4
+    size: 4
+  "ble_gap_update_entry_mem_t1":
+    address: 0x2000cda8
+    size: 24
+  "ble_gap_update_entry_pool_t1":
+    address: 0x2000cdc0
+    size: 28
+  "preempt_done_mutex_t1":
+    address: 0x2000cddc
+    size: 4
+  "slaves_t1":
+    address: 0x2000cde0
+    size: 8
+  "ble_gatts_clt_cfg_mem_t1":
+    address: 0x2000cde8
+    size: 4
+  "ble_gatts_clt_cfg_pool_t1":
+    address: 0x2000cdec
+    size: 28
+  "ble_gatts_clt_cfgs_t1":
+    address: 0x2000ce08
+    size: 4
+  "ble_gatts_num_cfgable_chrs_t1":
+    address: 0x2000ce0c
+    size: 4
+  "ble_gatts_num_svc_defs_t1":
+    address: 0x2000ce10
+    size: 4
+  "ble_gatts_num_svc_entries_t1":
+    address: 0x2000ce14
+    size: 2
+  "ble_gatts_svc_defs_t1":
+    address: 0x2000ce18
+    size: 4
+  "ble_gatts_svc_entries_t1":
+    address: 0x2000ce1c
+    size: 4
+  "ble_gattc_proc_mem_t1":
+    address: 0x2000ce20
+    size: 224
+  "ble_gattc_proc_pool_t1":
+    address: 0x2000cf00
+    size: 28
+  "ble_gattc_procs_t1":
+    address: 0x2000cf1c
+    size: 8
+  "ble_gattc_resume_at_t1":
+    address: 0x2000cf24
+    size: 4
+  "error_t1":
+    address: 0x2000cf28
+    size: 4
+  "ble_hs_conn_elem_mem_t1":
+    address: 0x2000cf2c
+    size: 100
+  "ble_hs_conn_pool_t1":
+    address: 0x2000cf90
+    size: 28
+  "ble_hs_conns_t1":
+    address: 0x2000cfac
+    size: 4
+  "ble_att_svr_entry_mem_t1":
+    address: 0x2000cfb0
+    size: 4
+  "ble_att_svr_entry_pool_t1":
+    address: 0x2000cfb4
+    size: 28
+  "ble_att_svr_hidden_list_t1":
+    address: 0x2000cfd0
+    size: 8
+  "ble_att_svr_id_t1":
+    address: 0x2000cfd8
+    size: 2
+  "ble_att_svr_list_t1":
+    address: 0x2000cfdc
+    size: 8
+  "ble_att_svr_prep_entry_mem_t1":
+    address: 0x2000cfe4
+    size: 768
+  "ble_att_svr_prep_entry_pool_t1":
+    address: 0x2000d2e4
+    size: 28
+  "ble_hs_pvcy_irk_t1":
+    address: 0x2000d300
+    size: 16
+  "ble_hs_pvcy_started_t1":
+    address: 0x2000d310
+    size: 1
+  "ble_hs_hci_ack_t1":
+    address: 0x2000d314
+    size: 4
+  "ble_hs_hci_avail_pkts_t1":
+    address: 0x2000d318
+    size: 2
+  "ble_hs_hci_buf_sz_t1":
+    address: 0x2000d31a
+    size: 2
+  "ble_hs_hci_frag_data_t1":
+    address: 0x2000d31c
+    size: 284
+  "ble_hs_hci_frag_mbuf_pool_t1":
+    address: 0x2000d438
+    size: 12
+  "ble_hs_hci_frag_mempool_t1":
+    address: 0x2000d444
+    size: 28
+  "ble_hs_hci_mutex_t1":
+    address: 0x2000d460
+    size: 4
+  "ble_hs_hci_sem_t1":
+    address: 0x2000d464
+    size: 4
+  "ble_hs_hci_sup_feat_t1":
+    address: 0x2000d468
+    size: 4
+  "ble_hs_hci_version_t1":
+    address: 0x2000d46c
+    size: 1
+  "ble_hs_id_pub_t1":
+    address: 0x2000d46d
+    size: 6
+  "ble_hs_id_rnd_t1":
+    address: 0x2000d473
+    size: 6
+  "ble_att_preferred_mtu_val_t1":
+    address: 0x2000d47a
+    size: 2
+  "ble_hs_stop_gap_listener_t1":
+    address: 0x2000d47c
+    size: 12
+  "ble_hs_stop_listeners_t1":
+    address: 0x2000d488
+    size: 4
+  "ble_hs_stop_terminate_tmo.ev_t2":
+    address: 0x2000d494
+    size: 12
+  "ble_hs_stop_terminate_tmo_t1":
+    address: 0x2000d48c
+    size: 20
+  "ble_store_ram_cccds[0]_t2":
+    address: 0x2000d4a0
+    size: 16
+  "ble_store_ram_cccds[1]_t2":
+    address: 0x2000d4b0
+    size: 16
+  "ble_store_ram_cccds[2]_t2":
+    address: 0x2000d4c0
+    size: 16
+  "ble_store_ram_cccds[3]_t2":
+    address: 0x2000d4d0
+    size: 16
+  "ble_store_ram_cccds[4]_t2":
+    address: 0x2000d4e0
+    size: 16
+  "ble_store_ram_cccds[5]_t2":
+    address: 0x2000d4f0
+    size: 16
+  "ble_store_ram_cccds[6]_t2":
+    address: 0x2000d500
+    size: 16
+  "ble_store_ram_cccds[7]_t2":
+    address: 0x2000d510
+    size: 16
+  "ble_store_ram_cccds_t1":
+    address: 0x2000d4a0
+    size: 128
+    exact_address_only: true
+  "ble_store_ram_num_cccds_t1":
+    address: 0x2000d520
+    size: 4
+  "ble_store_ram_num_our_secs_t1":
+    address: 0x2000d524
+    size: 4
+  "ble_store_ram_num_peer_secs_t1":
+    address: 0x2000d528
+    size: 4
+  "ble_store_ram_our_secs[0]_t2":
+    address: 0x2000d530
+    size: 80
+  "ble_store_ram_our_secs[1]_t2":
+    address: 0x2000d580
+    size: 80
+  "ble_store_ram_our_secs[2]_t2":
+    address: 0x2000d5d0
+    size: 80
+  "ble_store_ram_our_secs_t1":
+    address: 0x2000d530
+    size: 240
+    exact_address_only: true
+  "ble_store_ram_peer_secs[0]_t2":
+    address: 0x2000d620
+    size: 80
+  "ble_store_ram_peer_secs[1]_t2":
+    address: 0x2000d670
+    size: 80
+  "ble_store_ram_peer_secs[2]_t2":
+    address: 0x2000d6c0
+    size: 80
+  "ble_store_ram_peer_secs_t1":
+    address: 0x2000d620
+    size: 240
+    exact_address_only: true
+  "ble_hci_ram_cmd_buf_t1":
+    address: 0x2000d710
+    size: 260
+  "ble_hci_ram_cmd_pool_t1":
+    address: 0x2000d814
+    size: 28
+  "ble_hci_ram_evt_hi_buf_t1":
+    address: 0x2000d830
+    size: 576
+  "ble_hci_ram_evt_hi_pool_t1":
+    address: 0x2000da70
+    size: 28
+  "ble_hci_ram_evt_lo_buf_t1":
+    address: 0x2000da8c
+    size: 576
+  "ble_hci_ram_evt_lo_pool_t1":
+    address: 0x2000dccc
+    size: 28
+  "ble_hci_ram_rx_acl_hs_arg_t1":
+    address: 0x2000dce8
+    size: 4
+  "ble_hci_ram_rx_acl_hs_cb_t1":
+    address: 0x2000dcec
+    size: 4
+  "ble_hci_ram_rx_acl_ll_arg_t1":
+    address: 0x2000dcf0
+    size: 4
+  "ble_hci_ram_rx_acl_ll_cb_t1":
+    address: 0x2000dcf4
+    size: 4
+  "ble_hci_ram_rx_cmd_hs_arg_t1":
+    address: 0x2000dcf8
+    size: 4
+  "ble_hci_ram_rx_cmd_hs_cb_t1":
+    address: 0x2000dcfc
+    size: 4
+  "ble_hci_ram_rx_cmd_ll_arg_t1":
+    address: 0x2000dd00
+    size: 4
+  "ble_hci_ram_rx_cmd_ll_cb_t1":
+    address: 0x2000dd04
+    size: 4
+  "g_ble_ll_data.ll_wfr_timer_t2":
+    address: 0x2000dd1c
+    size: 24
+  "g_ble_ll_data.ll_rx_pkt_ev_t2":
+    address: 0x2000dd34
+    size: 12
+  "g_ble_ll_data.ll_tx_pkt_ev_t2":
+    address: 0x2000dd48
+    size: 12
+  "g_ble_ll_data.ll_dbuf_overflow_ev_t2":
+    address: 0x2000dd5c
+    size: 12
+  "g_ble_ll_data.ll_comp_pkt_ev_t2":
+    address: 0x2000dd68
+    size: 12
+  "g_ble_ll_data.ll_hw_err_timer_t2":
+    address: 0x2000dd74
+    size: 20
+  "g_ble_ll_data_t1":
+    address: 0x2000dd08
+    size: 128
+  "g_dev_addr_t1":
+    address: 0x2000dd88
+    size: 6
+  "g_random_addr_t1":
+    address: 0x2000dd8e
+    size: 6
+  "g_ble_ll_rnum_buf_t1":
+    address: 0x2000dd94
+    size: 32
+  "g_ble_ll_rnum_data_t1":
+    address: 0x2000ddb4
+    size: 12
+  "xsubi_t1":
+    address: 0x2000ddc0
+    size: 6
+  "g_ble_ll_conn_active_list_t1":
+    address: 0x2000ddc8
+    size: 4
+  "g_ble_ll_conn_comp_ev_t1":
+    address: 0x2000ddcc
+    size: 4
+  "g_ble_ll_conn_create_sm_t1":
+    address: 0x2000ddd0
+    size: 4
+  "g_ble_ll_conn_cur_sm_t1":
+    address: 0x2000ddd4
+    size: 4
+  "g_ble_ll_conn_free_list_t1":
+    address: 0x2000ddd8
+    size: 8
+  "g_ble_ll_conn_params_t1":
+    address: 0x2000dde0
+    size: 22
+  "g_ble_ll_conn_sm[0]_t2":
+    address: 0x2000ddf8
+    size: 392
+  "g_ble_ll_conn_sm_t1":
+    address: 0x2000ddf8
+    size: 392
+  "g_ble_ll_hci_cmd_ev_t1":
+    address: 0x2000df80
+    size: 12
+  "g_ble_ll_hci_event_mask_t1":
+    address: 0x2000df90
+    size: 8
+  "g_ble_ll_hci_event_mask2_t1":
+    address: 0x2000df98
+    size: 8
+  "g_ble_ll_hci_le_event_mask_t1":
+    address: 0x2000dfa0
+    size: 8
+  "rx_path_pwr_compensation_t1":
+    address: 0x2000dfa8
+    size: 2
+  "tx_path_pwr_compensation_t1":
+    address: 0x2000dfaa
+    size: 2
+  "g_ble_ll_last_num_comp_pkt_evt_t1":
+    address: 0x2000dfac
+    size: 4
+  "g_ble_ll_scan_num_rsp_advs_t1":
+    address: 0x2000dfb0
+    size: 1
+  "g_ble_ll_scan_params[0]_t2":
+    address: 0x2000dfb4
+    size: 20
+  "g_ble_ll_scan_params_t1":
+    address: 0x2000dfb4
+    size: 20
+  "g_ble_ll_scan_rsp_advs[0]_t2":
+    address: 0x2000dfc8
+    size: 10
+  "g_ble_ll_scan_rsp_advs[1]_t2":
+    address: 0x2000dfd2
+    size: 10
+  "g_ble_ll_scan_rsp_advs[2]_t2":
+    address: 0x2000dfdc
+    size: 10
+  "g_ble_ll_scan_rsp_advs[3]_t2":
+    address: 0x2000dfe6
+    size: 10
+  "g_ble_ll_scan_rsp_advs[4]_t2":
+    address: 0x2000dff0
+    size: 10
+  "g_ble_ll_scan_rsp_advs[5]_t2":
+    address: 0x2000dffa
+    size: 10
+  "g_ble_ll_scan_rsp_advs[6]_t2":
+    address: 0x2000e004
+    size: 10
+  "g_ble_ll_scan_rsp_advs[7]_t2":
+    address: 0x2000e00e
+    size: 10
+  "g_ble_ll_scan_rsp_advs_t1":
+    address: 0x2000dfc8
+    size: 80
+    exact_address_only: true
+  "g_ble_ll_scan_sm.pdu_data_t2":
+    address: 0x2000e02e
+    size: 13
+  "g_ble_ll_scan_sm.scan_sched_ev_t2":
+    address: 0x2000e044
+    size: 12
+  "g_ble_ll_scan_sm.scan_timer_t2":
+    address: 0x2000e050
+    size: 24
+  "g_ble_ll_scan_sm.scan_interrupted_ev_t2":
+    address: 0x2000e068
+    size: 12
+  "g_ble_ll_scan_sm.scanp_phys_t2":
+    address: 0x2000e084
+    size: 20
+  "g_ble_ll_scan_sm_t1":
+    address: 0x2000e018
+    size: 128
+  "g_scan_dup_list_t1":
+    address: 0x2000e098
+    size: 8
+  "g_scan_dup_mem_t1":
+    address: 0x2000e0a0
+    size: 128
+  "g_scan_dup_pool_t1":
+    address: 0x2000e120
+    size: 28
+  "g_ble_ll_whitelist_t1":
+    address: 0x2000e13c
+    size: 64
+  "g_ble_ll_adv_sm[0]_t2":
+    address: 0x2000e17c
+    size: 128
+  "g_ble_ll_adv_sm_t1":
+    address: 0x2000e17c
+    size: 128
+  "g_ble_ll_cur_adv_sm_t1":
+    address: 0x2000e1fc
+    size: 4
+  "g_ble_ll_sched_offset_ticks_t1":
+    address: 0x2000e200
+    size: 1
+  "g_ble_ll_sched_q_t1":
+    address: 0x2000e204
+    size: 8
+  "g_ble_ll_sched_timer_t1":
+    address: 0x2000e20c
+    size: 24
+  "g_ble_ll_rfmgmt_data.timer_t2":
+    address: 0x2000e228
+    size: 24
+  "g_ble_ll_rfmgmt_data.release_ev_t2":
+    address: 0x2000e258
+    size: 12
+  "g_ble_ll_rfmgmt_data_t1":
+    address: 0x2000e224
+    size: 64
+  "g_ble_ll_resolv_data.rpa_timer_t2":
+    address: 0x2000e26c
+    size: 20
+  "g_ble_ll_resolv_data_t1":
+    address: 0x2000e264
+    size: 28
+  "g_ble_ll_resolv_list[0]_t2":
+    address: 0x2000e280
+    size: 54
+  "g_ble_ll_resolv_list[1]_t2":
+    address: 0x2000e2b6
+    size: 54
+  "g_ble_ll_resolv_list[2]_t2":
+    address: 0x2000e2ec
+    size: 54
+  "g_ble_ll_resolv_list[3]_t2":
+    address: 0x2000e322
+    size: 54
+  "g_ble_ll_resolv_list_t1":
+    address: 0x2000e280
+    size: 216
+    exact_address_only: true
+  "nrf52_hal_timer5_t1":
+    address: 0x2000e358
+    size: 28
+  "os_msys_init_1_data_t1":
+    address: 0x2000e374
+    size: 3504
+  "os_msys_init_1_mbuf_pool_t1":
+    address: 0x2000f124
+    size: 12
+  "os_msys_init_1_mempool_t1":
+    address: 0x2000f130
+    size: 28
+  "g_ble_rng_isr_cb_t1":
+    address: 0x2000f14c
+    size: 4
+  "g_nrf_irk_list_t1":
+    address: 0x2000f150
+    size: 64
+  "g_nrf_num_irks_t1":
+    address: 0x2000f190
+    size: 1
+  "g_ble_phy_data.rxhdr_t2":
+    address: 0x2000f1ac
+    size: 16
+  "g_ble_phy_data_t1":
+    address: 0x2000f194
+    size: 52
+  "g_ble_phy_enc_buf_t1":
+    address: 0x2000f1c8
+    size: 260
+  "g_ble_phy_rx_buf_t1":
+    address: 0x2000f2cc
+    size: 260
+  "g_ble_phy_tx_buf_t1":
+    address: 0x2000f3d0
+    size: 260
+  "g_nrf_ccm_data.key_t2":
+    address: 0x2000f4d4
+    size: 16
+  "g_nrf_ccm_data_t1":
+    address: 0x2000f4d4
+    size: 33
+  "g_nrf_encrypt_scratchpad_t1":
+    address: 0x2000f4f8
+    size: 268
+  "ble_svc_gap_appearance_t1":
+    address: 0x2000f604
+    size: 2
+  "ble_svc_gatt_changed_val_handle_t1":
+    address: 0x2000f606
+    size: 2
+  "ble_svc_gatt_end_handle_t1":
+    address: 0x2000f608
+    size: 2
+  "ble_svc_gatt_start_handle_t1":
+    address: 0x2000f60a
+    size: 2
+  "g_rng_function_t1":
+    address: 0x2000f60c
+    size: 4
+  "m_clock_cb_t1":
+    address: 0x2000f610
+    size: 20
+  "m_clock_cb_t1":
+    address: 0x2000f624
+    size: 8
+  "m_cb.handlers_t2":
+    address: 0x2000f62c
+    size: 48
+  "m_cb.pin_assignments_t2":
+    address: 0x2000f65c
+    size: 32
+  "m_cb_t1":
+    address: 0x2000f62c
+    size: 92
+  "m_cb.psel_t2":
+    address: 0x2000f6a4
+    size: 16
+  "m_cb_t1":
+    address: 0x2000f688
+    size: 48
+  "xQueueRegistry_t1":
+    address: 0x2000f6b8
+    size: 16
+  "pxCurrentTCB_t1":
+    address: 0x2000f6c8
+    size: 4
+  "pxDelayedTaskList_t1":
+    address: 0x2000f6cc
+    size: 4
+  "pxOverflowDelayedTaskList_t1":
+    address: 0x2000f6d0
+    size: 4
+  "pxReadyTasksLists[0]_t2":
+    address: 0x2000f6d4
+    size: 20
+  "pxReadyTasksLists[1]_t2":
+    address: 0x2000f6e8
+    size: 20
+  "pxReadyTasksLists[2]_t2":
+    address: 0x2000f6fc
+    size: 20
+  "pxReadyTasksLists_t1":
+    address: 0x2000f6d4
+    size: 60
+    exact_address_only: true
+  "uxCurrentNumberOfTasks_t1":
+    address: 0x2000f710
+    size: 4
+  "uxDeletedTasksWaitingCleanUp_t1":
+    address: 0x2000f714
+    size: 4
+  "uxPendedTicks_t1":
+    address: 0x2000f718
+    size: 4
+  "uxSchedulerSuspended_t1":
+    address: 0x2000f71c
+    size: 4
+  "uxTaskNumber_t1":
+    address: 0x2000f720
+    size: 4
+  "uxTopReadyPriority_t1":
+    address: 0x2000f724
+    size: 4
+  "xDelayedTaskList1.xListEnd_t2":
+    address: 0x2000f730
+    size: 12
+  "xDelayedTaskList1_t1":
+    address: 0x2000f728
+    size: 20
+  "xDelayedTaskList2.xListEnd_t2":
+    address: 0x2000f744
+    size: 12
+  "xDelayedTaskList2_t1":
+    address: 0x2000f73c
+    size: 20
+  "xIdleTaskHandle_t1":
+    address: 0x2000f750
+    size: 4
+  "xNextTaskUnblockTime_t1":
+    address: 0x2000f754
+    size: 4
+  "xNumOfOverflows_t1":
+    address: 0x2000f758
+    size: 4
+  "xPendingReadyList.xListEnd_t2":
+    address: 0x2000f764
+    size: 12
+  "xPendingReadyList_t1":
+    address: 0x2000f75c
+    size: 20
+  "xSchedulerRunning_t1":
+    address: 0x2000f770
+    size: 4
+  "xSuspendedTaskList.xListEnd_t2":
+    address: 0x2000f77c
+    size: 12
+  "xSuspendedTaskList_t1":
+    address: 0x2000f774
+    size: 20
+  "xTasksWaitingTermination.xListEnd_t2":
+    address: 0x2000f790
+    size: 12
+  "xTasksWaitingTermination_t1":
+    address: 0x2000f788
+    size: 20
+  "xTickCount_t1":
+    address: 0x2000f79c
+    size: 4
+  "xYieldPending_t1":
+    address: 0x2000f7a0
+    size: 4
+  "pxCurrentTimerList_t1":
+    address: 0x2000f7a4
+    size: 4
+  "pxOverflowTimerList_t1":
+    address: 0x2000f7a8
+    size: 4
+  "xActiveTimerList1.xListEnd_t2":
+    address: 0x2000f7b4
+    size: 12
+  "xActiveTimerList1_t1":
+    address: 0x2000f7ac
+    size: 20
+  "xActiveTimerList2.xListEnd_t2":
+    address: 0x2000f7c8
+    size: 12
+  "xActiveTimerList2_t1":
+    address: 0x2000f7c0
+    size: 20
+  "xLastTime_t1":
+    address: 0x2000f7d4
+    size: 4
+  "xTimerQueue_t1":
+    address: 0x2000f7d8
+    size: 4
+  "xTimerTaskHandle_t1":
+    address: 0x2000f7dc
+    size: 4
+  "m_in_critical_region_t1":
+    address: 0x2000f7e0
+    size: 4
+  "event_act_data_t1":
+    address: 0x2000f7e4
+    size: 4
+  "event_temp_data_head_t1":
+    address: 0x2000f7e8
+    size: 4
+  "lv_initialized_t1":
+    address: 0x2000f7ec
+    size: 1
+  "disp_refr_t1":
+    address: 0x2000f7f0
+    size: 4
+  "px_num_t1":
+    address: 0x2000f7f4
+    size: 4
+  "opa_table.0_t1":
+    address: 0x2000f7f8
+    size: 1
+  "prev_bpp.1_t1":
+    address: 0x2000f8f8
+    size: 4
+  "prev_opa.2_t1":
+    address: 0x2000f8fc
+    size: 1
+  "entry_cnt_t1":
+    address: 0x2000f8fe
+    size: 2
+  "rle_bpp_t1":
+    address: 0x2000f900
+    size: 1
+  "rle_cnt_t1":
+    address: 0x2000f901
+    size: 1
+  "rle_in_t1":
+    address: 0x2000f904
+    size: 4
+  "rle_prev_v_t1":
+    address: 0x2000f908
+    size: 1
+  "rle_rdp_t1":
+    address: 0x2000f90c
+    size: 4
+  "rle_state_t1":
+    address: 0x2000f910
+    size: 1
+  "disp_def_t1":
+    address: 0x2000f914
+    size: 4
+  "_lv_anim_task_t1":
+    address: 0x2000f918
+    size: 4
+  "anim_list_changed_t1":
+    address: 0x2000f91c
+    size: 1
+  "anim_run_round_t1":
+    address: 0x2000f91d
+    size: 1
+  "last_task_run_t1":
+    address: 0x2000f920
+    size: 4
+  "_lv_anim_ll_t1":
+    address: 0x2000f924
+    size: 12
+  "_lv_disp_ll_t1":
+    address: 0x2000f930
+    size: 12
+  "_lv_draw_mask_list_t1":
+    address: 0x2000f93c
+    size: 128
+  "_lv_drv_ll_t1":
+    address: 0x2000f9bc
+    size: 12
+  "_lv_font_decompr_buf_t1":
+    address: 0x2000f9c8
+    size: 4
+  "_lv_img_cache_array_t1":
+    address: 0x2000f9cc
+    size: 4
+  "_lv_img_defoder_ll_t1":
+    address: 0x2000f9d0
+    size: 12
+  "_lv_indev_ll_t1":
+    address: 0x2000f9dc
+    size: 12
+  "_lv_mem_buf_t1":
+    address: 0x2000f9e8
+    size: 128
+  "_lv_obj_style_trans_ll_t1":
+    address: 0x2000fa68
+    size: 12
+  "_lv_task_act_t1":
+    address: 0x2000fa74
+    size: 4
+  "_lv_task_ll_t1":
+    address: 0x2000fa78
+    size: 12
+  "_lv_theme_empty_styles_t1":
+    address: 0x2000fa84
+    size: 4
+  "mem_buf1_32_t1":
+    address: 0x2000fa88
+    size: 16
+  "mem_buf2_32_t1":
+    address: 0x2000fa98
+    size: 16
+  "zero_mem_t1":
+    address: 0x2000faa8
+    size: 4
+  "already_running_t1":
+    address: 0x2000faac
+    size: 1
+  "busy_time_t1":
+    address: 0x2000fab0
+    size: 4
+  "idle_last_t1":
+    address: 0x2000fab4
+    size: 1
+  "idle_period_start_t1":
+    address: 0x2000fab8
+    size: 4
+  "lv_task_run_t1":
+    address: 0x2000fabc
+    size: 1
+  "task_created_t1":
+    address: 0x2000fabd
+    size: 1
+  "task_deleted_t1":
+    address: 0x2000fabe
+    size: 1
+  "task_list_changed_t1":
+    address: 0x2000fabf
+    size: 1
+  "act_theme_t1":
+    address: 0x2000fac0
+    size: 4
+  "styles_t1":
+    address: 0x2000fac4
+    size: 4
+  "theme_t1":
+    address: 0x2000fac8
+    size: 40
+  "ancestor_design_t1":
+    address: 0x2000faf0
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000faf4
+    size: 4
+  "ancestor_design_f_t1":
+    address: 0x2000faf8
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fafc
+    size: 4
+  "ancestor_design_t1":
+    address: 0x2000fb00
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb04
+    size: 4
+  "ancestor_design_f_t1":
+    address: 0x2000fb08
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb0c
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb10
+    size: 4
+  "ancestor_design_t1":
+    address: 0x2000fb14
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb18
+    size: 4
+  "recursion_level.0_t1":
+    address: 0x2000fb1c
+    size: 4
+  "ancestor_design_t1":
+    address: 0x2000fb20
+    size: 4
+  "ancestor_page_design_t1":
+    address: 0x2000fb24
+    size: 4
+  "ancestor_page_scrl_signal_t1":
+    address: 0x2000fb28
+    size: 4
+  "ancestor_page_signal_t1":
+    address: 0x2000fb2c
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb30
+    size: 4
+  "ancestor_design_t1":
+    address: 0x2000fb34
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb38
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb3c
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb40
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb44
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb48
+    size: 4
+  "ancestor_design_t1":
+    address: 0x2000fb4c
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb50
+    size: 4
+  "ancestor_design_t1":
+    address: 0x2000fb54
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb58
+    size: 4
+  "ancestor_design_t1":
+    address: 0x2000fb5c
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb60
+    size: 4
+  "ancestor_design_t1":
+    address: 0x2000fb64
+    size: 4
+  "ancestor_signal_t1":
+    address: 0x2000fb68
+    size: 4
+  "indev_act_t1":
+    address: 0x2000fb6c
+    size: 4
+  "indev_obj_act_t1":
+    address: 0x2000fb70
+    size: 4
+  "__new_handler_t1":
+    address: 0x2000fb74
+    size: 4
+  "__tzname_dst_t1":
+    address: 0x2000fb78
+    size: 1
+  "__tzname_std_t1":
+    address: 0x2000fb83
+    size: 1
+  "prev_tzenv_t1":
+    address: 0x2000fb90
+    size: 4
+  "_daylight_t1":
+    address: 0x2000fb94
+    size: 4
+  "_timezone_t1":
+    address: 0x2000fb98
+    size: 4
+  "__lock___env_recursive_mutex_t1":
+    address: 0x2000fb9c
+    size: 1
+  "__lock___malloc_recursive_mutex_t1":
+    address: 0x2000fb9d
+    size: 1
+  "__lock___sfp_recursive_mutex_t1":
+    address: 0x2000fb9e
+    size: 1
+  "__lock___sinit_recursive_mutex_t1":
+    address: 0x2000fb9f
+    size: 1
+  "__lock___tz_mutex_t1":
+    address: 0x2000fba0
+    size: 1
+  "__malloc_free_list_t1":
+    address: 0x2000fba4
+    size: 4
+  "__malloc_sbrk_start_t1":
+    address: 0x2000fba8
+    size: 4
+  "errno_t1":
+    address: 0x2000fbac
+    size: 4
+  "initial_env_t1":
+    address: 0x2000fbb0
+    size: 4
+#  "heap_end.0_t1":
+#    address: 0x2000fbb4
+#    size: 4
+  "REF_0x200003b4_t3":
+    address: 0x200003b4
+    size: 4
+  "REF_0x2000f7f9_t3":
+    address: 0x2000f7f9
+    size: 255
+  "REF_0x20000304_t3":
+    address: 0x20000304
+    size: 16
+  "REF_0x20000318_t3":
+    address: 0x20000318
+    size: 12
+  "REF_0x200002f4_t3":
+    address: 0x200002f4
+    size: 16
+  "REF_0x200002e4_t3":
+    address: 0x200002e4
+    size: 4
+  "REF_0x20000314_t3":
+    address: 0x20000314
+    size: 4
+  "REF_0x20000340_t3":
+    address: 0x20000340
+    size: 8
+  "REF_0x200002e8_t3":
+    address: 0x200002e8
+    size: 12
+  "REF_0x20000328_t3":
+    address: 0x20000328
+    size: 4
+  "REF_0x2000032c_t3":
+    address: 0x2000032c
+    size: 16
+  "REF_0x20000324_t3":
+    address: 0x20000324
+    size: 4
+  "REF_0x200002e0_t3":
+    address: 0x200002e0
+    size: 4

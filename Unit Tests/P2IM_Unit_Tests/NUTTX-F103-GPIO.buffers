@@ -1,0 +1,196 @@
+known_buffers:
+  "g_usart1priv.dev_t2":
+    address: 0x20000000
+    size: 60
+  "g_usart1priv_t1":
+    address: 0x20000000
+    size: 92
+  "g_syslog_channel_t1":
+    address: 0x2000005c
+    size: 4
+  "g_syslog_mask_t1":
+    address: 0x20000060
+    size: 1
+  "g_usart1rxbuffer_t1":
+    address: 0x20000064
+    size: 256
+  "g_usart1txbuffer_t1":
+    address: 0x20000164
+    size: 256
+  "g_idletcb[0]_t2":
+    address: 0x20000264
+    size: 208
+  "g_idletcb_t1":
+    address: 0x20000264
+    size: 208
+  "g_idleargv_t1":
+    address: 0x20000334
+    size: 8
+  "g_irqerrno_t1":
+    address: 0x2000033c
+    size: 4
+  "g_sigactionalloc_t1":
+    address: 0x20000340
+    size: 4
+  "g_sigpendingactionalloc_t1":
+    address: 0x20000344
+    size: 4
+  "g_sigpendingirqactionalloc_t1":
+    address: 0x20000348
+    size: 4
+  "g_sigpendingsignalalloc_t1":
+    address: 0x2000034c
+    size: 4
+  "g_sigpendingirqsignalalloc_t1":
+    address: 0x20000350
+    size: 4
+  "g_wdpool[0]_t2":
+    address: 0x20000354
+    size: 24
+  "g_wdpool[1]_t2":
+    address: 0x2000036c
+    size: 24
+  "g_wdpool[2]_t2":
+    address: 0x20000384
+    size: 24
+  "g_wdpool[3]_t2":
+    address: 0x2000039c
+    size: 24
+  "g_wdpool_t1":
+    address: 0x20000354
+    size: 96
+  "g_syslog_dev.sl_file_t2":
+    address: 0x200003bc
+    size: 16
+  "g_syslog_dev_t1":
+    address: 0x200003b4
+    size: 28
+  "g_inode_sem_t1":
+    address: 0x200003d0
+    size: 6
+  "g_root_inode_t1":
+    address: 0x200003d8
+    size: 4
+  "g_msgalloc_t1":
+    address: 0x200003dc
+    size: 4
+  "g_msgfreeirqalloc_t1":
+    address: 0x200003e0
+    size: 4
+  "g_desalloc_t1":
+    address: 0x200003e4
+    size: 8
+  "g_gpin[0]_t2":
+    address: 0x200003ec
+    size: 12
+  "g_gpin_t1":
+    address: 0x200003ec
+    size: 12
+  "g_gpout[0]_t2":
+    address: 0x200003f8
+    size: 12
+  "g_gpout_t1":
+    address: 0x200003f8
+    size: 12
+  "g_gpint[0]_t2":
+    address: 0x20000404
+    size: 16
+  "g_gpint_t1":
+    address: 0x20000404
+    size: 16
+  "g_gpio_callbacks_t1":
+    address: 0x20000414
+    size: 128
+  "g_current_regs_t1":
+    address: 0x20000494
+    size: 4
+  "g_waitingformqnotempty_t1":
+    address: 0x20000498
+    size: 8
+  "g_waitingforsemaphore_t1":
+    address: 0x200004a0
+    size: 8
+  "g_readytorun_t1":
+    address: 0x200004a8
+    size: 8
+  "g_os_initstate_t1":
+    address: 0x200004b0
+    size: 1
+  "g_waitingformqnotfull_t1":
+    address: 0x200004b4
+    size: 8
+  "g_inactivetasks_t1":
+    address: 0x200004bc
+    size: 8
+  "g_waitingforsignal_t1":
+    address: 0x200004c4
+    size: 8
+  "g_pidhash_t1":
+    address: 0x200004cc
+    size: 128
+  "g_pendingtasks_t1":
+    address: 0x2000054c
+    size: 8
+  "g_lastpid_t1":
+    address: 0x20000554
+    size: 2
+  "g_delayed_kufree_t1":
+    address: 0x20000558
+    size: 8
+  "g_hpwork_t1":
+    address: 0x20000560
+    size: 12
+  "g_irqvector_t1":
+    address: 0x2000056c
+    size: 608
+  "g_system_timer_t1":
+    address: 0x200007cc
+    size: 4
+  "g_basetime_t1":
+    address: 0x200007d0
+    size: 8
+  "g_sigfreeaction_t1":
+    address: 0x200007d8
+    size: 8
+  "g_sigpendingaction_t1":
+    address: 0x200007e0
+    size: 8
+  "g_sigpendingirqaction_t1":
+    address: 0x200007e8
+    size: 8
+  "g_sigpendingirqsignal_t1":
+    address: 0x200007f0
+    size: 8
+  "g_sigpendingsignal_t1":
+    address: 0x200007f8
+    size: 8
+  "g_wdfreelist_t1":
+    address: 0x20000800
+    size: 8
+  "g_wdnfree_t1":
+    address: 0x20000808
+    size: 2
+  "g_wdactivelist_t1":
+    address: 0x2000080c
+    size: 8
+  "g_mmheap.mm_nodelist_t2":
+    address: 0x20000828
+    size: 304
+  "g_mmheap_t1":
+    address: 0x20000814
+    size: 324
+  "g_msgfree_t1":
+    address: 0x20000958
+    size: 8
+  "g_msgfreeirq_t1":
+    address: 0x20000960
+    size: 8
+  "g_desfree_t1":
+    address: 0x20000968
+    size: 8
+  "g_modlib_symtab_t1":
+    address: 0x20000970
+    size: 4
+  "g_modlib_nsymbols_t1":
+    address: 0x20000974
+    size: 4

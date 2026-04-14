@@ -1,0 +1,124 @@
+known_buffers:
+  "uart_cfg_1_t1":
+    address: 0x20000800
+    size: 32
+  "UARTD1_t1":
+    address: 0x20000820
+    size: 28
+  "UARTD2_t1":
+    address: 0x2000083c
+    size: 28
+  "UARTD3_t1":
+    address: 0x20000858
+    size: 28
+  "ch.rlist_t2":
+    address: 0x20000874
+    size: 28
+  "ch.vtlist_t2":
+    address: 0x20000890
+    size: 16
+  "ch.dbg_t2":
+    address: 0x200008a0
+    size: 2068
+  "ch.mainthread_t2":
+    address: 0x200010b4
+    size: 68
+  "ch_t1":
+    address: 0x20000874
+    size: 2184
+  "ch_factory.mtx_t2":
+    address: 0x200010fc
+    size: 16
+  "ch_factory.obj_pool_t2":
+    address: 0x20001110
+    size: 16
+  "ch_factory.sem_pool_t2":
+    address: 0x20001128
+    size: 16
+  "ch_factory_t1":
+    address: 0x200010fc
+    size: 72
+  "ch_idle_thread_wa_t1":
+    address: 0x20001148
+    size: 1
+  "ch_memcore_t1":
+    address: 0x20001220
+    size: 8
+  "default_heap.mtx_t2":
+    address: 0x20001234
+    size: 16
+  "default_heap_t1":
+    address: 0x20001228
+    size: 28
+  "dma.streams_t2":
+    address: 0x2000124c
+    size: 56
+  "dma_t1":
+    address: 0x20001244
+    size: 64
+  "vt1_t1":
+    address: 0x20001284
+    size: 20
+  "vt2_t1":
+    address: 0x20001298
+    size: 20
+  "REF_0x20001149_t3":
+    address: 0x20001149
+    size: 107
+  "REF_0x200011b4_t3":
+    address: 0x200011b4
+    size: 4
+  "REF_0x200011f8_t3":
+    address: 0x200011f8
+    size: 2
+  "REF_0x200011d4_t3":
+    address: 0x200011d4
+    size: 4
+  "REF_0x200011e0_t3":
+    address: 0x200011e0
+    size: 4
+  "REF_0x200011e4_t3":
+    address: 0x200011e4
+    size: 4
+  "REF_0x2000120c_t3":
+    address: 0x2000120c
+    size: 4
+  "REF_0x20001210_t3":
+    address: 0x20001210
+    size: 4
+  "REF_0x200011b8_t3":
+    address: 0x200011b8
+    size: 28
+  "REF_0x20001214_t3":
+    address: 0x20001214
+    size: 12
+  "REF_0x200011fa_t3":
+    address: 0x200011fa
+    size: 2
+  "REF_0x200011f0_t3":
+    address: 0x200011f0
+    size: 4
+  "REF_0x200011f4_t3":
+    address: 0x200011f4
+    size: 4
+  "REF_0x200011e8_t3":
+    address: 0x200011e8
+    size: 4
+  "REF_0x200011ec_t3":
+    address: 0x200011ec
+    size: 4
+  "REF_0x200011d8_t3":
+    address: 0x200011d8
+    size: 8
+  "REF_0x20001200_t3":
+    address: 0x20001200
+    size: 4
+  "REF_0x20001204_t3":
+    address: 0x20001204
+    size: 4
+  "REF_0x20001208_t3":
+    address: 0x20001208
+    size: 4
+  "REF_0x200011fc_t3":
+    address: 0x200011fc
+    size: 4

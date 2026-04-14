@@ -1,0 +1,83 @@
+handlers:
+  fade: null
+  lpm_enter: null
+  printf: null
+damper:
+  nonstarting_buffer_pointers: true
+mem_patch:
+  0x202eb4: [ 0xff, 0x2c ] # cmp r4, #0xff to skip special case where MMIO is used for short messages. Messes with coverage
+interrupt_triggers:
+  idle_interrupt:
+    addr: platform_idle
+    irq: 0x9d
+# Commented MMIO models below were ones applied to prevent false-positives in DICE Mode
+#mmio_models:
+#  passthrough:
+#    sys_ctrl_rcguart:
+#      addr: 0x400d2028
+#      pc: 0xffffffff
+#    sys_ctrl_scgcuart:
+#      addr: 0x400d202c
+#      pc: 0xffffffff
+#    sys_ctrl_dcgcuart:
+#      addr: 0x400d2030
+#      pc: 0xffffffff
+#    sys_ctrl_rcgcsec:
+#      addr: 0x400d2048
+#      pc: 0xffffffff
+#    sys_ctrl_scgcsec:
+#      addr: 0x400d204c
+#      pc: 0xffffffff
+#    sys_ctrl_dcgcsec:
+#      addr: 0x400d2050
+#      pc: 0xffffffff
+#    gpioa_dir:
+#      addr: 0x400d9400
+#      pc: 0xffffffff
+#    gpioa_is:
+#      addr: 0x400d9404
+#      pc: 0xffffffff
+#    gpioa_ibe:
+#      addr: 0x400d9408
+#      pc: 0xffffffff
+#    gpioc_dir:
+#      addr: 0x400db400
+#      pc: 0xffffffff
+#    gpioc_is:
+#      addr: 0x400db404
+#      pc: 0xffffffff
+#    gpioc_ibe:
+#      addr: 0x400db408
+#      pc: 0xffffffff
+memory_map:
+  irq_ret:
+    base_addr: 0xfffff000
+    permissions: --x
+    size: 0x1000
+  mmio:
+    base_addr: 0x40000000
+    permissions: rw-
+    size: 0x20000000
+  nvic:
+    base_addr: 0xe0000000
+    permissions: rw-
+    size: 0x10000000
+  ram:
+    base_addr: 0x20000000
+    permissions: rw-
+    size: 0x100000
+  text:
+    base_addr: 0x00202000
+    permissions: r-x
+    size: 0x7e000
+    file: contiki5-hello-world.bin
+    ivt_offset: 0x0
+  extra:
+    base_addr: 0x280000
+    permissions: r--
+    size: 0x100
+symbols:
+  0x20b05f: platform_idle
+  0x204145: lpm_enter
+  0x2048d1: printf
+  0x20aff3: fade

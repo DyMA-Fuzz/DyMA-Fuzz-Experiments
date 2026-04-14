@@ -1,0 +1,154 @@
+known_buffers:
+  "SystemCoreClock_t1":
+    address: 0x20000000
+    size: 4
+  "pMasterTransmitBuffer_t1":
+    address: 0x20000004
+    size: 4
+  "aCommandCode[0]_t2":
+    address: 0x20000008
+    size: 16
+  "aCommandCode[1]_t2":
+    address: 0x20000018
+    size: 16
+  "aCommandCode[2]_t2":
+    address: 0x20000028
+    size: 16
+  "aCommandCode[3]_t2":
+    address: 0x20000038
+    size: 16
+  "aCommandCode_t1":
+    address: 0x20000008
+    size: 64
+  "ubMasterNbDataToReceive_t1":
+    address: 0x20000048
+    size: 1
+  "ubMasterNbCommandCode_t1":
+    address: 0x20000049
+    size: 1
+  "ubSlaveInfoIndex_t1":
+    address: 0x2000004a
+    size: 1
+  "aSlaveInfo_t1":
+    address: 0x2000004c
+    size: 8
+  "_impure_ptr_t1":
+    address: 0x20000054
+    size: 4
+  "impure_data_t1":
+    address: 0x20000058
+    size: 1
+  "PTR___sf_fake_stdout_20000060_t1":
+    address: 0x20000060
+    size: 4
+  "PTR___sf_fake_stderr_20000064_t1":
+    address: 0x20000064
+    size: 4
+  "__heap_limit_t1":
+    address: 0x200000b8
+    size: 4
+  "supports_ext_exit_extended_t1":
+    address: 0x200000bc
+    size: 4
+  "supports_ext_stdout_stderr_t1":
+    address: 0x200000c0
+    size: 4
+  "completed.8655_t1":
+    address: 0x200000c4
+    size: 4
+  "object.8660_t1":
+    address: 0x200000c8
+    size: 1
+  "aMasterReceiveBuffer_t1":
+    address: 0x200000e0
+    size: 15
+  "ubMasterCommandIndex_t1":
+    address: 0x200000ef
+    size: 1
+  "ubMasterNbDataToTransmit_t1":
+    address: 0x200000f0
+    size: 1
+  "ubMasterRequestDirection_t1":
+    address: 0x200000f1
+    size: 1
+  "ubMasterTransferComplete_t1":
+    address: 0x200000f2
+    size: 1
+  "ubMasterReceiveIndex_t1":
+    address: 0x200000f3
+    size: 1
+  "ubButtonPress_t1":
+    address: 0x200000f4
+    size: 1
+  "ubSlaveNbDataToTransmit_t1":
+    address: 0x200000f5
+    size: 1
+  "pSlaveTransmitBuffer_t1":
+    address: 0x200000f8
+    size: 4
+  "ubSlaveReceiveIndex_t1":
+    address: 0x200000fc
+    size: 1
+  "aSlaveReceiveBuffer_t1":
+    address: 0x200000fd
+    size: 15
+  "ubSlaveReceiveComplete_t1":
+    address: 0x2000010c
+    size: 1
+  "ubMasterXferDirection_t1":
+    address: 0x2000010d
+    size: 1
+  "heap_end.6247_t1":
+    address: 0x20000110
+    size: 4
+  "monitor_stderr_t1":
+    address: 0x20000114
+    size: 4
+  "monitor_stdin_t1":
+    address: 0x20000118
+    size: 4
+  "monitor_stdout_t1":
+    address: 0x2000011c
+    size: 4
+  "openfiles_t1":
+    address: 0x20000120
+    size: 4
+  "__malloc_free_list_t1":
+    address: 0x200001c0
+    size: 4
+  "__malloc_sbrk_start_t1":
+    address: 0x200001c4
+    size: 4
+  "errno_t1":
+    address: 0x200001c8
+    size: 4
+  "REF_0x20000070_t3":
+    address: 0x20000070
+    size: 48
+  "REF_0x20000128_t3":
+    address: 0x20000128
+    size: 4
+  "REF_0x20000130_t3":
+    address: 0x20000130
+    size: 4
+  "REF_0x20000124_t3":
+    address: 0x20000124
+    size: 4
+  "REF_0x2000012c_t3":
+    address: 0x2000012c
+    size: 4
+  "REF_0x20000134_t3":
+    address: 0x20000134
+    size: 140
+  "REF_0x200000a4_t3":
+    address: 0x200000a4
+    size: 4
+  "REF_0x200000a8_t3":
+    address: 0x200000a8
+    size: 16
+  "REF_0x200000a0_t3":
+    address: 0x200000a0
+    size: 4
+  "REF_0x2000005c_t3":
+    address: 0x2000005c
+    size: 4
